@@ -1,0 +1,23 @@
+[0.029s] Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/local_sensing_node': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hanks/ego_planner_ros_jazzy/build/local_sensing_node -- -j16 -l16
+[0.097s] [100%] Built target pcl_render_node
+[0.144s] Invoked command in '/home/hanks/ego_planner_ros_jazzy/build/local_sensing_node' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hanks/ego_planner_ros_jazzy/build/local_sensing_node -- -j16 -l16
+[0.144s] Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/local_sensing_node': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hanks/ego_planner_ros_jazzy/build/local_sensing_node
+[0.167s] -- Install configuration: "Release"
+[0.167s] -- Execute custom install script
+[0.167s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/local_sensing_node/lib/local_sensing_node/pcl_render_node
+[0.167s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/local_sensing_node/share/ament_index/resource_index/package_run_dependencies/local_sensing_node
+[0.168s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/local_sensing_node/share/ament_index/resource_index/parent_prefix_path/local_sensing_node
+[0.168s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/local_sensing_node/share/local_sensing_node/environment/ament_prefix_path.sh
+[0.168s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/local_sensing_node/share/local_sensing_node/environment/ament_prefix_path.dsv
+[0.168s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/local_sensing_node/share/local_sensing_node/environment/path.sh
+[0.168s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/local_sensing_node/share/local_sensing_node/environment/path.dsv
+[0.168s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/local_sensing_node/share/local_sensing_node/local_setup.bash
+[0.168s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/local_sensing_node/share/local_sensing_node/local_setup.sh
+[0.168s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/local_sensing_node/share/local_sensing_node/local_setup.zsh
+[0.168s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/local_sensing_node/share/local_sensing_node/local_setup.dsv
+[0.169s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/local_sensing_node/share/local_sensing_node/package.dsv
+[0.169s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/local_sensing_node/share/ament_index/resource_index/packages/local_sensing_node
+[0.169s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/local_sensing_node/share/local_sensing_node/cmake/local_sensing_nodeConfig.cmake
+[0.169s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/local_sensing_node/share/local_sensing_node/cmake/local_sensing_nodeConfig-version.cmake
+[0.169s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/local_sensing_node/share/local_sensing_node/package.xml
+[0.252s] Invoked command in '/home/hanks/ego_planner_ros_jazzy/build/local_sensing_node' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hanks/ego_planner_ros_jazzy/build/local_sensing_node

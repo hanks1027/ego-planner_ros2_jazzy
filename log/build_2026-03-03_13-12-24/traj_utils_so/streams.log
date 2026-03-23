@@ -1,0 +1,318 @@
+[0.021s] Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/traj_utils_so': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so
+[0.081s] -- The C compiler identification is GNU 13.3.0
+[0.151s] -- The CXX compiler identification is GNU 13.3.0
+[0.165s] -- Detecting C compiler ABI info
+[0.236s] -- Detecting C compiler ABI info - done
+[0.243s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.243s] -- Detecting C compile features
+[0.243s] -- Detecting C compile features - done
+[0.251s] -- Detecting CXX compiler ABI info
+[0.354s] -- Detecting CXX compiler ABI info - done
+[0.366s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.366s] -- Detecting CXX compile features
+[0.367s] -- Detecting CXX compile features - done
+[0.371s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.552s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.618s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.675s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.738s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.758s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.783s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.810s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.930s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.934s] -- Found rmw_cyclonedds_cpp: 2.2.3 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)
+[0.977s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[1.083s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[1.106s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[1.131s] -- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[1.175s] -- Found visualization_msgs: 5.3.6 (/opt/ros/jazzy/share/visualization_msgs/cmake)
+[1.269s] -- Found tf2: 0.36.19 (/opt/ros/jazzy/share/tf2/cmake)
+[1.277s] -- Found tf2_ros: 0.36.19 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[1.491s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[1.514s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[3.387s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[6.689s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[7.585s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[7.600s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[8.023s] -- Found PythonExtra: /usr/bin/python3  
+[9.717s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[10.052s] [0mCMake Deprecation Warning at /opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_target_interfaces.cmake:32 (message):
+[10.052s]   Use rosidl_get_typesupport_target() and target_link_libraries() instead of
+[10.052s]   rosidl_target_interfaces().  i.e:
+[10.052s] 
+[10.052s]     rosidl_get_typesupport_target(cpp_typesupport_target "${PROJECT_NAME}" "rosidl_typesupport_cpp")
+[10.052s]     target_link_libraries(${PROJECT_NAME}_node "${cpp_typesupport_target}")
+[10.053s] 
+[10.053s] Call Stack (most recent call first):
+[10.053s]   CMakeLists.txt:76 (rosidl_target_interfaces)
+[10.053s] 
+[10.053s] [0m
+[10.084s] -- Configuring done (10.1s)
+[10.326s] -- Generating done (0.2s)
+[10.412s] -- Build files have been written to: /home/hanks/ego_planner_ros_jazzy/build/traj_utils_so
+[10.478s] Invoked command in '/home/hanks/ego_planner_ros_jazzy/build/traj_utils_so' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so
+[10.486s] Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/traj_utils_so': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hanks/ego_planner_ros_jazzy/build/traj_utils_so -- -j16 -l16
+[11.293s] [  1%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[11.293s] [  1%] Built target ament_cmake_python_symlink_traj_utils_so
+[11.432s] [  1%] Built target traj_utils_so__rosidl_generator_type_description
+[11.466s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[11.497s] [  5%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[11.638s] running egg_info
+[11.643s] creating traj_utils_so.egg-info
+[11.716s] writing traj_utils_so.egg-info/PKG-INFO
+[11.717s] writing dependency_links to traj_utils_so.egg-info/dependency_links.txt
+[11.717s] writing top-level names to traj_utils_so.egg-info/top_level.txt
+[11.717s] writing manifest file 'traj_utils_so.egg-info/SOURCES.txt'
+[11.952s] reading manifest file 'traj_utils_so.egg-info/SOURCES.txt'
+[11.952s] writing manifest file 'traj_utils_so.egg-info/SOURCES.txt'
+[12.085s] [  5%] Built target ament_cmake_python_build_traj_utils_so_egg
+[12.590s] [  7%] [32mBuilding C object CMakeFiles/traj_utils_so__rosidl_generator_c.dir/rosidl_generator_c/traj_utils_so/msg/detail/bspline__type_support.c.o[0m
+[12.590s] [ 10%] [32mBuilding C object CMakeFiles/traj_utils_so__rosidl_generator_c.dir/rosidl_generator_c/traj_utils_so/msg/detail/bspline__description.c.o[0m
+[12.590s] [ 10%] [32mBuilding C object CMakeFiles/traj_utils_so__rosidl_generator_c.dir/rosidl_generator_c/traj_utils_so/msg/detail/bspline__functions.c.o[0m
+[12.601s] [ 12%] [32mBuilding C object CMakeFiles/traj_utils_so__rosidl_generator_c.dir/rosidl_generator_c/traj_utils_so/msg/detail/data_disp__description.c.o[0m
+[12.603s] [ 14%] [32mBuilding C object CMakeFiles/traj_utils_so__rosidl_generator_c.dir/rosidl_generator_c/traj_utils_so/msg/detail/data_disp__type_support.c.o[0m
+[12.607s] [ 15%] [32mBuilding C object CMakeFiles/traj_utils_so__rosidl_generator_c.dir/rosidl_generator_c/traj_utils_so/msg/detail/multi_bsplines__description.c.o[0m
+[12.607s] [ 17%] [32mBuilding C object CMakeFiles/traj_utils_so__rosidl_generator_c.dir/rosidl_generator_c/traj_utils_so/msg/detail/multi_bsplines__type_support.c.o[0m
+[12.607s] [ 19%] [32mBuilding C object CMakeFiles/traj_utils_so__rosidl_generator_c.dir/rosidl_generator_c/traj_utils_so/msg/detail/data_disp__functions.c.o[0m
+[12.613s] [ 19%] Built target traj_utils_so__cpp
+[12.619s] [ 21%] [32mBuilding C object CMakeFiles/traj_utils_so__rosidl_generator_c.dir/rosidl_generator_c/traj_utils_so/msg/detail/multi_bsplines__functions.c.o[0m
+[12.774s] [ 22%] [32m[1mLinking C shared library libtraj_utils_so__rosidl_generator_c.so[0m
+[12.895s] [ 22%] Built target traj_utils_so__rosidl_generator_c
+[12.923s] [ 24%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[12.928s] [ 26%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[12.930s] [ 29%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[12.930s] [ 28%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[12.931s] [ 31%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[12.935s] [ 33%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[13.689s] [ 35%] [32mBuilding CXX object CMakeFiles/traj_utils_so__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/traj_utils_so/msg/detail/data_disp__type_support_c.cpp.o[0m
+[13.689s] [ 36%] [32mBuilding CXX object CMakeFiles/traj_utils_so__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/traj_utils_so/msg/detail/multi_bsplines__type_support_c.cpp.o[0m
+[13.690s] [ 38%] [32mBuilding CXX object CMakeFiles/traj_utils_so__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/traj_utils_so/msg/detail/bspline__type_support_c.cpp.o[0m
+[13.861s] [ 40%] [32mBuilding CXX object CMakeFiles/traj_utils_so__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/traj_utils_so/msg/detail/bspline__type_support.cpp.o[0m
+[13.862s] [ 42%] [32mBuilding CXX object CMakeFiles/traj_utils_so__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/traj_utils_so/msg/detail/data_disp__type_support.cpp.o[0m
+[13.864s] [ 43%] [32mBuilding CXX object CMakeFiles/traj_utils_so__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/traj_utils_so/msg/detail/multi_bsplines__type_support.cpp.o[0m
+[13.871s] [ 45%] [32mBuilding CXX object CMakeFiles/traj_utils_so__rosidl_typesupport_c.dir/rosidl_typesupport_c/traj_utils_so/msg/data_disp__type_support.cpp.o[0m
+[13.878s] [ 47%] [32mBuilding CXX object CMakeFiles/traj_utils_so__rosidl_typesupport_c.dir/rosidl_typesupport_c/traj_utils_so/msg/bspline__type_support.cpp.o[0m
+[13.900s] [ 49%] [32mBuilding CXX object CMakeFiles/traj_utils_so__rosidl_typesupport_c.dir/rosidl_typesupport_c/traj_utils_so/msg/multi_bsplines__type_support.cpp.o[0m
+[13.946s] [ 52%] [32mBuilding C object CMakeFiles/traj_utils_so__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/traj_utils_so/msg/detail/bspline__type_support.c.o[0m
+[13.946s] [ 52%] [32mBuilding CXX object CMakeFiles/traj_utils_so__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/traj_utils_so/msg/bspline__type_support.cpp.o[0m
+[13.948s] [ 54%] [32mBuilding C object CMakeFiles/traj_utils_so__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/traj_utils_so/msg/detail/data_disp__type_support.c.o[0m
+[13.948s] [ 56%] [32mBuilding CXX object CMakeFiles/traj_utils_so__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/traj_utils_so/msg/data_disp__type_support.cpp.o[0m
+[13.950s] [ 57%] [32mBuilding CXX object CMakeFiles/traj_utils_so__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/traj_utils_so/msg/multi_bsplines__type_support.cpp.o[0m
+[13.954s] [ 59%] [32mBuilding C object CMakeFiles/traj_utils_so__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/traj_utils_so/msg/detail/multi_bsplines__type_support.c.o[0m
+[14.069s] [ 61%] [32m[1mLinking CXX shared library libtraj_utils_so__rosidl_typesupport_c.so[0m
+[14.100s] [ 63%] [32m[1mLinking C shared library libtraj_utils_so__rosidl_typesupport_introspection_c.so[0m
+[14.236s] [ 63%] Built target traj_utils_so__rosidl_typesupport_c
+[14.238s] [ 63%] Built target traj_utils_so__rosidl_typesupport_introspection_c
+[14.244s] [ 64%] [32mBuilding CXX object CMakeFiles/traj_utils_so__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/traj_utils_so/msg/detail/dds_fastrtps/bspline__type_support.cpp.o[0m
+[14.247s] [ 66%] [32mBuilding CXX object CMakeFiles/traj_utils_so__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/traj_utils_so/msg/detail/dds_fastrtps/data_disp__type_support.cpp.o[0m
+[14.251s] [ 68%] [32mBuilding CXX object CMakeFiles/traj_utils_so__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/traj_utils_so/msg/detail/dds_fastrtps/multi_bsplines__type_support.cpp.o[0m
+[15.380s] [ 70%] [32m[1mLinking CXX shared library libtraj_utils_so__rosidl_typesupport_introspection_cpp.so[0m
+[15.399s] [ 71%] [32m[1mLinking CXX shared library libtraj_utils_so__rosidl_typesupport_cpp.so[0m
+[15.541s] [ 71%] Built target traj_utils_so__rosidl_typesupport_cpp
+[15.667s] [ 71%] Built target traj_utils_so__rosidl_typesupport_introspection_cpp
+[15.764s] [ 73%] [32m[1mLinking CXX shared library libtraj_utils_so__rosidl_typesupport_fastrtps_c.so[0m
+[15.915s] [ 73%] Built target traj_utils_so__rosidl_typesupport_fastrtps_c
+[15.966s] [ 75%] [32m[1mLinking CXX shared library libtraj_utils_so__rosidl_typesupport_fastrtps_cpp.so[0m
+[16.212s] [ 75%] Built target traj_utils_so__rosidl_typesupport_fastrtps_cpp
+[16.266s] [ 75%] Built target traj_utils_so
+[16.326s] [ 77%] [34m[1mGenerating Python code for ROS interfaces[0m
+[16.332s] [ 78%] [32mBuilding CXX object CMakeFiles/traj_utils_so_lib.dir/src/planning_visualization.cpp.o[0m
+[16.334s] [ 80%] [32mBuilding CXX object CMakeFiles/traj_utils_so_lib.dir/src/polynomial_traj.cpp.o[0m
+[17.305s] [ 80%] Built target traj_utils_so__py
+[17.366s] [ 82%] [32mBuilding C object CMakeFiles/traj_utils_so__rosidl_generator_py.dir/rosidl_generator_py/traj_utils_so/msg/_multi_bsplines_s.c.o[0m
+[17.367s] [ 84%] [32mBuilding C object CMakeFiles/traj_utils_so__rosidl_generator_py.dir/rosidl_generator_py/traj_utils_so/msg/_data_disp_s.c.o[0m
+[17.373s] [ 85%] [32mBuilding C object CMakeFiles/traj_utils_so__rosidl_generator_py.dir/rosidl_generator_py/traj_utils_so/msg/_bspline_s.c.o[0m
+[17.807s] [ 87%] [32m[1mLinking C shared library libtraj_utils_so__rosidl_generator_py.so[0m
+[17.998s] [ 87%] Built target traj_utils_so__rosidl_generator_py
+[18.062s] [ 89%] [32mBuilding C object CMakeFiles/traj_utils_so_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/traj_utils_so/_traj_utils_so_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[18.062s] [ 91%] [32mBuilding C object CMakeFiles/traj_utils_so_s__rosidl_typesupport_c.dir/rosidl_generator_py/traj_utils_so/_traj_utils_so_s.ep.rosidl_typesupport_c.c.o[0m
+[18.062s] [ 92%] [32mBuilding C object CMakeFiles/traj_utils_so_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/traj_utils_so/_traj_utils_so_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[18.249s] [ 94%] [32m[1mLinking C shared module rosidl_generator_py/traj_utils_so/traj_utils_so_s__rosidl_typesupport_c.so[0m
+[18.304s] [ 96%] [32m[1mLinking C shared module rosidl_generator_py/traj_utils_so/traj_utils_so_s__rosidl_typesupport_fastrtps_c.so[0m
+[18.322s] [ 96%] Built target traj_utils_so_s__rosidl_typesupport_c
+[18.337s] [ 98%] [32m[1mLinking C shared module rosidl_generator_py/traj_utils_so/traj_utils_so_s__rosidl_typesupport_introspection_c.so[0m
+[18.414s] [ 98%] Built target traj_utils_so_s__rosidl_typesupport_fastrtps_c
+[18.438s] [ 98%] Built target traj_utils_so_s__rosidl_typesupport_introspection_c
+[18.654s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/src/polynomial_traj.cpp:2[m[K:
+[18.654s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kvoid PolynomialTraj::[01;32m[Kinit[m[K()[m[K’:
+[18.654s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/include/traj_utils/polynomial_traj.h:47:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[18.654s]    47 |     for (int i = 0; [01;35m[Ki < times.size()[m[K; ++i)
+[18.654s]       |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[18.704s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kdouble PolynomialTraj::[01;32m[KgetLength[m[K()[m[K’:
+[18.705s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/include/traj_utils/polynomial_traj.h:186:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<double, 3, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[18.705s]   186 |     for (int i = 1; [01;35m[Ki < traj_vec3d.size()[m[K; ++i)
+[18.705s]       |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~[m[K
+[18.723s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kdouble PolynomialTraj::[01;32m[KgetAccCost[m[K()[m[K’:
+[18.723s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/include/traj_utils/polynomial_traj.h:206:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[18.723s]   206 |     for (int s = 0; [01;35m[Ks < times.size()[m[K; ++s)
+[18.723s]       |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[18.724s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kdouble PolynomialTraj::[01;32m[KgetJerk[m[K()[m[K’:
+[18.724s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/include/traj_utils/polynomial_traj.h:221:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[18.724s]   221 |     for (int s = 0; [01;35m[Ks < times.size()[m[K; ++s)
+[18.724s]       |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[18.787s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kvoid PolynomialTraj::[01;32m[KgetMeanAndMaxVel[m[K(double&, double&)[m[K’:
+[18.787s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/include/traj_utils/polynomial_traj.h:254:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[18.788s]   254 |     for (int s = 0; [01;35m[Ks < times.size()[m[K; ++s)
+[18.788s]       |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[18.791s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kvoid PolynomialTraj::[01;32m[KgetMeanAndMaxAcc[m[K(double&, double&)[m[K’:
+[18.793s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/include/traj_utils/polynomial_traj.h:293:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[18.793s]   293 |     for (int s = 0; [01;35m[Ks < times.size()[m[K; ++s)
+[18.793s]       |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[22.939s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/src/planning_visualization.cpp:[m[K In member function ‘[01m[Kvoid ego_planner::PlanningVisualization::[01;32m[KdisplayMultiInitPathList[m[K(std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >, double)[m[K’:
+[22.939s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/src/planning_visualization.cpp:195:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[22.939s]   195 |     for ( int id=0; [01;35m[Kid<init_trajs.size()[m[K; id++ )
+[22.939s]       |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[38.112s] [100%] [32m[1mLinking CXX shared library libtraj_utils_so_lib.so[0m
+[39.040s] [100%] Built target traj_utils_so_lib
+[39.069s] Invoked command in '/home/hanks/ego_planner_ros_jazzy/build/traj_utils_so' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hanks/ego_planner_ros_jazzy/build/traj_utils_so -- -j16 -l16
+[39.071s] Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/traj_utils_so': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hanks/ego_planner_ros_jazzy/build/traj_utils_so
+[39.080s] -- Install configuration: ""
+[39.081s] -- Execute custom install script
+[39.082s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/ament_index/resource_index/rosidl_interfaces/traj_utils_so
+[39.092s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/msg/Bspline.json
+[39.103s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/msg/DataDisp.json
+[39.113s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/msg/MultiBsplines.json
+[39.123s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/bspline.h
+[39.134s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/data_disp.h
+[39.144s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/bspline__functions.h
+[39.154s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/bspline__struct.h
+[39.165s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/bspline__type_support.h
+[39.175s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/data_disp__functions.h
+[39.185s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/data_disp__struct.h
+[39.194s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/data_disp__type_support.h
+[39.204s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/multi_bsplines__functions.h
+[39.214s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/multi_bsplines__struct.h
+[39.223s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/multi_bsplines__type_support.h
+[39.233s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/multi_bsplines.h
+[39.243s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/rosidl_generator_c__visibility_control.h
+[39.253s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/environment/library_path.sh
+[39.263s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/environment/library_path.dsv
+[39.273s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/bspline__rosidl_typesupport_fastrtps_c.h
+[39.283s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/data_disp__rosidl_typesupport_fastrtps_c.h
+[39.293s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/multi_bsplines__rosidl_typesupport_fastrtps_c.h
+[39.303s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[39.313s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/bspline.hpp
+[39.323s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/data_disp.hpp
+[39.333s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/bspline__builder.hpp
+[39.343s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/bspline__struct.hpp
+[39.353s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/bspline__traits.hpp
+[39.362s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/bspline__type_support.hpp
+[39.372s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/data_disp__builder.hpp
+[39.382s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/data_disp__struct.hpp
+[39.391s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/data_disp__traits.hpp
+[39.401s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/data_disp__type_support.hpp
+[39.410s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/multi_bsplines__builder.hpp
+[39.420s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/multi_bsplines__struct.hpp
+[39.430s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/multi_bsplines__traits.hpp
+[39.440s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/multi_bsplines__type_support.hpp
+[39.449s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/multi_bsplines.hpp
+[39.459s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/rosidl_generator_cpp__visibility_control.hpp
+[39.470s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/bspline__rosidl_typesupport_fastrtps_cpp.hpp
+[39.479s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/data_disp__rosidl_typesupport_fastrtps_cpp.hpp
+[39.489s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/multi_bsplines__rosidl_typesupport_fastrtps_cpp.hpp
+[39.499s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[39.509s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/bspline__rosidl_typesupport_introspection_c.h
+[39.519s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/data_disp__rosidl_typesupport_introspection_c.h
+[39.530s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/multi_bsplines__rosidl_typesupport_introspection_c.h
+[39.541s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[39.551s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/bspline__rosidl_typesupport_introspection_cpp.hpp
+[39.561s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/data_disp__rosidl_typesupport_introspection_cpp.hpp
+[39.571s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils_so/traj_utils_so/msg/detail/multi_bsplines__rosidl_typesupport_introspection_cpp.hpp
+[39.581s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/environment/pythonpath.sh
+[39.591s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/environment/pythonpath.dsv
+[39.601s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages/traj_utils_so-0.0.0-py3.12.egg-info/PKG-INFO
+[39.612s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages/traj_utils_so-0.0.0-py3.12.egg-info/SOURCES.txt
+[39.622s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages/traj_utils_so-0.0.0-py3.12.egg-info/dependency_links.txt
+[39.633s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages/traj_utils_so-0.0.0-py3.12.egg-info/top_level.txt
+[39.644s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages/traj_utils_so/__init__.py
+[39.654s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages/traj_utils_so/_traj_utils_so_s.ep.rosidl_typesupport_c.c
+[39.665s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages/traj_utils_so/_traj_utils_so_s.ep.rosidl_typesupport_fastrtps_c.c
+[39.673s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages/traj_utils_so/_traj_utils_so_s.ep.rosidl_typesupport_introspection_c.c
+[39.679s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages/traj_utils_so/msg/__init__.py
+[39.686s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages/traj_utils_so/msg/_bspline.py
+[39.692s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages/traj_utils_so/msg/_bspline_s.c
+[39.699s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages/traj_utils_so/msg/_data_disp.py
+[39.706s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages/traj_utils_so/msg/_data_disp_s.c
+[39.713s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages/traj_utils_so/msg/_multi_bsplines.py
+[39.724s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages/traj_utils_so/msg/_multi_bsplines_s.c
+[39.731s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages/traj_utils_so/traj_utils_so_s__rosidl_typesupport_c.so
+[39.738s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages/traj_utils_so/traj_utils_so_s__rosidl_typesupport_fastrtps_c.so
+[39.748s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages/traj_utils_so/traj_utils_so_s__rosidl_typesupport_introspection_c.so
+[39.758s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages/traj_utils_so/traj_utils_so_s__rosidl_typesupport_fastrtps_c.so
+[39.758s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages/traj_utils_so/traj_utils_so_s__rosidl_typesupport_introspection_c.so
+[39.759s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages/traj_utils_so/traj_utils_so_s__rosidl_typesupport_c.so
+[39.759s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/msg/Bspline.idl
+[39.766s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/msg/DataDisp.idl
+[39.774s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/msg/MultiBsplines.idl
+[39.781s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/msg/Bspline.msg
+[39.792s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/msg/DataDisp.msg
+[39.803s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/msg/MultiBsplines.msg
+[39.815s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/libtraj_utils_so_lib.so
+[39.828s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/ament_index/resource_index/package_run_dependencies/traj_utils_so
+[39.840s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/ament_index/resource_index/parent_prefix_path/traj_utils_so
+[39.852s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/environment/ament_prefix_path.sh
+[39.862s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/environment/ament_prefix_path.dsv
+[39.873s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/environment/path.sh
+[39.884s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/environment/path.dsv
+[39.895s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/local_setup.bash
+[39.906s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/local_setup.sh
+[39.917s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/local_setup.zsh
+[39.928s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/local_setup.dsv
+[39.938s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/package.dsv
+[39.949s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/ament_index/resource_index/packages/traj_utils_so
+[39.959s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/cmake/rosidl_cmake-extras.cmake
+[39.970s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/cmake/ament_cmake_export_dependencies-extras.cmake
+[39.981s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/cmake/ament_cmake_export_include_directories-extras.cmake
+[39.991s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/cmake/ament_cmake_export_libraries-extras.cmake
+[40.002s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/cmake/ament_cmake_export_targets-extras.cmake
+[40.012s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[40.022s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[40.033s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/cmake/traj_utils_soConfig.cmake
+[40.043s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/cmake/traj_utils_soConfig-version.cmake
+[40.053s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/package.xml
+[40.062s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/libtraj_utils_so__rosidl_generator_c.so
+[40.063s] -- Set non-toolchain portion of runtime path of "/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/libtraj_utils_so__rosidl_generator_c.so" to ""
+[40.063s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/libtraj_utils_so__rosidl_typesupport_fastrtps_c.so
+[40.063s] -- Set non-toolchain portion of runtime path of "/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/libtraj_utils_so__rosidl_typesupport_fastrtps_c.so" to ""
+[40.063s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/libtraj_utils_so__rosidl_typesupport_fastrtps_cpp.so
+[40.064s] -- Set non-toolchain portion of runtime path of "/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/libtraj_utils_so__rosidl_typesupport_fastrtps_cpp.so" to ""
+[40.064s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/libtraj_utils_so__rosidl_typesupport_introspection_c.so
+[40.065s] -- Set non-toolchain portion of runtime path of "/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/libtraj_utils_so__rosidl_typesupport_introspection_c.so" to ""
+[40.065s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/libtraj_utils_so__rosidl_typesupport_c.so
+[40.065s] -- Set non-toolchain portion of runtime path of "/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/libtraj_utils_so__rosidl_typesupport_c.so" to ""
+[40.065s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/libtraj_utils_so__rosidl_typesupport_introspection_cpp.so
+[40.066s] -- Set non-toolchain portion of runtime path of "/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/libtraj_utils_so__rosidl_typesupport_introspection_cpp.so" to ""
+[40.066s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/libtraj_utils_so__rosidl_typesupport_cpp.so
+[40.067s] -- Set non-toolchain portion of runtime path of "/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/libtraj_utils_so__rosidl_typesupport_cpp.so" to ""
+[40.138s] Listing '/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages/traj_utils_so'...
+[40.138s] Compiling '/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages/traj_utils_so/__init__.py'...
+[40.138s] Listing '/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages/traj_utils_so/msg'...
+[40.138s] Compiling '/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages/traj_utils_so/msg/__init__.py'...
+[40.138s] Compiling '/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages/traj_utils_so/msg/_bspline.py'...
+[40.138s] Compiling '/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages/traj_utils_so/msg/_data_disp.py'...
+[40.139s] Compiling '/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages/traj_utils_so/msg/_multi_bsplines.py'...
+[40.146s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/libtraj_utils_so__rosidl_generator_py.so
+[40.147s] -- Set non-toolchain portion of runtime path of "/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/libtraj_utils_so__rosidl_generator_py.so" to ""
+[40.147s] -- Up-to-date: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include
+[40.147s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils
+[40.147s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/plan_container.hpp
+[40.147s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/planning_visualization.h
+[40.147s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h
+[40.148s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/cmake/export_traj_utils_so__rosidl_generator_cExport.cmake
+[40.148s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/cmake/export_traj_utils_so__rosidl_generator_cExport-noconfig.cmake
+[40.148s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/cmake/export_traj_utils_so__rosidl_typesupport_fastrtps_cExport.cmake
+[40.148s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/cmake/export_traj_utils_so__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[40.149s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/cmake/export_traj_utils_so__rosidl_generator_cppExport.cmake
+[40.149s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/cmake/export_traj_utils_so__rosidl_typesupport_fastrtps_cppExport.cmake
+[40.149s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/cmake/export_traj_utils_so__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[40.149s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/cmake/traj_utils_so__rosidl_typesupport_introspection_cExport.cmake
+[40.149s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/cmake/traj_utils_so__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[40.150s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/cmake/traj_utils_so__rosidl_typesupport_cExport.cmake
+[40.150s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/cmake/traj_utils_so__rosidl_typesupport_cExport-noconfig.cmake
+[40.150s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/cmake/traj_utils_so__rosidl_typesupport_introspection_cppExport.cmake
+[40.150s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/cmake/traj_utils_so__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[40.151s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/cmake/traj_utils_so__rosidl_typesupport_cppExport.cmake
+[40.151s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/cmake/traj_utils_so__rosidl_typesupport_cppExport-noconfig.cmake
+[40.151s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/cmake/export_traj_utils_so__rosidl_generator_pyExport.cmake
+[40.151s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/cmake/export_traj_utils_so__rosidl_generator_pyExport-noconfig.cmake
+[40.154s] Invoked command in '/home/hanks/ego_planner_ros_jazzy/build/traj_utils_so' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hanks/ego_planner_ros_jazzy/build/traj_utils_so

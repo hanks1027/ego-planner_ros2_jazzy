@@ -1,0 +1,33 @@
+[  8%] [32mBuilding CXX object CMakeFiles/vins_lib.dir/src/estimator/estimator.cpp.o[0m
+[  8%] [32mBuilding CXX object CMakeFiles/vins_lib.dir/src/utility/visualization.cpp.o[0m
+[ 13%] [32mBuilding CXX object CMakeFiles/vins_lib.dir/src/featureTracker/feature_tracker.cpp.o[0m
+[ 17%] [32m[1mLinking CXX static library libvins_lib.a[0m
+[ 73%] Built target vins_lib
+[ 86%] [32mBuilding CXX object CMakeFiles/kitti_odom_test.dir/src/KITTIOdomTest.cpp.o[0m
+[ 86%] [32mBuilding CXX object CMakeFiles/kitti_gps_test.dir/src/KITTIGPSTest.cpp.o[0m
+[ 86%] [32mBuilding CXX object CMakeFiles/vins_node.dir/src/rosNodeTest.cpp.o[0m
+[ 91%] [32m[1mLinking CXX executable kitti_gps_test[0m
+[ 91%] Built target kitti_gps_test
+[ 95%] [32m[1mLinking CXX executable kitti_odom_test[0m
+[ 95%] Built target kitti_odom_test
+[100%] [32m[1mLinking CXX executable vins_node[0m
+[100%] Built target vins_node
+-- Install configuration: "Release"
+-- Execute custom install script
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/vins/launch/vins_rviz.launch.xml
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/lib/vins/vins_node
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/ament_index/resource_index/package_run_dependencies/vins
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/ament_index/resource_index/parent_prefix_path/vins
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/vins/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/vins/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/vins/environment/path.sh
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/vins/environment/path.dsv
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/vins/local_setup.bash
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/vins/local_setup.sh
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/vins/local_setup.zsh
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/vins/local_setup.dsv
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/vins/share/vins/package.dsv
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/ament_index/resource_index/packages/vins
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/vins/cmake/vinsConfig.cmake
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/vins/cmake/vinsConfig-version.cmake
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/vins/package.xml

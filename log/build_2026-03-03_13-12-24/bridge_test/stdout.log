@@ -1,0 +1,53 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_cyclonedds_cpp: 2.2.3 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)
+-- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+-- Found traj_utils: 0.0.0 (/home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/cmake)
+-- Found quadrotor_msgs: 0.0.0 (/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/cmake)
+-- Configuring done (1.9s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/hanks/ego_planner_ros_jazzy/build/bridge_test
+[ 50%] [32mBuilding CXX object CMakeFiles/subscriber_bspline.dir/src/test1.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/subscriber.dir/src/test.cpp.o[0m
+[ 75%] [32m[1mLinking CXX executable subscriber_bspline[0m
+[ 75%] Built target subscriber_bspline
+[100%] [32m[1mLinking CXX executable subscriber[0m
+[100%] Built target subscriber
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/bridge_test/lib/bridge_test/subscriber
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/bridge_test/lib/bridge_test/subscriber_bspline
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/bridge_test/share/ament_index/resource_index/package_run_dependencies/bridge_test
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/bridge_test/share/ament_index/resource_index/parent_prefix_path/bridge_test
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/bridge_test/share/bridge_test/environment/ament_prefix_path.sh
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/bridge_test/share/bridge_test/environment/ament_prefix_path.dsv
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/bridge_test/share/bridge_test/environment/path.sh
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/bridge_test/share/bridge_test/environment/path.dsv
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/bridge_test/share/bridge_test/local_setup.bash
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/bridge_test/share/bridge_test/local_setup.sh
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/bridge_test/share/bridge_test/local_setup.zsh
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/bridge_test/share/bridge_test/local_setup.dsv
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/bridge_test/share/bridge_test/package.dsv
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/bridge_test/share/ament_index/resource_index/packages/bridge_test
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/bridge_test/share/bridge_test/cmake/bridge_testConfig.cmake
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/bridge_test/share/bridge_test/cmake/bridge_testConfig-version.cmake
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/bridge_test/share/bridge_test/package.xml

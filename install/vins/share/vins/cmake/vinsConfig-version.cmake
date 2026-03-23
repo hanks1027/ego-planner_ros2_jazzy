@@ -1,0 +1,1 @@
+/home/hanks/ego_planner_ros_jazzy/build/vins/ament_cmake_core/vinsConfig-version.cmake

@@ -1,0 +1,24 @@
+[ 73%] Built target vins_lib
+[ 82%] Built target kitti_gps_test
+[ 91%] Built target vins_node
+[100%] Built target kitti_odom_test
+-- Install configuration: "Release"
+-- Execute custom install script
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/vins/launch/fast_drone_250.launch.xml
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/vins/launch/vins_rviz.launch.xml
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/lib/vins/vins_node
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/ament_index/resource_index/package_run_dependencies/vins
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/ament_index/resource_index/parent_prefix_path/vins
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/vins/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/vins/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/vins/environment/path.sh
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/vins/environment/path.dsv
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/vins/local_setup.bash
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/vins/local_setup.sh
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/vins/local_setup.zsh
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/vins/local_setup.dsv
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/vins/share/vins/package.dsv
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/ament_index/resource_index/packages/vins
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/vins/cmake/vinsConfig.cmake
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/vins/cmake/vinsConfig-version.cmake
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/vins/share/vins/package.xml

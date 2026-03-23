@@ -1,0 +1,40 @@
+[0mCMake Deprecation Warning at /opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_target_interfaces.cmake:32 (message):
+  Use rosidl_get_typesupport_target() and target_link_libraries() instead of
+  rosidl_target_interfaces().  i.e:
+
+    rosidl_get_typesupport_target(cpp_typesupport_target "${PROJECT_NAME}" "rosidl_typesupport_cpp")
+    target_link_libraries(${PROJECT_NAME}_node "${cpp_typesupport_target}")
+
+Call Stack (most recent call first):
+  CMakeLists.txt:76 (rosidl_target_interfaces)
+
+[0m
+In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/src/polynomial_traj.cpp:2[m[K:
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kvoid PolynomialTraj::[01;32m[Kinit[m[K()[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/include/traj_utils/polynomial_traj.h:47:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+   47 |     for (int i = 0; [01;35m[Ki < times.size()[m[K; ++i)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kdouble PolynomialTraj::[01;32m[KgetLength[m[K()[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/include/traj_utils/polynomial_traj.h:186:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<double, 3, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  186 |     for (int i = 1; [01;35m[Ki < traj_vec3d.size()[m[K; ++i)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kdouble PolynomialTraj::[01;32m[KgetAccCost[m[K()[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/include/traj_utils/polynomial_traj.h:206:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  206 |     for (int s = 0; [01;35m[Ks < times.size()[m[K; ++s)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kdouble PolynomialTraj::[01;32m[KgetJerk[m[K()[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/include/traj_utils/polynomial_traj.h:221:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  221 |     for (int s = 0; [01;35m[Ks < times.size()[m[K; ++s)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kvoid PolynomialTraj::[01;32m[KgetMeanAndMaxVel[m[K(double&, double&)[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/include/traj_utils/polynomial_traj.h:254:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  254 |     for (int s = 0; [01;35m[Ks < times.size()[m[K; ++s)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kvoid PolynomialTraj::[01;32m[KgetMeanAndMaxAcc[m[K(double&, double&)[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/include/traj_utils/polynomial_traj.h:293:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  293 |     for (int s = 0; [01;35m[Ks < times.size()[m[K; ++s)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/src/planning_visualization.cpp:[m[K In member function ‘[01m[Kvoid ego_planner::PlanningVisualization::[01;32m[KdisplayMultiInitPathList[m[K(std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >, double)[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_so/src/planning_visualization.cpp:195:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  195 |     for ( int id=0; [01;35m[Kid<init_trajs.size()[m[K; id++ )
+      |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K

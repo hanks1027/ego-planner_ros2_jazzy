@@ -1,0 +1,255 @@
+[0.040s] Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/traj_utils': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_z -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hanks/ego_planner_ros_jazzy/install/traj_utils
+[0.059s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.088s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.151s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.161s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.198s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.210s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.226s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.244s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.297s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.299s] -- Found rmw_cyclonedds_cpp: 2.2.3 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)
+[0.316s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.361s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.370s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[0.400s] [33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/pcl/Modules/FindFLANN.cmake:45 (find_package):
+[0.400s]   Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT
+[0.400s]   variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the
+[0.400s]   cmake_policy command to set the policy and suppress this warning.
+[0.400s] 
+[0.400s]   CMake variable FLANN_ROOT is set to:
+[0.400s] 
+[0.400s]     /usr
+[0.400s] 
+[0.400s]   For compatibility, find_package is ignoring the variable, but code in a
+[0.400s]   .cmake module might still use it.
+[0.401s] Call Stack (most recent call first):
+[0.401s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:261 (find_package)
+[0.401s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:306 (find_flann)
+[0.401s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:570 (find_external_library)
+[0.401s]   CMakeLists.txt:93 (find_package)
+[0.401s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.401s] [0m
+[0.401s] -- Found flann version 1.9.2
+[0.833s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[0.839s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[1.396s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.402s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[1.913s] -- Found Qhull version 8.0.2
+[2.385s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.812s] -- looking for PCL_COMMON
+[2.812s] -- looking for PCL_KDTREE
+[2.813s] -- looking for PCL_OCTREE
+[2.813s] -- looking for PCL_SEARCH
+[2.813s] -- looking for PCL_SAMPLE_CONSENSUS
+[2.813s] -- looking for PCL_FILTERS
+[2.814s] -- looking for PCL_2D
+[2.814s] -- looking for PCL_GEOMETRY
+[2.814s] -- looking for PCL_IO
+[2.815s] -- looking for PCL_FEATURES
+[2.815s] -- looking for PCL_ML
+[2.815s] -- looking for PCL_SEGMENTATION
+[2.816s] -- looking for PCL_VISUALIZATION
+[2.816s] -- looking for PCL_SURFACE
+[2.816s] -- looking for PCL_REGISTRATION
+[2.817s] -- looking for PCL_KEYPOINTS
+[2.817s] -- looking for PCL_TRACKING
+[2.817s] -- looking for PCL_RECOGNITION
+[2.818s] -- looking for PCL_STEREO
+[2.818s] -- looking for PCL_APPS
+[2.819s] -- looking for PCL_IN_HAND_SCANNER
+[2.819s] -- looking for PCL_MODELER
+[2.819s] -- looking for PCL_POINT_CLOUD_EDITOR
+[2.819s] -- looking for PCL_OUTOFCORE
+[2.820s] -- looking for PCL_PEOPLE
+[2.821s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[2.828s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[3.102s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[3.329s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.422s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.423s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[3.651s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[3.680s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[3.687s] -- Added test 'copyright' to check source files copyright and LICENSE
+[3.688s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.689s] -- Configured cppcheck include dirs: /home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_z/include
+[3.690s] -- Configured cppcheck exclude dirs and/or files: 
+[3.690s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[3.690s] -- Configured cpplint exclude dirs and/or files: 
+[3.690s] -- Added test 'lint_cmake' to check CMake code style
+[3.691s] -- Added test 'uncrustify' to check C / C++ code style
+[3.691s] -- Configured uncrustify additional arguments: 
+[3.691s] -- Added test 'xmllint' to check XML markup files
+[3.694s] -- Configuring done (3.6s)
+[3.738s] -- Generating done (0.0s)
+[3.747s] -- Build files have been written to: /home/hanks/ego_planner_ros_jazzy/build/traj_utils
+[3.766s] Invoked command in '/home/hanks/ego_planner_ros_jazzy/build/traj_utils' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_z -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hanks/ego_planner_ros_jazzy/install/traj_utils
+[3.768s] Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/traj_utils': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hanks/ego_planner_ros_jazzy/build/traj_utils -- -j16 -l16
+[3.816s] [  1%] Built target traj_utils__rosidl_generator_type_description
+[3.826s] [  1%] Built target ament_cmake_python_symlink_traj_utils
+[3.838s] [  3%] Built target traj_utils__cpp
+[3.843s] [ 24%] Built target traj_utils__rosidl_generator_c
+[3.866s] [ 40%] Built target traj_utils__rosidl_typesupport_introspection_c
+[3.866s] [ 42%] Built target traj_utils__rosidl_typesupport_introspection_cpp
+[3.868s] [ 51%] Built target traj_utils__rosidl_typesupport_c
+[3.871s] [ 79%] Built target traj_utils__rosidl_typesupport_cpp
+[3.872s] [ 79%] Built target traj_utils__rosidl_typesupport_fastrtps_cpp
+[3.872s] [ 79%] Built target traj_utils__rosidl_typesupport_fastrtps_c
+[3.890s] [ 79%] Built target traj_utils
+[3.910s] [ 81%] Built target traj_utils__py
+[3.931s] [ 83%] [32mBuilding C object CMakeFiles/traj_utils__rosidl_generator_py.dir/rosidl_generator_py/traj_utils/msg/_multi_bsplines_s.c.o[0m
+[3.932s] [ 87%] [32mBuilding C object CMakeFiles/traj_utils__rosidl_generator_py.dir/rosidl_generator_py/traj_utils/msg/_data_disp_s.c.o[0m
+[3.933s] [ 87%] [32mBuilding C object CMakeFiles/traj_utils__rosidl_generator_py.dir/rosidl_generator_py/traj_utils/msg/_bspline_s.c.o[0m
+[4.001s] running egg_info
+[4.015s] writing traj_utils.egg-info/PKG-INFO
+[4.015s] writing dependency_links to traj_utils.egg-info/dependency_links.txt
+[4.015s] writing top-level names to traj_utils.egg-info/top_level.txt
+[4.056s] reading manifest file 'traj_utils.egg-info/SOURCES.txt'
+[4.056s] writing manifest file 'traj_utils.egg-info/SOURCES.txt'
+[4.082s] [ 87%] Built target ament_cmake_python_build_traj_utils_egg
+[4.109s] [ 88%] [32m[1mLinking C shared library libtraj_utils__rosidl_generator_py.so[0m
+[4.145s] [ 88%] Built target traj_utils__rosidl_generator_py
+[4.165s] [ 92%] [32mBuilding C object CMakeFiles/traj_utils_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/traj_utils/_traj_utils_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[4.165s] [ 92%] [32mBuilding C object CMakeFiles/traj_utils_s__rosidl_typesupport_c.dir/rosidl_generator_py/traj_utils/_traj_utils_s.ep.rosidl_typesupport_c.c.o[0m
+[4.166s] [ 94%] [32mBuilding C object CMakeFiles/traj_utils_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/traj_utils/_traj_utils_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[4.262s] [100%] [32m[1mLinking C shared module rosidl_generator_py/traj_utils/traj_utils_s__rosidl_typesupport_c.so[0m
+[4.262s] [100%] [32m[1mLinking C shared module rosidl_generator_py/traj_utils/traj_utils_s__rosidl_typesupport_fastrtps_c.so[0m
+[4.262s] [100%] [32m[1mLinking C shared module rosidl_generator_py/traj_utils/traj_utils_s__rosidl_typesupport_introspection_c.so[0m
+[4.288s] [100%] Built target traj_utils_s__rosidl_typesupport_introspection_c
+[4.290s] [100%] Built target traj_utils_s__rosidl_typesupport_c
+[4.292s] [100%] Built target traj_utils_s__rosidl_typesupport_fastrtps_c
+[4.301s] Invoked command in '/home/hanks/ego_planner_ros_jazzy/build/traj_utils' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hanks/ego_planner_ros_jazzy/build/traj_utils -- -j16 -l16
+[4.302s] Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/traj_utils': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hanks/ego_planner_ros_jazzy/build/traj_utils
+[4.307s] -- Install configuration: "Release"
+[4.308s] -- Execute custom install script
+[4.308s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/ament_index/resource_index/rosidl_interfaces/traj_utils
+[4.308s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/msg/Bspline.json
+[4.308s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/msg/DataDisp.json
+[4.308s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/msg/MultiBsplines.json
+[4.309s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/bspline.h
+[4.309s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/data_disp.h
+[4.309s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/bspline__functions.h
+[4.309s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/bspline__struct.h
+[4.309s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/bspline__type_support.h
+[4.309s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/data_disp__functions.h
+[4.309s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/data_disp__struct.h
+[4.310s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/data_disp__type_support.h
+[4.310s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/multi_bsplines__functions.h
+[4.310s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/multi_bsplines__struct.h
+[4.310s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/multi_bsplines__type_support.h
+[4.310s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/multi_bsplines.h
+[4.310s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/rosidl_generator_c__visibility_control.h
+[4.310s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/environment/library_path.sh
+[4.310s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/environment/library_path.dsv
+[4.310s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/bspline__rosidl_typesupport_fastrtps_c.h
+[4.311s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/data_disp__rosidl_typesupport_fastrtps_c.h
+[4.311s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/multi_bsplines__rosidl_typesupport_fastrtps_c.h
+[4.311s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[4.311s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/bspline.hpp
+[4.311s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/data_disp.hpp
+[4.311s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/bspline__builder.hpp
+[4.311s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/bspline__struct.hpp
+[4.311s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/bspline__traits.hpp
+[4.311s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/bspline__type_support.hpp
+[4.312s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/data_disp__builder.hpp
+[4.312s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/data_disp__struct.hpp
+[4.312s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/data_disp__traits.hpp
+[4.312s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/data_disp__type_support.hpp
+[4.312s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/multi_bsplines__builder.hpp
+[4.312s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/multi_bsplines__struct.hpp
+[4.312s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/multi_bsplines__traits.hpp
+[4.312s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/multi_bsplines__type_support.hpp
+[4.312s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/multi_bsplines.hpp
+[4.312s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/rosidl_generator_cpp__visibility_control.hpp
+[4.313s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/bspline__rosidl_typesupport_fastrtps_cpp.hpp
+[4.313s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/data_disp__rosidl_typesupport_fastrtps_cpp.hpp
+[4.313s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/multi_bsplines__rosidl_typesupport_fastrtps_cpp.hpp
+[4.313s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[4.313s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/bspline__rosidl_typesupport_introspection_c.h
+[4.313s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/data_disp__rosidl_typesupport_introspection_c.h
+[4.313s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/multi_bsplines__rosidl_typesupport_introspection_c.h
+[4.313s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[4.314s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/bspline__rosidl_typesupport_introspection_cpp.hpp
+[4.314s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/data_disp__rosidl_typesupport_introspection_cpp.hpp
+[4.314s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/include/traj_utils/traj_utils/msg/detail/multi_bsplines__rosidl_typesupport_introspection_cpp.hpp
+[4.314s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/environment/pythonpath.sh
+[4.314s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/environment/pythonpath.dsv
+[4.315s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/python3.12/site-packages/traj_utils-0.0.0-py3.12.egg-info/PKG-INFO
+[4.315s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/python3.12/site-packages/traj_utils-0.0.0-py3.12.egg-info/SOURCES.txt
+[4.315s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/python3.12/site-packages/traj_utils-0.0.0-py3.12.egg-info/dependency_links.txt
+[4.315s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/python3.12/site-packages/traj_utils-0.0.0-py3.12.egg-info/top_level.txt
+[4.315s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/python3.12/site-packages/traj_utils/__init__.py
+[4.316s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/python3.12/site-packages/traj_utils/_traj_utils_s.ep.rosidl_typesupport_c.c
+[4.316s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/python3.12/site-packages/traj_utils/_traj_utils_s.ep.rosidl_typesupport_fastrtps_c.c
+[4.316s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/python3.12/site-packages/traj_utils/_traj_utils_s.ep.rosidl_typesupport_introspection_c.c
+[4.316s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/python3.12/site-packages/traj_utils/msg/__init__.py
+[4.316s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/python3.12/site-packages/traj_utils/msg/_bspline.py
+[4.316s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/python3.12/site-packages/traj_utils/msg/_bspline_s.c
+[4.316s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/python3.12/site-packages/traj_utils/msg/_data_disp.py
+[4.316s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/python3.12/site-packages/traj_utils/msg/_data_disp_s.c
+[4.317s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/python3.12/site-packages/traj_utils/msg/_multi_bsplines.py
+[4.317s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/python3.12/site-packages/traj_utils/msg/_multi_bsplines_s.c
+[4.317s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/python3.12/site-packages/traj_utils/traj_utils_s__rosidl_typesupport_c.so
+[4.317s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/python3.12/site-packages/traj_utils/traj_utils_s__rosidl_typesupport_fastrtps_c.so
+[4.317s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/python3.12/site-packages/traj_utils/traj_utils_s__rosidl_typesupport_introspection_c.so
+[4.317s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/python3.12/site-packages/traj_utils/traj_utils_s__rosidl_typesupport_fastrtps_c.so
+[4.317s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/python3.12/site-packages/traj_utils/traj_utils_s__rosidl_typesupport_introspection_c.so
+[4.318s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/python3.12/site-packages/traj_utils/traj_utils_s__rosidl_typesupport_c.so
+[4.318s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/msg/Bspline.idl
+[4.318s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/msg/DataDisp.idl
+[4.318s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/msg/MultiBsplines.idl
+[4.318s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/msg/Bspline.msg
+[4.318s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/msg/DataDisp.msg
+[4.319s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/msg/MultiBsplines.msg
+[4.319s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/ament_index/resource_index/package_run_dependencies/traj_utils
+[4.319s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/ament_index/resource_index/parent_prefix_path/traj_utils
+[4.319s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/environment/ament_prefix_path.sh
+[4.319s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/environment/ament_prefix_path.dsv
+[4.319s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/environment/path.sh
+[4.320s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/environment/path.dsv
+[4.320s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/local_setup.bash
+[4.320s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/local_setup.sh
+[4.320s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/local_setup.zsh
+[4.320s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/local_setup.dsv
+[4.320s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/package.dsv
+[4.329s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/ament_index/resource_index/packages/traj_utils
+[4.329s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/cmake/rosidl_cmake-extras.cmake
+[4.329s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/cmake/ament_cmake_export_dependencies-extras.cmake
+[4.329s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/cmake/ament_cmake_export_include_directories-extras.cmake
+[4.329s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/cmake/ament_cmake_export_libraries-extras.cmake
+[4.329s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/cmake/ament_cmake_export_targets-extras.cmake
+[4.330s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[4.330s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[4.330s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/cmake/traj_utilsConfig.cmake
+[4.330s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/cmake/traj_utilsConfig-version.cmake
+[4.330s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/package.xml
+[4.330s] -- Up-to-date: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/libtraj_utils__rosidl_generator_c.so
+[4.331s] -- Up-to-date: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/libtraj_utils__rosidl_typesupport_fastrtps_c.so
+[4.331s] -- Up-to-date: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/libtraj_utils__rosidl_typesupport_fastrtps_cpp.so
+[4.332s] -- Up-to-date: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/libtraj_utils__rosidl_typesupport_introspection_c.so
+[4.332s] -- Up-to-date: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/libtraj_utils__rosidl_typesupport_c.so
+[4.332s] -- Up-to-date: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/libtraj_utils__rosidl_typesupport_introspection_cpp.so
+[4.332s] -- Up-to-date: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/libtraj_utils__rosidl_typesupport_cpp.so
+[4.356s] Listing '/home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/python3.12/site-packages/traj_utils'...
+[4.356s] Compiling '/home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/python3.12/site-packages/traj_utils/__init__.py'...
+[4.356s] Listing '/home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/python3.12/site-packages/traj_utils/msg'...
+[4.360s] -- Installing: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/libtraj_utils__rosidl_generator_py.so
+[4.360s] -- Set non-toolchain portion of runtime path of "/home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/libtraj_utils__rosidl_generator_py.so" to ""
+[4.361s] -- Up-to-date: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/cmake/export_traj_utils__rosidl_generator_cExport.cmake
+[4.361s] -- Up-to-date: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/cmake/export_traj_utils__rosidl_generator_cExport-release.cmake
+[4.361s] -- Up-to-date: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/cmake/export_traj_utils__rosidl_typesupport_fastrtps_cExport.cmake
+[4.361s] -- Up-to-date: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/cmake/export_traj_utils__rosidl_typesupport_fastrtps_cExport-release.cmake
+[4.361s] -- Up-to-date: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/cmake/export_traj_utils__rosidl_generator_cppExport.cmake
+[4.361s] -- Up-to-date: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/cmake/export_traj_utils__rosidl_typesupport_fastrtps_cppExport.cmake
+[4.361s] -- Up-to-date: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/cmake/export_traj_utils__rosidl_typesupport_fastrtps_cppExport-release.cmake
+[4.361s] -- Up-to-date: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/cmake/traj_utils__rosidl_typesupport_introspection_cExport.cmake
+[4.361s] -- Up-to-date: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/cmake/traj_utils__rosidl_typesupport_introspection_cExport-release.cmake
+[4.361s] -- Up-to-date: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/cmake/traj_utils__rosidl_typesupport_cExport.cmake
+[4.361s] -- Up-to-date: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/cmake/traj_utils__rosidl_typesupport_cExport-release.cmake
+[4.361s] -- Up-to-date: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/cmake/traj_utils__rosidl_typesupport_introspection_cppExport.cmake
+[4.362s] -- Up-to-date: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/cmake/traj_utils__rosidl_typesupport_introspection_cppExport-release.cmake
+[4.362s] -- Up-to-date: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/cmake/traj_utils__rosidl_typesupport_cppExport.cmake
+[4.362s] -- Up-to-date: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/cmake/traj_utils__rosidl_typesupport_cppExport-release.cmake
+[4.362s] -- Up-to-date: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/cmake/export_traj_utils__rosidl_generator_pyExport.cmake
+[4.362s] -- Up-to-date: /home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/cmake/export_traj_utils__rosidl_generator_pyExport-release.cmake
+[4.363s] Invoked command in '/home/hanks/ego_planner_ros_jazzy/build/traj_utils' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hanks/ego_planner_ros_jazzy/build/traj_utils

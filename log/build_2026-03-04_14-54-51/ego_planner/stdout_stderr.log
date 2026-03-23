@@ -1,0 +1,372 @@
+-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_cyclonedds_cpp: 2.2.3 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)
+-- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+-- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+-- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+-- Found quadrotor_msgs: 0.0.0 (/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/cmake)
+-- Found traj_utils: 0.0.0 (/home/hanks/ego_planner_ros_jazzy/install/traj_utils/share/traj_utils/cmake)
+-- Found cv_bridge: 4.1.0 (/opt/ros/jazzy/share/cv_bridge/cmake)
+-- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)
+-- Found visualization_msgs: 5.3.6 (/opt/ros/jazzy/share/visualization_msgs/cmake)
+[33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/pcl/Modules/FindFLANN.cmake:45 (find_package):
+  Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT
+  variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the
+  cmake_policy command to set the policy and suppress this warning.
+
+  CMake variable FLANN_ROOT is set to:
+
+    /usr
+
+  For compatibility, find_package is ignoring the variable, but code in a
+  .cmake module might still use it.
+Call Stack (most recent call first):
+  /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:261 (find_package)
+  /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:306 (find_flann)
+  /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:570 (find_external_library)
+  CMakeLists.txt:21 (find_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+[0m
+-- Found flann version 1.9.2
+-- Found Eigen3: /usr/include/eigen3 (found version "3.4.0") 
+-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+-- Found Qhull version 8.0.2
+-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+-- looking for PCL_COMMON
+-- looking for PCL_KDTREE
+-- looking for PCL_OCTREE
+-- looking for PCL_SEARCH
+-- looking for PCL_SAMPLE_CONSENSUS
+-- looking for PCL_FILTERS
+-- looking for PCL_2D
+-- looking for PCL_GEOMETRY
+-- looking for PCL_IO
+-- looking for PCL_FEATURES
+-- looking for PCL_ML
+-- looking for PCL_SEGMENTATION
+-- looking for PCL_VISUALIZATION
+-- looking for PCL_SURFACE
+-- looking for PCL_REGISTRATION
+-- looking for PCL_KEYPOINTS
+-- looking for PCL_TRACKING
+-- looking for PCL_RECOGNITION
+-- looking for PCL_STEREO
+-- looking for PCL_APPS
+-- looking for PCL_IN_HAND_SCANNER
+-- looking for PCL_MODELER
+-- looking for PCL_POINT_CLOUD_EDITOR
+-- looking for PCL_OUTOFCORE
+-- looking for PCL_PEOPLE
+-- Found message_filters: 4.11.10 (/opt/ros/jazzy/share/message_filters/cmake)
+-- Found pcl_msgs: 1.0.0 (/opt/ros/jazzy/share/pcl_msgs/cmake)
+-- Found bspline_opt: 0.0.0 (/home/hanks/ego_planner_ros_jazzy/install/bspline_opt/share/bspline_opt/cmake)
+-- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+-- Found Eigen3: TRUE (found version "3.4.0") 
+-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+-- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+-- Added test 'copyright' to check source files copyright and LICENSE
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: /home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/include;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/rcutils::rcutils;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/rosidl_typesupport_fastrtps_c::rosidl_typesupport_fastrtps_c;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/rosidl_typesupport_introspection_c::rosidl_typesupport_introspection_c;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/fastcdr;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/rmw::rmw;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/rosidl_runtime_cpp::rosidl_runtime_cpp;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/rosidl_typesupport_fastrtps_cpp::rosidl_typesupport_fastrtps_cpp;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/rosidl_runtime_c::rosidl_runtime_c;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/rosidl_typesupport_interface::rosidl_typesupport_interface;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/rosidl_typesupport_introspection_cpp::rosidl_typesupport_introspection_cpp;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/builtin_interfaces::builtin_interfaces__rosidl_generator_c;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/builtin_interfaces::builtin_interfaces__rosidl_generator_cpp;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/std_msgs::std_msgs__rosidl_generator_c;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/std_msgs::std_msgs__rosidl_typesupport_fastrtps_c;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/builtin_interfaces::builtin_interfaces__rosidl_typesupport_fastrtps_c;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/std_msgs::std_msgs__rosidl_typesupport_introspection_c;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/builtin_interfaces::builtin_interfaces__rosidl_typesupport_introspection_c;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/std_msgs::std_msgs__rosidl_typesupport_c;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/builtin_interfaces::builtin_interfaces__rosidl_typesupport_c;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/std_msgs::std_msgs__rosidl_generator_cpp;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/std_msgs::std_msgs__rosidl_typesupport_fastrtps_cpp;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/builtin_interfaces::builtin_interfaces__rosidl_typesupport_fastrtps_cpp;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/std_msgs::std_msgs__rosidl_typesupport_introspection_cpp;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/builtin_interfaces::builtin_interfaces__rosidl_typesupport_introspection_cpp;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/geometry_msgs::geometry_msgs__rosidl_generator_c;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/geometry_msgs::geometry_msgs__rosidl_generator_cpp;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/std_msgs::std_msgs__rosidl_typesupport_cpp;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/builtin_interfaces::builtin_interfaces__rosidl_typesupport_cpp;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/dl;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/atomic;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/rosidl_dynamic_typesupport::rosidl_dynamic_typesupport;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/rosidl_typesupport_c::rosidl_typesupport_c;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/../traj_utils_so/include;/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/../traj_utils_z/include
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'cpplint' to check C / C++ code against the Google style
+-- Configured cpplint exclude dirs and/or files: 
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Configured 'flake8' exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done (2.4s)
+-- Generating done (0.3s)
+-- Build files have been written to: /home/hanks/ego_planner_ros_jazzy/build/ego_planner
+[ 16%] [32mBuilding CXX object CMakeFiles/ego_planner_node.dir/src/ego_planner_node.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/ego_planner_node.dir/src/ego_replan_fsm.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/ego_planner_node.dir/src/planner_manager.cpp.o[0m
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_generator_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_fastrtps_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_introspection_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_fastrtps_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_introspection_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_generator_py.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_generator_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_typesupport_fastrtps_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_typesupport_introspection_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_typesupport_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_typesupport_fastrtps_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_typesupport_introspection_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_typesupport_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_generator_py.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/librosidl_runtime_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/librcutils.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/librosidl_typesupport_fastrtps_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/librosidl_typesupport_fastrtps_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/librmw.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/librosidl_typesupport_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/librosidl_typesupport_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/libtraj_utils__rosidl_generator_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/libtraj_utils__rosidl_typesupport_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/libtraj_utils__rosidl_typesupport_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_generator_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_generator_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_fastrtps_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_fastrtps_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_introspection_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_introspection_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_fastrtps_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_fastrtps_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_introspection_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_introspection_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_generator_py.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_generator_py.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_generator_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_generator_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_typesupport_fastrtps_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_typesupport_fastrtps_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_typesupport_introspection_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_typesupport_introspection_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_typesupport_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_typesupport_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_typesupport_fastrtps_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_typesupport_fastrtps_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_typesupport_introspection_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_typesupport_introspection_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_typesupport_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_typesupport_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_generator_py.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_generator_py.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/librosidl_runtime_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/librosidl_runtime_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/librcutils.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/librcutils.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/librosidl_typesupport_fastrtps_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/librosidl_typesupport_fastrtps_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/librosidl_typesupport_fastrtps_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/librosidl_typesupport_fastrtps_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/librmw.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/librmw.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/librosidl_typesupport_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/librosidl_typesupport_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/librosidl_typesupport_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/librosidl_typesupport_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/libtraj_utils__rosidl_generator_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/libtraj_utils__rosidl_generator_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/libtraj_utils__rosidl_typesupport_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/libtraj_utils__rosidl_typesupport_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/libtraj_utils__rosidl_typesupport_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/libtraj_utils__rosidl_typesupport_cpp.so: not a directory
+[ 66%] [32mBuilding CXX object CMakeFiles/traj_server.dir/src/traj_server.cpp.o[0m
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_generator_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_fastrtps_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_introspection_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_fastrtps_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_introspection_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_generator_py.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_generator_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_typesupport_fastrtps_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_typesupport_introspection_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_typesupport_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_typesupport_fastrtps_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_typesupport_introspection_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_typesupport_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/libgeometry_msgs__rosidl_generator_py.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/librosidl_runtime_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/librcutils.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/librosidl_typesupport_fastrtps_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/librosidl_typesupport_fastrtps_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/librmw.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/librosidl_typesupport_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/opt/ros/jazzy/lib/librosidl_typesupport_cpp.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/libtraj_utils__rosidl_generator_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/libtraj_utils__rosidl_typesupport_c.so: not a directory
+[01m[Kcc1plus:[m[K [01;35m[Kwarning: [m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils/lib/libtraj_utils__rosidl_typesupport_cpp.so: not a directory
+In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/path_searching/include/path_searching/dyn_a_star.h:9[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/include/bspline_opt/bspline_optimizer.h:5[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/include/plan_manage/planner_manager.h:6[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/src/planner_manager.cpp:2[m[K:
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/plan_env/include/plan_env/grid_map.h:45:27:[m[K [01;35m[Kwarning: [m[K‘[01m[Ktemplate<class _Arg, class _Result> struct std::unary_function[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+   45 | struct matrix_hash : std::[01;35m[Kunary_function[m[K<T, size_t> {
+      |                           [01;35m[K^~~~~~~~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/13/string:49[m[K,
+                 from [01m[K/usr/include/c++/13/bits/locale_classes.h:40[m[K,
+                 from [01m[K/usr/include/c++/13/bits/ios_base.h:41[m[K,
+                 from [01m[K/usr/include/c++/13/ios:44[m[K,
+                 from [01m[K/usr/include/c++/13/istream:40[m[K,
+                 from [01m[K/usr/include/c++/13/sstream:40[m[K,
+                 from [01m[K/usr/include/c++/13/complex:45[m[K,
+                 from [01m[K/usr/include/eigen3/Eigen/Core:50[m[K,
+                 from [01m[K/usr/include/eigen3/Eigen/Dense:1[m[K,
+                 from [01m[K/usr/include/eigen3/Eigen/Eigen:1[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/include/bspline_opt/bspline_optimizer.h:4[m[K:
+[01m[K/usr/include/c++/13/bits/stl_function.h:117:12:[m[K [01;36m[Knote: [m[Kdeclared here
+  117 |     struct [01;36m[Kunary_function[m[K
+      |            [01;36m[K^~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/path_searching/include/path_searching/dyn_a_star.h:9[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/include/bspline_opt/bspline_optimizer.h:5[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/include/plan_manage/ego_replan_fsm.h:17[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/src/ego_replan_fsm.cpp:2[m[K:
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/plan_env/include/plan_env/grid_map.h:45:27:[m[K [01;35m[Kwarning: [m[K‘[01m[Ktemplate<class _Arg, class _Result> struct std::unary_function[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+   45 | struct matrix_hash : std::[01;35m[Kunary_function[m[K<T, size_t> {
+      |                           [01;35m[K^~~~~~~~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/13/string:49[m[K,
+                 from [01m[K/usr/include/c++/13/bits/locale_classes.h:40[m[K,
+                 from [01m[K/usr/include/c++/13/bits/ios_base.h:41[m[K,
+                 from [01m[K/usr/include/c++/13/ios:44[m[K,
+                 from [01m[K/usr/include/c++/13/istream:40[m[K,
+                 from [01m[K/usr/include/c++/13/sstream:40[m[K,
+                 from [01m[K/usr/include/c++/13/complex:45[m[K,
+                 from [01m[K/usr/include/eigen3/Eigen/Core:50[m[K,
+                 from [01m[K/usr/include/eigen3/Eigen/Dense:1[m[K,
+                 from [01m[K/usr/include/eigen3/Eigen/Eigen:1[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/include/plan_manage/ego_replan_fsm.h:4[m[K:
+[01m[K/usr/include/c++/13/bits/stl_function.h:117:12:[m[K [01;36m[Knote: [m[Kdeclared here
+  117 |     struct [01;36m[Kunary_function[m[K
+      |            [01;36m[K^~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/path_searching/include/path_searching/dyn_a_star.h:9[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/include/bspline_opt/bspline_optimizer.h:5[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/include/plan_manage/ego_replan_fsm.h:17[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/src/ego_planner_node.cpp:4[m[K:
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/plan_env/include/plan_env/grid_map.h:45:27:[m[K [01;35m[Kwarning: [m[K‘[01m[Ktemplate<class _Arg, class _Result> struct std::unary_function[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+   45 | struct matrix_hash : std::[01;35m[Kunary_function[m[K<T, size_t> {
+      |                           [01;35m[K^~~~~~~~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/13/bits/unique_ptr.h:37[m[K,
+                 from [01m[K/usr/include/c++/13/memory:78[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:169[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/src/ego_planner_node.cpp:1[m[K:
+[01m[K/usr/include/c++/13/bits/stl_function.h:117:12:[m[K [01;36m[Knote: [m[Kdeclared here
+  117 |     struct [01;36m[Kunary_function[m[K
+      |            [01;36m[K^~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/plan_container.hpp:9[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/include/bspline_opt/bspline_optimizer.h:11[m[K:
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kvoid PolynomialTraj::[01;32m[Kinit[m[K()[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:47:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double, std::allocator<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+   47 |     for (int i = 0; [01;35m[Ki < times.size()[m[K; ++i)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kdouble PolynomialTraj::[01;32m[KgetLength[m[K()[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:186:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<double, 3, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  186 |     for (int i = 1; [01;35m[Ki < traj_vec3d.size()[m[K; ++i)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kdouble PolynomialTraj::[01;32m[KgetAccCost[m[K()[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:206:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double, std::allocator<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  206 |     for (int s = 0; [01;35m[Ks < times.size()[m[K; ++s)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kdouble PolynomialTraj::[01;32m[KgetJerk[m[K()[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:221:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double, std::allocator<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  221 |     for (int s = 0; [01;35m[Ks < times.size()[m[K; ++s)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/plan_container.hpp:9[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/include/bspline_opt/bspline_optimizer.h:11[m[K:
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kvoid PolynomialTraj::[01;32m[Kinit[m[K()[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:47:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double, std::allocator<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+   47 |     for (int i = 0; [01;35m[Ki < times.size()[m[K; ++i)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kdouble PolynomialTraj::[01;32m[KgetLength[m[K()[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:186:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<double, 3, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  186 |     for (int i = 1; [01;35m[Ki < traj_vec3d.size()[m[K; ++i)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kdouble PolynomialTraj::[01;32m[KgetAccCost[m[K()[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:206:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double, std::allocator<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  206 |     for (int s = 0; [01;35m[Ks < times.size()[m[K; ++s)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kdouble PolynomialTraj::[01;32m[KgetJerk[m[K()[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:221:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double, std::allocator<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  221 |     for (int s = 0; [01;35m[Ks < times.size()[m[K; ++s)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kvoid PolynomialTraj::[01;32m[KgetMeanAndMaxVel[m[K(double&, double&)[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:254:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double, std::allocator<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  254 |     for (int s = 0; [01;35m[Ks < times.size()[m[K; ++s)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kvoid PolynomialTraj::[01;32m[KgetMeanAndMaxAcc[m[K(double&, double&)[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:293:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double, std::allocator<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  293 |     for (int s = 0; [01;35m[Ks < times.size()[m[K; ++s)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/plan_container.hpp:9[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/include/bspline_opt/bspline_optimizer.h:11[m[K:
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kvoid PolynomialTraj::[01;32m[Kinit[m[K()[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:47:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double, std::allocator<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+   47 |     for (int i = 0; [01;35m[Ki < times.size()[m[K; ++i)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kdouble PolynomialTraj::[01;32m[KgetLength[m[K()[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:186:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<double, 3, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  186 |     for (int i = 1; [01;35m[Ki < traj_vec3d.size()[m[K; ++i)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kdouble PolynomialTraj::[01;32m[KgetAccCost[m[K()[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:206:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double, std::allocator<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  206 |     for (int s = 0; [01;35m[Ks < times.size()[m[K; ++s)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kdouble PolynomialTraj::[01;32m[KgetJerk[m[K()[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:221:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double, std::allocator<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  221 |     for (int s = 0; [01;35m[Ks < times.size()[m[K; ++s)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kvoid PolynomialTraj::[01;32m[KgetMeanAndMaxVel[m[K(double&, double&)[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:254:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double, std::allocator<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  254 |     for (int s = 0; [01;35m[Ks < times.size()[m[K; ++s)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kvoid PolynomialTraj::[01;32m[KgetMeanAndMaxAcc[m[K(double&, double&)[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:293:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double, std::allocator<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  293 |     for (int s = 0; [01;35m[Ks < times.size()[m[K; ++s)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kvoid PolynomialTraj::[01;32m[KgetMeanAndMaxVel[m[K(double&, double&)[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:254:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double, std::allocator<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  254 |     for (int s = 0; [01;35m[Ks < times.size()[m[K; ++s)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kvoid PolynomialTraj::[01;32m[KgetMeanAndMaxAcc[m[K(double&, double&)[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:293:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double, std::allocator<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  293 |     for (int s = 0; [01;35m[Ks < times.size()[m[K; ++s)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[ 83%] [32m[1mLinking CXX executable traj_server[0m
+[ 83%] Built target traj_server
+[100%] [32m[1mLinking CXX executable ego_planner_node[0m
+[100%] Built target ego_planner_node
+-- Install configuration: "Release"
+-- Execute custom install script
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/lib/ego_planner/traj_server
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/lib/ego_planner/ego_planner_node
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ego_planner/launch/advanced_param.launch.py
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ego_planner/launch/advanced_param.xml
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ego_planner/launch/advanced_param_exp.launch.py
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ego_planner/launch/default.rviz
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ego_planner/launch/run_in_sim.launch
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ego_planner/launch/rviz.launch.xml
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ego_planner/launch/simple_run.launch
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ego_planner/launch/simulator.launch.py
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ego_planner/launch/simulator.xml
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ego_planner/launch/single_run_in_exp.launch.py
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ego_planner/launch/single_run_in_sim.launch
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ego_planner/launch/single_run_in_sim.launch.py
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ego_planner/launch/swarm.launch
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ego_planner/launch/swarm_large.launch
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ego_planner/config/random_forest.yaml
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ego_planner/config/ros2_ego_rviz.rviz
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ament_index/resource_index/package_run_dependencies/ego_planner
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ament_index/resource_index/parent_prefix_path/ego_planner
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ego_planner/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ego_planner/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ego_planner/environment/path.sh
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ego_planner/environment/path.dsv
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ego_planner/local_setup.bash
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ego_planner/local_setup.sh
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ego_planner/local_setup.zsh
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ego_planner/local_setup.dsv
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ego_planner/package.dsv
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ament_index/resource_index/packages/ego_planner
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ego_planner/cmake/ego_plannerConfig.cmake
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ego_planner/cmake/ego_plannerConfig-version.cmake
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/ego_planner/share/ego_planner/package.xml

@@ -1,0 +1,65 @@
+[0.016s] Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/new': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hanks/ego_planner_ros_jazzy/src/planner/new -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hanks/ego_planner_ros_jazzy/install/new
+[0.070s] -- The C compiler identification is GNU 13.3.0
+[0.111s] -- The CXX compiler identification is GNU 13.3.0
+[0.122s] -- Detecting C compiler ABI info
+[0.179s] -- Detecting C compiler ABI info - done
+[0.190s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.190s] -- Detecting C compile features
+[0.190s] -- Detecting C compile features - done
+[0.196s] -- Detecting CXX compiler ABI info
+[0.258s] -- Detecting CXX compiler ABI info - done
+[0.270s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.270s] -- Detecting CXX compile features
+[0.271s] -- Detecting CXX compile features - done
+[0.275s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.394s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.450s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.482s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.519s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.532s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.546s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.562s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.628s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.631s] -- Found rmw_cyclonedds_cpp: 2.2.3 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)
+[0.657s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.742s] -- Found quadrotor_msgs: 0.0.0 (/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/cmake)
+[0.831s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.985s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.986s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.986s] -- Configured cppcheck include dirs: 
+[0.986s] -- Configured cppcheck exclude dirs and/or files: 
+[0.987s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[0.988s] -- Configured cpplint exclude dirs and/or files: 
+[0.989s] -- Added test 'lint_cmake' to check CMake code style
+[0.989s] -- Added test 'uncrustify' to check C / C++ code style
+[0.990s] -- Configured uncrustify additional arguments: 
+[0.990s] -- Added test 'xmllint' to check XML markup files
+[0.991s] -- Configuring done (1.0s)
+[0.999s] -- Generating done (0.0s)
+[1.002s] -- Build files have been written to: /home/hanks/ego_planner_ros_jazzy/build/new
+[1.010s] Invoked command in '/home/hanks/ego_planner_ros_jazzy/build/new' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hanks/ego_planner_ros_jazzy/src/planner/new -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hanks/ego_planner_ros_jazzy/install/new
+[1.011s] Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/new': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hanks/ego_planner_ros_jazzy/build/new -- -j16 -l16
+[1.059s] [ 50%] [32mBuilding CXX object CMakeFiles/testpub.dir/src/testpub.cpp.o[0m
+[13.989s] [100%] [32m[1mLinking CXX executable testpub[0m
+[14.590s] [100%] Built target testpub
+[14.624s] Invoked command in '/home/hanks/ego_planner_ros_jazzy/build/new' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hanks/ego_planner_ros_jazzy/build/new -- -j16 -l16
+[14.625s] Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/new': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hanks/ego_planner_ros_jazzy/build/new
+[14.650s] -- Install configuration: ""
+[14.651s] -- Execute custom install script
+[14.653s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/new/lib/new/testpub
+[14.676s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/new/share/ament_index/resource_index/package_run_dependencies/new
+[14.701s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/new/share/ament_index/resource_index/parent_prefix_path/new
+[14.730s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/new/share/new/environment/ament_prefix_path.sh
+[14.758s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/new/share/new/environment/ament_prefix_path.dsv
+[14.785s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/new/share/new/environment/path.sh
+[14.814s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/new/share/new/environment/path.dsv
+[14.842s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/new/share/new/local_setup.bash
+[14.872s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/new/share/new/local_setup.sh
+[14.897s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/new/share/new/local_setup.zsh
+[14.914s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/new/share/new/local_setup.dsv
+[14.940s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/new/share/new/package.dsv
+[14.957s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/new/share/ament_index/resource_index/packages/new
+[14.970s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/new/share/new/cmake/newConfig.cmake
+[14.984s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/new/share/new/cmake/newConfig-version.cmake
+[14.997s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/new/share/new/package.xml
+[15.014s] Invoked command in '/home/hanks/ego_planner_ros_jazzy/build/new' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hanks/ego_planner_ros_jazzy/build/new

@@ -1,0 +1,45 @@
+In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/parameters.h:15[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.h:23[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/rosNodeTest.cpp:20[m[K:
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/../utility/utility.h:148:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  148 |     }[01;35m[K;[m[K
+      |      [01;35m[K^[m[K
+      |      [31m[K-[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/rosNodeTest.cpp:26:30:[m[K [01;35m[Kwarning: [m[K‘[01m[Ksensor_msgs::msg::Imu_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+   26 | queue<sensor_msgs::msg::Imu::[01;35m[KConstPtr[m[K> imu_buf;
+      |                              [01;35m[K^~~~~~~~[m[K
+In file included from [01m[K/opt/ros/jazzy/include/sensor_msgs/sensor_msgs/msg/imu.hpp:7[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/utility/visualization.h:16[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/rosNodeTest.cpp:22[m[K:
+[01m[K/opt/ros/jazzy/include/sensor_msgs/sensor_msgs/msg/detail/imu__struct.hpp:186:5:[m[K [01;36m[Knote: [m[Kdeclared here
+  186 |     [01;36m[KConstPtr[m[K;
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/rosNodeTest.cpp:27:37:[m[K [01;35m[Kwarning: [m[K‘[01m[Ksensor_msgs::msg::PointCloud_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+   27 | queue<sensor_msgs::msg::PointCloud::[01;35m[KConstPtr[m[K> feature_buf;
+      |                                     [01;35m[K^~~~~~~~[m[K
+In file included from [01m[K/opt/ros/jazzy/include/sensor_msgs/sensor_msgs/msg/point_cloud.hpp:7[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/utility/visualization.h:17[m[K:
+[01m[K/opt/ros/jazzy/include/sensor_msgs/sensor_msgs/msg/detail/point_cloud__struct.hpp:128:5:[m[K [01;36m[Knote: [m[Kdeclared here
+  128 |     [01;36m[KConstPtr[m[K;
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/rosNodeTest.cpp:28:32:[m[K [01;35m[Kwarning: [m[K‘[01m[Ksensor_msgs::msg::Image_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+   28 | queue<sensor_msgs::msg::Image::[01;35m[KConstPtr[m[K> img0_buf;
+      |                                [01;35m[K^~~~~~~~[m[K
+In file included from [01m[K/opt/ros/jazzy/include/sensor_msgs/sensor_msgs/msg/image.hpp:7[m[K,
+                 from [01m[K/opt/ros/jazzy/include/cv_bridge/cv_bridge/cv_bridge.hpp:40[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/rosNodeTest.cpp:18[m[K:
+[01m[K/opt/ros/jazzy/include/sensor_msgs/sensor_msgs/msg/detail/image__struct.hpp:177:5:[m[K [01;36m[Knote: [m[Kdeclared here
+  177 |     [01;36m[KConstPtr[m[K;
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/rosNodeTest.cpp:29:32:[m[K [01;35m[Kwarning: [m[K‘[01m[Ksensor_msgs::msg::Image_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+   29 | queue<sensor_msgs::msg::Image::[01;35m[KConstPtr[m[K> img1_buf;
+      |                                [01;35m[K^~~~~~~~[m[K
+[01m[K/opt/ros/jazzy/include/sensor_msgs/sensor_msgs/msg/detail/image__struct.hpp:177:5:[m[K [01;36m[Knote: [m[Kdeclared here
+  177 |     [01;36m[KConstPtr[m[K;
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/rosNodeTest.cpp:51:73:[m[K [01;35m[Kwarning: [m[K‘[01m[Ksensor_msgs::msg::Image_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+   51 | cv::Mat getImageFromMsg(const sensor_msgs::msg::Image::ConstPtr &img_msg[01;35m[K)[m[K
+      |                                                                         [01;35m[K^[m[K
+[01m[K/opt/ros/jazzy/include/sensor_msgs/sensor_msgs/msg/detail/image__struct.hpp:177:5:[m[K [01;36m[Knote: [m[Kdeclared here
+  177 |     [01;36m[KConstPtr[m[K;
+      |     [01;36m[K^~~~~~~~[m[K

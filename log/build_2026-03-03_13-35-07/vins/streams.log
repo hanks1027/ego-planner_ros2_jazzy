@@ -1,0 +1,611 @@
+[0.010s] Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/vins': AMENT_PREFIX_PATH=/home/hanks/ego_planner_ros_jazzy/install/camera_models:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hanks/ego_planner_ros_jazzy/install/camera_models:/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs:/home/hanks/octomap_rviz_plugins_ws/install/octomap_rviz_plugins:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/hanks/ego_planner_ros_jazzy/install/camera_models/lib:${LD_LIBRARY_PATH} PATH=/home/hanks/ego_planner_ros_jazzy/install/camera_models/bin:${PATH} /usr/bin/cmake --build /home/hanks/ego_planner_ros_jazzy/build/vins -- -j16 -l16
+[0.102s] [  4%] [32mBuilding CXX object CMakeFiles/vins_lib.dir/src/utility/visualization.cpp.o[0m
+[0.103s] [  8%] [32mBuilding CXX object CMakeFiles/vins_lib.dir/src/estimator/estimator.cpp.o[0m
+[0.104s] [ 13%] [32mBuilding CXX object CMakeFiles/vins_lib.dir/src/featureTracker/feature_tracker.cpp.o[0m
+[0.373s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:12[m[K:
+[0.373s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.h:25:[m[K [01;31m[Kerror: [m[Kunterminated #ifdef
+[0.373s]    25 | #ifdef GPU_MODE
+[0.373s]       | 
+[0.603s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.h:37[m[K,
+[0.603s]                  from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:10[m[K:
+[0.603s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/../featureTracker/feature_tracker.h:25:[m[K [01;31m[Kerror: [m[Kunterminated #ifdef
+[0.603s]    25 | #ifdef GPU_MODE
+[0.603s]       | 
+[0.685s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/utility/../estimator/estimator.h:37[m[K,
+[0.686s]                  from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/utility/visualization.h:31[m[K,
+[0.686s]                  from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/utility/visualization.cpp:10[m[K:
+[0.686s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/utility/../estimator/../featureTracker/feature_tracker.h:25:[m[K [01;31m[Kerror: [m[Kunterminated #ifdef
+[0.686s]    25 | #ifdef GPU_MODE
+[0.686s]       | 
+[1.401s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:14:6:[m[K [01;31m[Kerror: [m[K‘[01m[KFeatureTracker[m[K’ has not been declared
+[1.401s]    14 | bool [01;31m[KFeatureTracker[m[K::inBorder(const cv::Point2f &pt)
+[1.402s]       |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.404s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:[m[K In function ‘[01m[Kbool[01;32m[K inBorder[m[K(const cv::Point2f&)[m[K’:
+[1.404s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:19:44:[m[K [01;31m[Kerror: [m[K‘[01m[Kcol[m[K’ was not declared in this scope; did you mean ‘[01m[Kcosl[m[K’?
+[1.404s]    19 |     return BORDER_SIZE <= img_x && img_x < [01;31m[Kcol[m[K - BORDER_SIZE && BORDER_SIZE <= img_y && img_y < row - BORDER_SIZE;
+[1.404s]       |                                            [01;31m[K^~~[m[K
+[1.404s]       |                                            [32m[Kcosl[m[K
+[1.406s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:19:97:[m[K [01;31m[Kerror: [m[K‘[01m[Krow[m[K’ was not declared in this scope; did you mean ‘[01m[Kpow[m[K’?
+[1.406s]    19 |     return BORDER_SIZE <= img_x && img_x < col - BORDER_SIZE && BORDER_SIZE <= img_y && img_y < [01;31m[Krow[m[K - BORDER_SIZE;
+[1.406s]       |                                                                                                 [01;31m[K^~~[m[K
+[1.407s]       |                                                                                                 [32m[Kpow[m[K
+[1.407s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:[m[K At global scope:
+[1.407s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:30:6:[m[K [01;31m[Kerror: [m[Kvariable or field ‘[01m[KreduceVector[m[K’ declared void
+[1.407s]    30 | void [01;31m[KreduceVector[m[K(vector<cv::Point2f> &v, vector<uchar> status)
+[1.407s]       |      [01;31m[K^~~~~~~~~~~~[m[K
+[1.407s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:30:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ was not declared in this scope
+[1.407s]    30 | void reduceVector([01;31m[Kvector[m[K<cv::Point2f> &v, vector<uchar> status)
+[1.407s]       |                   [01;31m[K^~~~~~[m[K
+[1.407s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:30:19:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[1.407s] In file included from [01m[K/usr/include/c++/13/vector:66[m[K,
+[1.407s]                  from [01m[K/usr/include/c++/13/queue:63[m[K,
+[1.408s]                  from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.h:19[m[K:
+[1.408s] [01m[K/usr/include/c++/13/bits/stl_vector.h:428:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::vector[m[K’
+[1.408s]   428 |     class [01;36m[Kvector[m[K : protected _Vector_base<_Tp, _Alloc>
+[1.408s]       |           [01;36m[K^~~~~~[m[K
+[1.408s] [01m[K/usr/include/c++/13/vector:86:13:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::pmr::vector[m[K’
+[1.408s]    86 |       using [01;36m[Kvector[m[K = std::vector<_Tp, polymorphic_allocator<_Tp>>;
+[1.408s]       |             [01;36m[K^~~~~~[m[K
+[1.408s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:30:37:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+[1.408s]    30 | void reduceVector(vector<cv::Point2f[01;31m[K>[m[K &v, vector<uchar> status)
+[1.408s]       |                                     [01;31m[K^[m[K
+[1.409s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:30:40:[m[K [01;31m[Kerror: [m[K‘[01m[Kv[m[K’ was not declared in this scope; did you mean ‘[01m[Kcv[m[K’?
+[1.409s]    30 | void reduceVector(vector<cv::Point2f> &[01;31m[Kv[m[K, vector<uchar> status)
+[1.409s]       |                                        [01;31m[K^[m[K
+[1.410s]       |                                        [32m[Kcv[m[K
+[1.410s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:30:43:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ was not declared in this scope
+[1.410s]    30 | void reduceVector(vector<cv::Point2f> &v, [01;31m[Kvector[m[K<uchar> status)
+[1.410s]       |                                           [01;31m[K^~~~~~[m[K
+[1.410s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:30:43:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[1.410s] [01m[K/usr/include/c++/13/bits/stl_vector.h:428:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::vector[m[K’
+[1.410s]   428 |     class [01;36m[Kvector[m[K : protected _Vector_base<_Tp, _Alloc>
+[1.410s]       |           [01;36m[K^~~~~~[m[K
+[1.410s] [01m[K/usr/include/c++/13/vector:86:13:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::pmr::vector[m[K’
+[1.410s]    86 |       using [01;36m[Kvector[m[K = std::vector<_Tp, polymorphic_allocator<_Tp>>;
+[1.410s]       |             [01;36m[K^~~~~~[m[K
+[1.411s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:30:55:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+[1.411s]    30 | void reduceVector(vector<cv::Point2f> &v, vector<uchar[01;31m[K>[m[K status)
+[1.411s]       |                                                       [01;31m[K^[m[K
+[1.412s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:30:57:[m[K [01;31m[Kerror: [m[K‘[01m[Kstatus[m[K’ was not declared in this scope; did you mean ‘[01m[Kstatic[m[K’?
+[1.412s]    30 | void reduceVector(vector<cv::Point2f> &v, vector<uchar> [01;31m[Kstatus[m[K)
+[1.412s]       |                                                         [01;31m[K^~~~~~[m[K
+[1.412s]       |                                                         [32m[Kstatic[m[K
+[1.413s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:39:6:[m[K [01;31m[Kerror: [m[Kvariable or field ‘[01m[KreduceVector[m[K’ declared void
+[1.413s]    39 | void [01;31m[KreduceVector[m[K(vector<int> &v, vector<uchar> status)
+[1.413s]       |      [01;31m[K^~~~~~~~~~~~[m[K
+[1.413s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:39:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ was not declared in this scope
+[1.413s]    39 | void reduceVector([01;31m[Kvector[m[K<int> &v, vector<uchar> status)
+[1.413s]       |                   [01;31m[K^~~~~~[m[K
+[1.413s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:39:19:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[1.413s] [01m[K/usr/include/c++/13/bits/stl_vector.h:428:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::vector[m[K’
+[1.413s]   428 |     class [01;36m[Kvector[m[K : protected _Vector_base<_Tp, _Alloc>
+[1.413s]       |           [01;36m[K^~~~~~[m[K
+[1.413s] [01m[K/usr/include/c++/13/vector:86:13:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::pmr::vector[m[K’
+[1.414s]    86 |       using [01;36m[Kvector[m[K = std::vector<_Tp, polymorphic_allocator<_Tp>>;
+[1.414s]       |             [01;36m[K^~~~~~[m[K
+[1.414s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:39:26:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kint[m[K’
+[1.414s]    39 | void reduceVector(vector<[01;31m[Kint[m[K> &v, vector<uchar> status)
+[1.414s]       |                          [01;31m[K^~~[m[K
+[1.414s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:39:35:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ was not declared in this scope
+[1.414s]    39 | void reduceVector(vector<int> &v, [01;31m[Kvector[m[K<uchar> status)
+[1.414s]       |                                   [01;31m[K^~~~~~[m[K
+[1.414s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:39:35:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[1.414s] [01m[K/usr/include/c++/13/bits/stl_vector.h:428:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::vector[m[K’
+[1.414s]   428 |     class [01;36m[Kvector[m[K : protected _Vector_base<_Tp, _Alloc>
+[1.414s]       |           [01;36m[K^~~~~~[m[K
+[1.415s] [01m[K/usr/include/c++/13/vector:86:13:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::pmr::vector[m[K’
+[1.415s]    86 |       using [01;36m[Kvector[m[K = std::vector<_Tp, polymorphic_allocator<_Tp>>;
+[1.415s]       |             [01;36m[K^~~~~~[m[K
+[1.415s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:39:47:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+[1.415s]    39 | void reduceVector(vector<int> &v, vector<uchar[01;31m[K>[m[K status)
+[1.415s]       |                                               [01;31m[K^[m[K
+[1.416s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:39:49:[m[K [01;31m[Kerror: [m[K‘[01m[Kstatus[m[K’ was not declared in this scope; did you mean ‘[01m[Kstatic[m[K’?
+[1.416s]    39 | void reduceVector(vector<int> &v, vector<uchar> [01;31m[Kstatus[m[K)
+[1.416s]       |                                                 [01;31m[K^~~~~~[m[K
+[1.416s]       |                                                 [32m[Kstatic[m[K
+[1.417s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:48:1:[m[K [01;31m[Kerror: [m[K‘[01m[KFeatureTracker[m[K’ does not name a type
+[1.417s]    48 | [01;31m[KFeatureTracker[m[K::FeatureTracker()
+[1.417s]       | [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.418s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:55:6:[m[K [01;31m[Kerror: [m[K‘[01m[KFeatureTracker[m[K’ has not been declared
+[1.418s]    55 | void [01;31m[KFeatureTracker[m[K::setMask()
+[1.418s]       |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.420s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:[m[K In function ‘[01m[Kvoid[01;32m[K setMask[m[K()[m[K’:
+[1.420s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:57:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kmask[m[K’ was not declared in this scope
+[1.420s]    57 |     [01;31m[Kmask[m[K = cv::Mat(row, col, CV_8UC1, cv::Scalar(255));
+[1.420s]       |     [01;31m[K^~~~[m[K
+[1.422s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:57:20:[m[K [01;31m[Kerror: [m[K‘[01m[Krow[m[K’ was not declared in this scope; did you mean ‘[01m[Kpow[m[K’?
+[1.422s]    57 |     mask = cv::Mat([01;31m[Krow[m[K, col, CV_8UC1, cv::Scalar(255));
+[1.422s]       |                    [01;31m[K^~~[m[K
+[1.422s]       |                    [32m[Kpow[m[K
+[1.424s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:57:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kcol[m[K’ was not declared in this scope; did you mean ‘[01m[Kcosl[m[K’?
+[1.424s]    57 |     mask = cv::Mat(row, [01;31m[Kcol[m[K, CV_8UC1, cv::Scalar(255));
+[1.424s]       |                         [01;31m[K^~~[m[K
+[1.425s]       |                         [32m[Kcosl[m[K
+[1.425s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:60:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ was not declared in this scope
+[1.425s]    60 |     [01;31m[Kvector[m[K<pair<int, pair<cv::Point2f, int>>> cnt_pts_id;
+[1.425s]       |     [01;31m[K^~~~~~[m[K
+[1.425s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:60:5:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[1.426s] [01m[K/usr/include/c++/13/bits/stl_vector.h:428:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::vector[m[K’
+[1.426s]   428 |     class [01;36m[Kvector[m[K : protected _Vector_base<_Tp, _Alloc>
+[1.426s]       |           [01;36m[K^~~~~~[m[K
+[1.426s] [01m[K/usr/include/c++/13/vector:86:13:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::pmr::vector[m[K’
+[1.426s]    86 |       using [01;36m[Kvector[m[K = std::vector<_Tp, polymorphic_allocator<_Tp>>;
+[1.426s]       |             [01;36m[K^~~~~~[m[K
+[1.426s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:60:12:[m[K [01;31m[Kerror: [m[K‘[01m[Kpair[m[K’ was not declared in this scope; did you mean ‘[01m[Kstd::pair[m[K’?
+[1.426s]    60 |     vector<[01;31m[Kpair[m[K<int, pair<cv::Point2f, int>>> cnt_pts_id;
+[1.426s]       |            [01;31m[K^~~~[m[K
+[1.426s]       |            [32m[Kstd::pair[m[K
+[1.426s] In file included from [01m[K/usr/include/c++/13/string:48[m[K,
+[1.427s]                  from [01m[K/usr/include/c++/13/bits/locale_classes.h:40[m[K,
+[1.427s]                  from [01m[K/usr/include/c++/13/bits/ios_base.h:41[m[K,
+[1.427s]                  from [01m[K/usr/include/c++/13/ios:44[m[K,
+[1.427s]                  from [01m[K/usr/include/c++/13/ostream:40[m[K,
+[1.427s]                  from [01m[K/usr/include/c++/13/iostream:41[m[K,
+[1.427s]                  from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.h:18[m[K:
+[1.427s] [01m[K/usr/include/c++/13/bits/stl_iterator.h:2992:12:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::pair[m[K’ declared here
+[1.427s]  2992 |     struct [01;36m[Kpair[m[K;
+[1.427s]       |            [01;36m[K^~~~[m[K
+[1.427s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:60:17:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kint[m[K’
+[1.427s]    60 |     vector<pair<[01;31m[Kint[m[K, pair<cv::Point2f, int>>> cnt_pts_id;
+[1.427s]       |                 [01;31m[K^~~[m[K
+[1.429s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:62:34:[m[K [01;31m[Kerror: [m[K‘[01m[Kcur_pts[m[K’ was not declared in this scope; did you mean ‘[01m[Kcrypt[m[K’?
+[1.429s]    62 |     for (unsigned int i = 0; i < [01;31m[Kcur_pts[m[K.size(); i++)
+[1.429s]       |                                  [01;31m[K^~~~~~~[m[K
+[1.429s]       |                                  [32m[Kcrypt[m[K
+[1.432s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:63:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kcnt_pts_id[m[K’ was not declared in this scope
+[1.432s]    63 |         [01;31m[Kcnt_pts_id[m[K.push_back(make_pair(track_cnt[i], make_pair(cur_pts[i], ids[i])));
+[1.432s]       |         [01;31m[K^~~~~~~~~~[m[K
+[1.435s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:63:40:[m[K [01;31m[Kerror: [m[K‘[01m[Ktrack_cnt[m[K’ was not declared in this scope
+[1.435s]    63 |         cnt_pts_id.push_back(make_pair([01;31m[Ktrack_cnt[m[K[i], make_pair(cur_pts[i], ids[i])));
+[1.435s]       |                                        [01;31m[K^~~~~~~~~[m[K
+[1.437s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:63:76:[m[K [01;31m[Kerror: [m[K‘[01m[Kids[m[K’ was not declared in this scope
+[1.437s]    63 |         cnt_pts_id.push_back(make_pair(track_cnt[i], make_pair(cur_pts[i], [01;31m[Kids[m[K[i])));
+[1.437s]       |                                                                            [01;31m[K^~~[m[K
+[1.438s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:63:54:[m[K [01;31m[Kerror: [m[K‘[01m[Kmake_pair[m[K’ was not declared in this scope; did you mean ‘[01m[Kstd::make_pair[m[K’?
+[1.438s]    63 |         cnt_pts_id.push_back(make_pair(track_cnt[i], [01;31m[Kmake_pair[m[K(cur_pts[i], ids[i])));
+[1.438s]       |                                                      [01;31m[K^~~~~~~~~[m[K
+[1.438s]       |                                                      [32m[Kstd::make_pair[m[K
+[1.438s] In file included from [01m[K/usr/include/c++/13/bits/stl_algobase.h:64[m[K,
+[1.438s]                  from [01m[K/usr/include/c++/13/string:51[m[K:
+[1.438s] [01m[K/usr/include/c++/13/bits/stl_pair.h:922:5:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::make_pair[m[K’ declared here
+[1.438s]   922 |     [01;36m[Kmake_pair[m[K(_T1&& __x, _T2&& __y)
+[1.439s]       |     [01;36m[K^~~~~~~~~[m[K
+[1.439s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:63:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kmake_pair[m[K’ was not declared in this scope; did you mean ‘[01m[Kstd::make_pair[m[K’?
+[1.439s]    63 |         cnt_pts_id.push_back([01;31m[Kmake_pair[m[K(track_cnt[i], make_pair(cur_pts[i], ids[i])));
+[1.439s]       |                              [01;31m[K^~~~~~~~~[m[K
+[1.439s]       |                              [32m[Kstd::make_pair[m[K
+[1.439s] [01m[K/usr/include/c++/13/bits/stl_pair.h:922:5:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::make_pair[m[K’ declared here
+[1.439s]   922 |     [01;36m[Kmake_pair[m[K(_T1&& __x, _T2&& __y)
+[1.439s]       |     [01;36m[K^~~~~~~~~[m[K
+[1.441s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:65:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kcnt_pts_id[m[K’ was not declared in this scope
+[1.441s]    65 |     sort([01;31m[Kcnt_pts_id[m[K.begin(), cnt_pts_id.end(), [](const pair<int, pair<cv::Point2f, int>> &a, const pair<int, pair<cv::Point2f, int>> &b)
+[1.441s]       |          [01;31m[K^~~~~~~~~~[m[K
+[1.442s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:65:57:[m[K [01;31m[Kerror: [m[K‘[01m[Kpair[m[K’ does not name a type
+[1.442s]    65 |     sort(cnt_pts_id.begin(), cnt_pts_id.end(), [](const [01;31m[Kpair[m[K<int, pair<cv::Point2f, int>> &a, const pair<int, pair<cv::Point2f, int>> &b)
+[1.442s]       |                                                         [01;31m[K^~~~[m[K
+[1.443s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:[m[K In lambda function:
+[1.443s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:68:12:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K{[m[K’ before ‘[01m[K;[m[K’ token
+[1.443s]    68 |          })[01;31m[K;[m[K
+[1.443s]       |            [01;31m[K^[m[K
+[1.443s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:[m[K In function ‘[01m[Kvoid[01;32m[K setMask[m[K()[m[K’:
+[1.443s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:68:12:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K;[m[K’ token
+[1.443s]    68 |          })[01;31m[K;[m[K
+[1.443s]       |            [01;31m[K^[m[K
+[1.443s]       |            [32m[K)[m[K
+[1.443s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:65:9:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+[1.443s]    65 |     sort[01;36m[K([m[Kcnt_pts_id.begin(), cnt_pts_id.end(), [](const pair<int, pair<cv::Point2f, int>> &a, const pair<int, pair<cv::Point2f, int>> &b)
+[1.443s]       |         [01;36m[K^[m[K
+[1.445s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:70:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kcur_pts[m[K’ was not declared in this scope; did you mean ‘[01m[Kcrypt[m[K’?
+[1.445s]    70 |     [01;31m[Kcur_pts[m[K.clear();
+[1.445s]       |     [01;31m[K^~~~~~~[m[K
+[1.445s]       |     [32m[Kcrypt[m[K
+[1.447s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:71:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kids[m[K’ was not declared in this scope
+[1.447s]    71 |     [01;31m[Kids[m[K.clear();
+[1.447s]       |     [01;31m[K^~~[m[K
+[1.450s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:72:5:[m[K [01;31m[Kerror: [m[K‘[01m[Ktrack_cnt[m[K’ was not declared in this scope
+[1.450s]    72 |     [01;31m[Ktrack_cnt[m[K.clear();
+[1.450s]       |     [01;31m[K^~~~~~~~~[m[K
+[1.450s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:76:26:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+[1.451s]    76 |         if (mask.at<uchar[01;31m[K>[m[K(it.second.first) == 255)
+[1.451s]       |                          [01;31m[K^[m[K
+[1.453s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:81:47:[m[K [01;31m[Kerror: [m[K‘[01m[KMIN_DIST[m[K’ was not declared in this scope
+[1.453s]    81 |             cv::circle(mask, it.second.first, [01;31m[KMIN_DIST[m[K, 0, -1);
+[1.453s]       |                                               [01;31m[K^~~~~~~~[m[K
+[1.453s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:[m[K At global scope:
+[1.453s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:86:6:[m[K [01;31m[Kerror: [m[K‘[01m[KFeatureTracker[m[K’ has not been declared
+[1.453s]    86 | void [01;31m[KFeatureTracker[m[K::addPoints()
+[1.454s]       |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.456s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:[m[K In function ‘[01m[Kvoid[01;32m[K addPoints[m[K()[m[K’:
+[1.456s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:88:20:[m[K [01;31m[Kerror: [m[K‘[01m[Kn_pts[m[K’ was not declared in this scope
+[1.456s]    88 |     for (auto &p : [01;31m[Kn_pts[m[K)
+[1.456s]       |                    [01;31m[K^~~~~[m[K
+[1.458s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:90:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kcur_pts[m[K’ was not declared in this scope; did you mean ‘[01m[Kcrypt[m[K’?
+[1.458s]    90 |         [01;31m[Kcur_pts[m[K.push_back(p);
+[1.458s]       |         [01;31m[K^~~~~~~[m[K
+[1.458s]       |         [32m[Kcrypt[m[K
+[1.460s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:91:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kids[m[K’ was not declared in this scope
+[1.461s]    91 |         [01;31m[Kids[m[K.push_back(n_id++);
+[1.461s]       |         [01;31m[K^~~[m[K
+[1.463s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:91:23:[m[K [01;31m[Kerror: [m[K‘[01m[Kn_id[m[K’ was not declared in this scope
+[1.463s]    91 |         ids.push_back([01;31m[Kn_id[m[K++);
+[1.463s]       |                       [01;31m[K^~~~[m[K
+[1.466s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:92:9:[m[K [01;31m[Kerror: [m[K‘[01m[Ktrack_cnt[m[K’ was not declared in this scope
+[1.466s]    92 |         [01;31m[Ktrack_cnt[m[K.push_back(1);
+[1.466s]       |         [01;31m[K^~~~~~~~~[m[K
+[1.466s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:[m[K At global scope:
+[1.466s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:96:8:[m[K [01;31m[Kerror: [m[K‘[01m[KFeatureTracker[m[K’ has not been declared
+[1.466s]    96 | double [01;31m[KFeatureTracker[m[K::distance(cv::Point2f &pt1, cv::Point2f &pt2)
+[1.466s]       |        [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.466s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:104:1:[m[K [01;31m[Kerror: [m[K‘[01m[Kmap[m[K’ does not name a type
+[1.466s]   104 | [01;31m[Kmap[m[K<int, vector<pair<int, Eigen::Matrix<double, 7, 1>>>> FeatureTracker::trackImage(double _cur_time, const cv::Mat &_img, const cv::Mat &_img1)
+[1.467s]       | [01;31m[K^~~[m[K
+[1.467s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:501:6:[m[K [01;31m[Kerror: [m[K‘[01m[KFeatureTracker[m[K’ has not been declared
+[1.467s]   501 | void [01;31m[KFeatureTracker[m[K::rejectWithF()
+[1.467s]       |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.469s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:[m[K In function ‘[01m[Kvoid[01;32m[K rejectWithF[m[K()[m[K’:
+[1.469s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:503:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kcur_pts[m[K’ was not declared in this scope; did you mean ‘[01m[Kcrypt[m[K’?
+[1.469s]   503 |     if ([01;31m[Kcur_pts[m[K.size() >= 8)
+[1.469s]       |         [01;31m[K^~~~~~~[m[K
+[1.470s]       |         [32m[Kcrypt[m[K
+[1.472s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:505:9:[m[K [01;31m[Kerror: [m[K‘[01m[KROS_DEBUG[m[K’ was not declared in this scope
+[1.472s]   505 |         [01;31m[KROS_DEBUG[m[K("FM ransac begins");
+[1.473s]       |         [01;31m[K^~~~~~~~~[m[K
+[1.475s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:506:9:[m[K [01;31m[Kerror: [m[K‘[01m[KTicToc[m[K’ was not declared in this scope
+[1.475s]   506 |         [01;31m[KTicToc[m[K t_f;
+[1.475s]       |         [01;31m[K^~~~~~[m[K
+[1.476s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:507:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ was not declared in this scope
+[1.476s]   507 |         [01;31m[Kvector[m[K<cv::Point2f> un_cur_pts(cur_pts.size()), un_prev_pts(prev_pts.size());
+[1.476s]       |         [01;31m[K^~~~~~[m[K
+[1.476s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:507:9:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[1.476s] [01m[K/usr/include/c++/13/bits/stl_vector.h:428:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::vector[m[K’
+[1.476s]   428 |     class [01;36m[Kvector[m[K : protected _Vector_base<_Tp, _Alloc>
+[1.476s]       |           [01;36m[K^~~~~~[m[K
+[1.477s] [01m[K/usr/include/c++/13/vector:86:13:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::pmr::vector[m[K’
+[1.477s]    86 |       using [01;36m[Kvector[m[K = std::vector<_Tp, polymorphic_allocator<_Tp>>;
+[1.477s]       |             [01;36m[K^~~~~~[m[K
+[1.477s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:507:27:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+[1.477s]   507 |         vector<cv::Point2f[01;31m[K>[m[K un_cur_pts(cur_pts.size()), un_prev_pts(prev_pts.size());
+[1.477s]       |                           [01;31m[K^[m[K
+[1.479s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:507:29:[m[K [01;31m[Kerror: [m[K‘[01m[Kun_cur_pts[m[K’ was not declared in this scope
+[1.479s]   507 |         vector<cv::Point2f> [01;31m[Kun_cur_pts[m[K(cur_pts.size()), un_prev_pts(prev_pts.size());
+[1.479s]       |                             [01;31m[K^~~~~~~~~~[m[K
+[1.482s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:507:69:[m[K [01;31m[Kerror: [m[K‘[01m[Kprev_pts[m[K’ was not declared in this scope
+[1.482s]   507 |         vector<cv::Point2f> un_cur_pts(cur_pts.size()), un_prev_pts([01;31m[Kprev_pts[m[K.size());
+[1.482s]       |                                                                     [01;31m[K^~~~~~~~[m[K
+[1.485s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:507:57:[m[K [01;31m[Kerror: [m[K‘[01m[Kun_prev_pts[m[K’ was not declared in this scope
+[1.485s]   507 |         vector<cv::Point2f> un_cur_pts(cur_pts.size()), [01;31m[Kun_prev_pts[m[K(prev_pts.size());
+[1.486s]       |                                                         [01;31m[K^~~~~~~~~~~[m[K
+[1.495s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:511:13:[m[K [01;31m[Kerror: [m[K‘[01m[Km_camera[m[K’ was not declared in this scope
+[1.495s]   511 |             [01;31m[Km_camera[m[K[0]->liftProjective(Eigen::Vector2d(cur_pts[i].x, cur_pts[i].y), tmp_p);
+[1.496s]       |             [01;31m[K^~~~~~~~[m[K
+[1.509s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:512:25:[m[K [01;31m[Kerror: [m[K‘[01m[KFOCAL_LENGTH[m[K’ was not declared in this scope
+[1.509s]   512 |             tmp_p.x() = [01;31m[KFOCAL_LENGTH[m[K * tmp_p.x() / tmp_p.z() + col / 2.0;
+[1.509s]       |                         [01;31m[K^~~~~~~~~~~~[m[K
+[1.512s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:512:64:[m[K [01;31m[Kerror: [m[K‘[01m[Kcol[m[K’ was not declared in this scope; did you mean ‘[01m[Kcosl[m[K’?
+[1.512s]   512 |             tmp_p.x() = FOCAL_LENGTH * tmp_p.x() / tmp_p.z() + [01;31m[Kcol[m[K / 2.0;
+[1.512s]       |                                                                [01;31m[K^~~[m[K
+[1.512s]       |                                                                [32m[Kcosl[m[K
+[1.514s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:513:64:[m[K [01;31m[Kerror: [m[K‘[01m[Krow[m[K’ was not declared in this scope; did you mean ‘[01m[Kpow[m[K’?
+[1.514s]   513 |             tmp_p.y() = FOCAL_LENGTH * tmp_p.y() / tmp_p.z() + [01;31m[Krow[m[K / 2.0;
+[1.514s]       |                                                                [01;31m[K^~~[m[K
+[1.515s]       |                                                                [32m[Kpow[m[K
+[1.515s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:522:21:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+[1.515s]   522 |         vector<uchar[01;31m[K>[m[K status;
+[1.515s]       |                     [01;31m[K^[m[K
+[1.517s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:522:23:[m[K [01;31m[Kerror: [m[K‘[01m[Kstatus[m[K’ was not declared in this scope; did you mean ‘[01m[Kstatic[m[K’?
+[1.517s]   522 |         vector<uchar> [01;31m[Kstatus[m[K;
+[1.517s]       |                       [01;31m[K^~~~~~[m[K
+[1.517s]       |                       [32m[Kstatic[m[K
+[1.520s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:523:72:[m[K [01;31m[Kerror: [m[K‘[01m[KF_THRESHOLD[m[K’ was not declared in this scope
+[1.521s]   523 |         cv::findFundamentalMat(un_cur_pts, un_prev_pts, cv::FM_RANSAC, [01;31m[KF_THRESHOLD[m[K, 0.99, status);
+[1.521s]       |                                                                        [01;31m[K^~~~~~~~~~~[m[K
+[1.524s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:525:9:[m[K [01;31m[Kerror: [m[K‘[01m[KreduceVector[m[K’ was not declared in this scope
+[1.524s]   525 |         [01;31m[KreduceVector[m[K(prev_pts, status);
+[1.524s]       |         [01;31m[K^~~~~~~~~~~~[m[K
+[1.527s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:527:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kcur_un_pts[m[K’ was not declared in this scope
+[1.527s]   527 |         reduceVector([01;31m[Kcur_un_pts[m[K, status);
+[1.527s]       |                      [01;31m[K^~~~~~~~~~[m[K
+[1.530s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:528:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kids[m[K’ was not declared in this scope
+[1.530s]   528 |         reduceVector([01;31m[Kids[m[K, status);
+[1.530s]       |                      [01;31m[K^~~[m[K
+[1.533s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:529:22:[m[K [01;31m[Kerror: [m[K‘[01m[Ktrack_cnt[m[K’ was not declared in this scope
+[1.533s]   529 |         reduceVector([01;31m[Ktrack_cnt[m[K, status);
+[1.533s]       |                      [01;31m[K^~~~~~~~~[m[K
+[1.535s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:531:44:[m[K [01;31m[Kerror: [m[K‘[01m[Kt_f[m[K’ was not declared in this scope
+[1.535s]   531 |         ROS_DEBUG("FM ransac costs: %fms", [01;31m[Kt_f[m[K.toc());
+[1.535s]       |                                            [01;31m[K^~~[m[K
+[1.535s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:[m[K At global scope:
+[1.535s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:535:6:[m[K [01;31m[Kerror: [m[K‘[01m[KFeatureTracker[m[K’ has not been declared
+[1.535s]   535 | void [01;31m[KFeatureTracker[m[K::readIntrinsicParameter(const vector<string> &calib_file)
+[1.535s]       |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.536s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:535:51:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ does not name a type
+[1.536s]   535 | void FeatureTracker::readIntrinsicParameter(const [01;31m[Kvector[m[K<string> &calib_file)
+[1.536s]       |                                                   [01;31m[K^~~~~~[m[K
+[1.536s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:535:57:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K...[m[K’ before ‘[01m[K<[m[K’ token
+[1.536s]   535 | void FeatureTracker::readIntrinsicParameter(const vector[01;31m[K<[m[Kstring> &calib_file)
+[1.536s]       |                                                         [01;31m[K^[m[K
+[1.539s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:[m[K In function ‘[01m[Kvoid[01;32m[K readIntrinsicParameter[m[K(int)[m[K’:
+[1.539s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:537:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kcalib_file[m[K’ was not declared in this scope
+[1.539s]   537 |     for (size_t i = 0; i < [01;31m[Kcalib_file[m[K.size(); i++)
+[1.539s]       |                            [01;31m[K^~~~~~~~~~[m[K
+[1.542s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:539:9:[m[K [01;31m[Kerror: [m[K‘[01m[KROS_INFO[m[K’ was not declared in this scope
+[1.542s]   539 |         [01;31m[KROS_INFO[m[K("reading paramerter of camera %s", calib_file[i].c_str());
+[1.542s]       |         [01;31m[K^~~~~~~~[m[K
+[1.542s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:540:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kcamodocal[m[K’ has not been declared
+[1.542s]   540 |         [01;31m[Kcamodocal[m[K::CameraPtr camera = CameraFactory::instance()->generateCameraFromYamlFile(calib_file[i]);
+[1.542s]       |         [01;31m[K^~~~~~~~~[m[K
+[1.545s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:541:9:[m[K [01;31m[Kerror: [m[K‘[01m[Km_camera[m[K’ was not declared in this scope
+[1.545s]   541 |         [01;31m[Km_camera[m[K.push_back(camera);
+[1.545s]       |         [01;31m[K^~~~~~~~[m[K
+[1.548s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:541:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kcamera[m[K’ was not declared in this scope
+[1.548s]   541 |         m_camera.push_back([01;31m[Kcamera[m[K);
+[1.548s]       |                            [01;31m[K^~~~~~[m[K
+[1.550s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:543:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kcalib_file[m[K’ was not declared in this scope
+[1.551s]   543 |     if ([01;31m[Kcalib_file[m[K.size() == 2)
+[1.551s]       |         [01;31m[K^~~~~~~~~~[m[K
+[1.554s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:544:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kstereo_cam[m[K’ was not declared in this scope
+[1.554s]   544 |         [01;31m[Kstereo_cam[m[K = 1;
+[1.554s]       |         [01;31m[K^~~~~~~~~~[m[K
+[1.554s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:[m[K At global scope:
+[1.554s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:547:6:[m[K [01;31m[Kerror: [m[K‘[01m[KFeatureTracker[m[K’ has not been declared
+[1.554s]   547 | void [01;31m[KFeatureTracker[m[K::showUndistortion(const string &name)
+[1.554s]       |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.555s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:547:45:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ does not name a type; did you mean ‘[01m[Kstdin[m[K’?
+[1.555s]   547 | void FeatureTracker::showUndistortion(const [01;31m[Kstring[m[K &name)
+[1.555s]       |                                             [01;31m[K^~~~~~[m[K
+[1.555s]       |                                             [32m[Kstdin[m[K
+[1.557s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:[m[K In function ‘[01m[Kvoid[01;32m[K showUndistortion[m[K(const int&)[m[K’:
+[1.557s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:549:28:[m[K [01;31m[Kerror: [m[K‘[01m[Krow[m[K’ was not declared in this scope; did you mean ‘[01m[Kpow[m[K’?
+[1.557s]   549 |     cv::Mat undistortedImg([01;31m[Krow[m[K + 600, col + 600, CV_8UC1, cv::Scalar(0));
+[1.557s]       |                            [01;31m[K^~~[m[K
+[1.557s]       |                            [32m[Kpow[m[K
+[1.559s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:549:39:[m[K [01;31m[Kerror: [m[K‘[01m[Kcol[m[K’ was not declared in this scope; did you mean ‘[01m[Kcosl[m[K’?
+[1.559s]   549 |     cv::Mat undistortedImg(row + 600, [01;31m[Kcol[m[K + 600, CV_8UC1, cv::Scalar(0));
+[1.559s]       |                                       [01;31m[K^~~[m[K
+[1.559s]       |                                       [32m[Kcosl[m[K
+[1.560s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:550:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ was not declared in this scope
+[1.560s]   550 |     [01;31m[Kvector[m[K<Eigen::Vector2d> distortedp, undistortedp;
+[1.560s]       |     [01;31m[K^~~~~~[m[K
+[1.560s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:550:5:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[1.560s] [01m[K/usr/include/c++/13/bits/stl_vector.h:428:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::vector[m[K’
+[1.560s]   428 |     class [01;36m[Kvector[m[K : protected _Vector_base<_Tp, _Alloc>
+[1.560s]       |           [01;36m[K^~~~~~[m[K
+[1.560s] [01m[K/usr/include/c++/13/vector:86:13:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::pmr::vector[m[K’
+[1.560s]    86 |       using [01;36m[Kvector[m[K = std::vector<_Tp, polymorphic_allocator<_Tp>>;
+[1.560s]       |             [01;36m[K^~~~~~[m[K
+[1.561s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:550:27:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+[1.561s]   550 |     vector<Eigen::Vector2d[01;31m[K>[m[K distortedp, undistortedp;
+[1.561s]       |                           [01;31m[K^[m[K
+[1.563s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:550:29:[m[K [01;31m[Kerror: [m[K‘[01m[Kdistortedp[m[K’ was not declared in this scope; did you mean ‘[01m[KundistortedImg[m[K’?
+[1.563s]   550 |     vector<Eigen::Vector2d> [01;31m[Kdistortedp[m[K, undistortedp;
+[1.563s]       |                             [01;31m[K^~~~~~~~~~[m[K
+[1.563s]       |                             [32m[KundistortedImg[m[K
+[1.566s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:550:41:[m[K [01;31m[Kerror: [m[K‘[01m[Kundistortedp[m[K’ was not declared in this scope; did you mean ‘[01m[KundistortedImg[m[K’?
+[1.566s]   550 |     vector<Eigen::Vector2d> distortedp, [01;31m[Kundistortedp[m[K;
+[1.566s]       |                                         [01;31m[K^~~~~~~~~~~~[m[K
+[1.566s]       |                                         [32m[KundistortedImg[m[K
+[1.569s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:556:13:[m[K [01;31m[Kerror: [m[K‘[01m[Km_camera[m[K’ was not declared in this scope
+[1.569s]   556 |             [01;31m[Km_camera[m[K[0]->liftProjective(a, b);
+[1.569s]       |             [01;31m[K^~~~~~~~[m[K
+[1.573s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:564:52:[m[K [01;31m[Kerror: [m[K‘[01m[KFOCAL_LENGTH[m[K’ was not declared in this scope
+[1.573s]   564 |         pp.at<float>(0, 0) = undistortedp[i].x() * [01;31m[KFOCAL_LENGTH[m[K + col / 2;
+[1.573s]       |                                                    [01;31m[K^~~~~~~~~~~~[m[K
+[1.576s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:572:92:[m[K [01;31m[Kerror: [m[K‘[01m[Kcur_img[m[K’ was not declared in this scope
+[1.576s]   572 |             undistortedImg.at<uchar>(pp.at<float>(1, 0) + 300, pp.at<float>(0, 0) + 300) = [01;31m[Kcur_img[m[K.at<uchar>(distortedp[i].y(), distortedp[i].x());
+[1.576s]       |                                                                                            [01;31m[K^~~~~~~[m[K
+[1.576s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:572:108:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+[1.576s]   572 |             undistortedImg.at<uchar>(pp.at<float>(1, 0) + 300, pp.at<float>(0, 0) + 300) = cur_img.at<uchar[01;31m[K>[m[K(distortedp[i].y(), distortedp[i].x());
+[1.576s]       |                                                                                                            [01;31m[K^[m[K
+[1.577s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:[m[K At global scope:
+[1.577s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:584:1:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ does not name a type
+[1.577s]   584 | [01;31m[Kvector[m[K<cv::Point2f> FeatureTracker::undistortedPts(vector<cv::Point2f> &pts, camodocal::CameraPtr cam)
+[1.577s]       | [01;31m[K^~~~~~[m[K
+[1.578s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:597:1:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ does not name a type
+[1.578s]   597 | [01;31m[Kvector[m[K<cv::Point2f> FeatureTracker::ptsVelocity(vector<int> &ids, vector<cv::Point2f> &pts,
+[1.578s]       | [01;31m[K^~~~~~[m[K
+[1.578s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:637:6:[m[K [01;31m[Kerror: [m[K‘[01m[KFeatureTracker[m[K’ has not been declared
+[1.578s]   637 | void [01;31m[KFeatureTracker[m[K::drawTrack(const cv::Mat &imLeft, const cv::Mat &imRight,
+[1.578s]       |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.578s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:638:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ has not been declared
+[1.578s]   638 |                                [01;31m[Kvector[m[K<int> &curLeftIds,
+[1.578s]       |                                [01;31m[K^~~~~~[m[K
+[1.578s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:638:38:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K...[m[K’ before ‘[01m[K<[m[K’ token
+[1.579s]   638 |                                vector[01;31m[K<[m[Kint> &curLeftIds,
+[1.579s]       |                                      [01;31m[K^[m[K
+[1.581s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:[m[K In function ‘[01m[Kvoid[01;32m[K drawTrack[m[K(const cv::Mat&, const cv::Mat&, int)[m[K’:
+[1.581s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:645:29:[m[K [01;31m[Kerror: [m[K‘[01m[Kstereo_cam[m[K’ was not declared in this scope
+[1.581s]   645 |     if (!imRight.empty() && [01;31m[Kstereo_cam[m[K)
+[1.581s]       |                             [01;31m[K^~~~~~~~~~[m[K
+[1.584s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:646:38:[m[K [01;31m[Kerror: [m[K‘[01m[KimTrack[m[K’ was not declared in this scope
+[1.584s]   646 |         cv::hconcat(imLeft, imRight, [01;31m[KimTrack[m[K);
+[1.584s]       |                                      [01;31m[K^~~~~~~[m[K
+[1.587s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:648:9:[m[K [01;31m[Kerror: [m[K‘[01m[KimTrack[m[K’ was not declared in this scope
+[1.587s]   648 |         [01;31m[KimTrack[m[K = imLeft.clone();
+[1.587s]       |         [01;31m[K^~~~~~~[m[K
+[1.590s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:649:18:[m[K [01;31m[Kerror: [m[K‘[01m[KimTrack[m[K’ was not declared in this scope
+[1.590s]   649 |     cv::cvtColor([01;31m[KimTrack[m[K, imTrack, cv::COLOR_GRAY2RGB);
+[1.590s]       |                  [01;31m[K^~~~~~~[m[K
+[1.593s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:651:28:[m[K [01;31m[Kerror: [m[K‘[01m[KcurLeftPts[m[K’ was not declared in this scope
+[1.593s]   651 |     for (size_t j = 0; j < [01;31m[KcurLeftPts[m[K.size(); j++)
+[1.593s]       |                            [01;31m[K^~~~~~~~~~[m[K
+[1.596s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:653:42:[m[K [01;31m[Kerror: [m[K‘[01m[Ktrack_cnt[m[K’ was not declared in this scope
+[1.596s]   653 |         double len = std::min(1.0, 1.0 * [01;31m[Ktrack_cnt[m[K[j] / 20);
+[1.596s]       |                                          [01;31m[K^~~~~~~~~[m[K
+[1.599s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:656:29:[m[K [01;31m[Kerror: [m[K‘[01m[Kstereo_cam[m[K’ was not declared in this scope
+[1.600s]   656 |     if (!imRight.empty() && [01;31m[Kstereo_cam[m[K)
+[1.600s]       |                             [01;31m[K^~~~~~~~~~[m[K
+[1.604s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:658:32:[m[K [01;31m[Kerror: [m[K‘[01m[KcurRightPts[m[K’ was not declared in this scope
+[1.604s]   658 |         for (size_t i = 0; i < [01;31m[KcurRightPts[m[K.size(); i++)
+[1.604s]       |                                [01;31m[K^~~~~~~~~~~[m[K
+[1.605s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:668:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kmap[m[K’ was not declared in this scope
+[1.605s]   668 |     [01;31m[Kmap[m[K<int, cv::Point2f>::iterator mapIt;
+[1.605s]       |     [01;31m[K^~~[m[K
+[1.605s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:668:5:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[1.605s] In file included from [01m[K/usr/include/c++/13/map:63[m[K,
+[1.605s]                  from [01m[K/usr/include/opencv4/opencv2/dnn/dict.hpp:43[m[K,
+[1.606s]                  from [01m[K/usr/include/opencv4/opencv2/dnn/dnn.hpp:51[m[K,
+[1.606s]                  from [01m[K/usr/include/opencv4/opencv2/dnn.hpp:76[m[K,
+[1.606s]                  from [01m[K/usr/include/opencv4/opencv2/opencv.hpp:62[m[K,
+[1.606s]                  from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.h:22[m[K:
+[1.606s] [01m[K/usr/include/c++/13/bits/stl_map.h:102:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::map[m[K’
+[1.606s]   102 |     class [01;36m[Kmap[m[K
+[1.606s]       |           [01;36m[K^~~[m[K
+[1.606s] [01m[K/usr/include/c++/13/map:80:13:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::pmr::map[m[K’
+[1.606s]    80 |       using [01;36m[Kmap[m[K
+[1.606s]       |             [01;36m[K^~~[m[K
+[1.606s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:668:9:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kint[m[K’
+[1.606s]   668 |     map<[01;31m[Kint[m[K, cv::Point2f>::iterator mapIt;
+[1.607s]       |         [01;31m[K^~~[m[K
+[1.608s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:669:28:[m[K [01;31m[Kerror: [m[K‘[01m[KcurLeftIds[m[K’ was not declared in this scope
+[1.608s]   669 |     for (size_t i = 0; i < [01;31m[KcurLeftIds[m[K.size(); i++)
+[1.608s]       |                            [01;31m[K^~~~~~~~~~[m[K
+[1.611s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:672:9:[m[K [01;31m[Kerror: [m[K‘[01m[KmapIt[m[K’ was not declared in this scope
+[1.611s]   672 |         [01;31m[KmapIt[m[K = prevLeftPtsMap.find(id);
+[1.611s]       |         [01;31m[K^~~~~[m[K
+[1.614s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:672:17:[m[K [01;31m[Kerror: [m[K‘[01m[KprevLeftPtsMap[m[K’ was not declared in this scope
+[1.614s]   672 |         mapIt = [01;31m[KprevLeftPtsMap[m[K.find(id);
+[1.615s]       |                 [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.617s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:675:38:[m[K [01;31m[Kerror: [m[K‘[01m[KcurLeftPts[m[K’ was not declared in this scope
+[1.618s]   675 |             cv::arrowedLine(imTrack, [01;31m[KcurLeftPts[m[K[i], mapIt->second, cv::Scalar(0, 255, 0), 1, 8, 0, 0.2);
+[1.618s]       |                                      [01;31m[K^~~~~~~~~~[m[K
+[1.618s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:[m[K At global scope:
+[1.618s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:693:6:[m[K [01;31m[Kerror: [m[K‘[01m[KFeatureTracker[m[K’ has not been declared
+[1.618s]   693 | void [01;31m[KFeatureTracker[m[K::setPrediction(map<int, Eigen::Vector3d> &predictPts)
+[1.618s]       |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.618s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:693:6:[m[K [01;31m[Kerror: [m[Kvariable or field ‘[01m[KsetPrediction[m[K’ declared void
+[1.618s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:693:36:[m[K [01;31m[Kerror: [m[K‘[01m[Kmap[m[K’ was not declared in this scope
+[1.618s]   693 | void FeatureTracker::setPrediction([01;31m[Kmap[m[K<int, Eigen::Vector3d> &predictPts)
+[1.618s]       |                                    [01;31m[K^~~[m[K
+[1.619s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:693:36:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[1.619s] [01m[K/usr/include/c++/13/bits/stl_map.h:102:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::map[m[K’
+[1.619s]   102 |     class [01;36m[Kmap[m[K
+[1.619s]       |           [01;36m[K^~~[m[K
+[1.619s] [01m[K/usr/include/c++/13/map:80:13:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::pmr::map[m[K’
+[1.619s]    80 |       using [01;36m[Kmap[m[K
+[1.619s]       |             [01;36m[K^~~[m[K
+[1.619s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:693:40:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kint[m[K’
+[1.619s]   693 | void FeatureTracker::setPrediction(map<[01;31m[Kint[m[K, Eigen::Vector3d> &predictPts)
+[1.619s]       |                                        [01;31m[K^~~[m[K
+[1.619s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:693:60:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+[1.619s]   693 | void FeatureTracker::setPrediction(map<int, Eigen::Vector3d[01;31m[K>[m[K &predictPts)
+[1.620s]       |                                                            [01;31m[K^[m[K
+[1.621s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:693:63:[m[K [01;31m[Kerror: [m[K‘[01m[KpredictPts[m[K’ was not declared in this scope
+[1.621s]   693 | void FeatureTracker::setPrediction(map<int, Eigen::Vector3d> &[01;31m[KpredictPts[m[K)
+[1.622s]       |                                                               [01;31m[K^~~~~~~~~~[m[K
+[1.622s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:717:6:[m[K [01;31m[Kerror: [m[K‘[01m[KFeatureTracker[m[K’ has not been declared
+[1.622s]   717 | void [01;31m[KFeatureTracker[m[K::removeOutliers(set<int> &removePtsIds)
+[1.622s]       |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.622s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:717:6:[m[K [01;31m[Kerror: [m[Kvariable or field ‘[01m[KremoveOutliers[m[K’ declared void
+[1.622s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:717:37:[m[K [01;31m[Kerror: [m[K‘[01m[Kset[m[K’ was not declared in this scope
+[1.622s]   717 | void FeatureTracker::removeOutliers([01;31m[Kset[m[K<int> &removePtsIds)
+[1.622s]       |                                     [01;31m[K^~~[m[K
+[1.622s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:717:37:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[1.622s] In file included from [01m[K/usr/include/c++/13/set:63[m[K,
+[1.622s]                  from [01m[K/usr/include/opencv4/opencv2/flann/result_set.h:40[m[K,
+[1.623s]                  from [01m[K/usr/include/opencv4/opencv2/flann/nn_index.h:35[m[K,
+[1.623s]                  from [01m[K/usr/include/opencv4/opencv2/flann/saving.h:38[m[K,
+[1.623s]                  from [01m[K/usr/include/opencv4/opencv2/flann/flann_base.hpp:42[m[K,
+[1.623s]                  from [01m[K/usr/include/opencv4/opencv2/flann.hpp:48[m[K,
+[1.623s]                  from [01m[K/usr/include/opencv4/opencv2/opencv.hpp:65[m[K:
+[1.623s] [01m[K/usr/include/c++/13/bits/stl_set.h:96:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::set[m[K’
+[1.623s]    96 |     class [01;36m[Kset[m[K
+[1.623s]       |           [01;36m[K^~~[m[K
+[1.623s] [01m[K/usr/include/c++/13/set:80:13:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::pmr::set[m[K’
+[1.623s]    80 |       using [01;36m[Kset[m[K = std::set<_Key, _Cmp, polymorphic_allocator<_Key>>;
+[1.623s]       |             [01;36m[K^~~[m[K
+[1.623s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:717:41:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kint[m[K’
+[1.623s]   717 | void FeatureTracker::removeOutliers(set<[01;31m[Kint[m[K> &removePtsIds)
+[1.624s]       |                                         [01;31m[K^~~[m[K
+[1.624s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:736:9:[m[K [01;31m[Kerror: [m[K‘[01m[KFeatureTracker[m[K’ has not been declared
+[1.624s]   736 | cv::Mat [01;31m[KFeatureTracker[m[K::getTrackImage()
+[1.624s]       |         [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.625s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:[m[K In function ‘[01m[Kcv::Mat[01;32m[K getTrackImage[m[K()[m[K’:
+[1.625s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:738:12:[m[K [01;31m[Kerror: [m[K‘[01m[KimTrack[m[K’ was not declared in this scope
+[1.625s]   738 |     return [01;31m[KimTrack[m[K;
+[1.625s]       |            [01;31m[K^~~~~~~[m[K
+[1.981s] gmake[2]: *** [CMakeFiles/vins_lib.dir/build.make:286：CMakeFiles/vins_lib.dir/src/featureTracker/feature_tracker.cpp.o] 错误 1
+[1.981s] gmake[2]: *** 正在等待未完成的任务....
+[2.781s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/parameters.h:15[m[K,
+[2.781s]                  from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.h:23[m[K:
+[2.781s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/../utility/utility.h:148:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[2.781s]   148 |     }[01;35m[K;[m[K
+[2.781s]       |      [01;35m[K^[m[K
+[2.781s]       |      [31m[K-[m[K
+[2.956s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/utility/../estimator/parameters.h:15[m[K,
+[2.956s]                  from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/utility/../estimator/estimator.h:23[m[K:
+[2.956s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/utility/../estimator/../utility/utility.h:148:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[2.956s]   148 |     }[01;35m[K;[m[K
+[2.956s]       |      [01;35m[K^[m[K
+[2.956s]       |      [31m[K-[m[K
+[3.672s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.h:111:5:[m[K [01;31m[Kerror: [m[K‘[01m[KFeatureTracker[m[K’ does not name a type
+[3.672s]   111 |     [01;31m[KFeatureTracker[m[K featureTracker;
+[3.672s]       |     [01;31m[K^~~~~~~~~~~~~~[m[K
+[3.854s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/utility/../estimator/estimator.h:111:5:[m[K [01;31m[Kerror: [m[K‘[01m[KFeatureTracker[m[K’ does not name a type
+[3.854s]   111 |     [01;31m[KFeatureTracker[m[K featureTracker;
+[3.854s]       |     [01;31m[K^~~~~~~~~~~~~~[m[K
+[3.923s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:[m[K In member function ‘[01m[Kvoid Estimator::[01;32m[KsetParameter[m[K()[m[K’:
+[3.923s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:118:5:[m[K [01;31m[Kerror: [m[K‘[01m[KfeatureTracker[m[K’ was not declared in this scope
+[3.923s]   118 |     [01;31m[KfeatureTracker[m[K.readIntrinsicParameter(CAM_NAMES);
+[3.923s]       |     [01;31m[K^~~~~~~~~~~~~~[m[K
+[3.932s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:[m[K In member function ‘[01m[Kvoid Estimator::[01;32m[KinputImage[m[K(double, const cv::Mat&, const cv::Mat&)[m[K’:
+[3.932s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:174:24:[m[K [01;31m[Kerror: [m[K‘[01m[KfeatureTracker[m[K’ was not declared in this scope; did you mean ‘[01m[KfeatureTrackerTime[m[K’?
+[3.933s]   174 |         featureFrame = [01;31m[KfeatureTracker[m[K.trackImage(t, _img);
+[3.933s]       |                        [01;31m[K^~~~~~~~~~~~~~[m[K
+[3.933s]       |                        [32m[KfeatureTrackerTime[m[K
+[3.941s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:176:24:[m[K [01;31m[Kerror: [m[K‘[01m[KfeatureTracker[m[K’ was not declared in this scope; did you mean ‘[01m[KfeatureTrackerTime[m[K’?
+[3.941s]   176 |         featureFrame = [01;31m[KfeatureTracker[m[K.trackImage(t, _img, _img1);
+[3.941s]       |                        [01;31m[K^~~~~~~~~~~~~~[m[K
+[3.941s]       |                        [32m[KfeatureTrackerTime[m[K
+[3.949s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:181:28:[m[K [01;31m[Kerror: [m[K‘[01m[KfeatureTracker[m[K’ was not declared in this scope; did you mean ‘[01m[KfeatureTrackerTime[m[K’?
+[3.949s]   181 |         cv::Mat imgTrack = [01;31m[KfeatureTracker[m[K.getTrackImage();
+[3.949s]       |                            [01;31m[K^~~~~~~~~~~~~~[m[K
+[3.949s]       |                            [32m[KfeatureTrackerTime[m[K
+[4.004s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:[m[K In member function ‘[01m[Kvoid Estimator::[01;32m[KprocessImage[m[K(const std::map<int, std::vector<std::pair<int, Eigen::Matrix<double, 7, 1> > > >&, double)[m[K’:
+[4.004s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:601:13:[m[K [01;31m[Kerror: [m[K‘[01m[KfeatureTracker[m[K’ was not declared in this scope
+[4.004s]   601 |             [01;31m[KfeatureTracker[m[K.removeOutliers(removeIndex);
+[4.005s]       |             [01;31m[K^~~~~~~~~~~~~~[m[K
+[4.024s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:[m[K In member function ‘[01m[Kbool Estimator::[01;32m[KinitialStructure[m[K()[m[K’:
+[4.024s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:663:17:[m[K [01;35m[Kwarning: [m[KISO C++ forbids variable length array ‘[01m[KQ[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvla-Wvla]8;;[m[K]
+[4.024s]   663 |     Quaterniond [01;35m[KQ[m[K[frame_count + 1];
+[4.024s]       |                 [01;35m[K^[m[K
+[4.024s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:664:14:[m[K [01;35m[Kwarning: [m[KISO C++ forbids variable length array ‘[01m[KT[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvla-Wvla]8;;[m[K]
+[4.025s]   664 |     Vector3d [01;35m[KT[m[K[frame_count + 1];
+[4.025s]       |              [01;35m[K^[m[K
+[4.137s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:[m[K In member function ‘[01m[Kvoid Estimator::[01;32m[Koptimization[m[K()[m[K’:
+[4.137s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:1071:39:[m[K [01;35m[Kwarning: [m[K‘[01m[KLocalParameterization[m[K’ is deprecated: LocalParameterizations will be removed from the Ceres Solver API in version 2.2.0. Use Manifolds instead. [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[4.137s]  1071 |         ceres::LocalParameterization *[01;35m[Klocal_parameterization[m[K = new PoseLocalParameterization();
+[4.137s]       |                                       [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.138s] In file included from [01m[K/usr/local/include/ceres/autodiff_local_parameterization.h:39[m[K,
+[4.138s]                  from [01m[K/usr/local/include/ceres/ceres.h:39[m[K,
+[4.138s]                  from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.h:16[m[K:
+[4.138s] [01m[K/usr/local/include/ceres/local_parameterization.h:121:18:[m[K [01;36m[Knote: [m[Kdeclared here
+[4.138s]   121 |     CERES_EXPORT [01;36m[KLocalParameterization[m[K {
+[4.138s]       |                  [01;36m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[4.138s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:1072:34:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid ceres::Problem::[01;32m[KAddParameterBlock[m[K(double*, int, ceres::LocalParameterization*)[m[K’ is deprecated: LocalParameterizations are deprecated. Use the version with Manifolds instead. [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[4.138s]  1072 |         [01;35m[Kproblem.AddParameterBlock(para_Pose[i], SIZE_POSE, local_parameterization)[m[K;
+[4.138s]       |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.138s] In file included from [01m[K/usr/local/include/ceres/ceres.h:66[m[K:
+[4.138s] [01m[K/usr/local/include/ceres/problem.h:302:8:[m[K [01;36m[Knote: [m[Kdeclared here
+[4.138s]   302 |   void [01;36m[KAddParameterBlock[m[K(double* values,
+[4.139s]       |        [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[4.139s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:1081:39:[m[K [01;35m[Kwarning: [m[K‘[01m[KLocalParameterization[m[K’ is deprecated: LocalParameterizations will be removed from the Ceres Solver API in version 2.2.0. Use Manifolds instead. [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[4.139s]  1081 |         ceres::LocalParameterization *[01;35m[Klocal_parameterization[m[K = new PoseLocalParameterization();
+[4.139s]       |                                       [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.139s] [01m[K/usr/local/include/ceres/local_parameterization.h:121:18:[m[K [01;36m[Knote: [m[Kdeclared here
+[4.139s]   121 |     CERES_EXPORT [01;36m[KLocalParameterization[m[K {
+[4.139s]       |                  [01;36m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[4.139s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:1082:34:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid ceres::Problem::[01;32m[KAddParameterBlock[m[K(double*, int, ceres::LocalParameterization*)[m[K’ is deprecated: LocalParameterizations are deprecated. Use the version with Manifolds instead. [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[4.139s]  1082 |         [01;35m[Kproblem.AddParameterBlock(para_Ex_Pose[i], SIZE_POSE, local_parameterization)[m[K;
+[4.139s]       |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.139s] [01m[K/usr/local/include/ceres/problem.h:302:8:[m[K [01;36m[Knote: [m[Kdeclared here
+[4.139s]   302 |   void [01;36m[KAddParameterBlock[m[K(double* values,
+[4.139s]       |        [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[4.222s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:[m[K In member function ‘[01m[Kvoid Estimator::[01;32m[KpredictPtsInNextFrame[m[K()[m[K’:
+[4.222s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:1566:5:[m[K [01;31m[Kerror: [m[K‘[01m[KfeatureTracker[m[K’ was not declared in this scope
+[4.222s]  1566 |     [01;31m[KfeatureTracker[m[K.setPrediction(predictPts);
+[4.222s]       |     [01;31m[K^~~~~~~~~~~~~~[m[K
+[8.944s] gmake[2]: *** [CMakeFiles/vins_lib.dir/build.make:202：CMakeFiles/vins_lib.dir/src/utility/visualization.cpp.o] 错误 1
+[10.488s] gmake[2]: *** [CMakeFiles/vins_lib.dir/build.make:90：CMakeFiles/vins_lib.dir/src/estimator/estimator.cpp.o] 错误 1
+[10.488s] gmake[1]: *** [CMakeFiles/Makefile2:143：CMakeFiles/vins_lib.dir/all] 错误 2
+[10.488s] gmake: *** [Makefile:146：all] 错误 2
+[10.490s] Invoked command in '/home/hanks/ego_planner_ros_jazzy/build/vins' returned '2': AMENT_PREFIX_PATH=/home/hanks/ego_planner_ros_jazzy/install/camera_models:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hanks/ego_planner_ros_jazzy/install/camera_models:/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs:/home/hanks/octomap_rviz_plugins_ws/install/octomap_rviz_plugins:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/hanks/ego_planner_ros_jazzy/install/camera_models/lib:${LD_LIBRARY_PATH} PATH=/home/hanks/ego_planner_ros_jazzy/install/camera_models/bin:${PATH} /usr/bin/cmake --build /home/hanks/ego_planner_ros_jazzy/build/vins -- -j16 -l16

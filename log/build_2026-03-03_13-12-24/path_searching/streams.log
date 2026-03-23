@@ -1,0 +1,161 @@
+[0.011s] Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/path_searching': AMENT_PREFIX_PATH=/home/hanks/ego_planner_ros_jazzy/install/plan_env:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hanks/ego_planner_ros_jazzy/install/plan_env:/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs:/home/hanks/octomap_rviz_plugins_ws/install/octomap_rviz_plugins:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/hanks/ego_planner_ros_jazzy/install/plan_env/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/hanks/ego_planner_ros_jazzy/src/planner/path_searching -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hanks/ego_planner_ros_jazzy/install/path_searching
+[0.063s] -- The C compiler identification is GNU 13.3.0
+[0.113s] -- The CXX compiler identification is GNU 13.3.0
+[0.128s] -- Detecting C compiler ABI info
+[0.205s] -- Detecting C compiler ABI info - done
+[0.216s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.216s] -- Detecting C compile features
+[0.216s] -- Detecting C compile features - done
+[0.225s] -- Detecting CXX compiler ABI info
+[0.310s] -- Detecting CXX compiler ABI info - done
+[0.317s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.317s] -- Detecting CXX compile features
+[0.317s] -- Detecting CXX compile features - done
+[0.320s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.468s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.537s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.574s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.618s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.631s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.646s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.663s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.730s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.733s] -- Found rmw_cyclonedds_cpp: 2.2.3 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)
+[0.759s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.818s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.830s] -- Found visualization_msgs: 5.3.6 (/opt/ros/jazzy/share/visualization_msgs/cmake)
+[0.892s] -- Found cv_bridge: 4.1.0 (/opt/ros/jazzy/share/cv_bridge/cmake)
+[0.912s] -- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[0.934s] -- Found message_filters: 4.11.10 (/opt/ros/jazzy/share/message_filters/cmake)
+[0.940s] -- Found pcl_msgs: 1.0.0 (/opt/ros/jazzy/share/pcl_msgs/cmake)
+[1.000s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found suitable version "1.83.0", minimum required is "1.65.0") found components: system filesystem iostreams serialization 
+[1.002s] [33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/pcl/Modules/FindFLANN.cmake:45 (find_package):
+[1.002s]   Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT
+[1.002s]   variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the
+[1.002s]   cmake_policy command to set the policy and suppress this warning.
+[1.002s] 
+[1.002s]   CMake variable FLANN_ROOT is set to:
+[1.002s] 
+[1.002s]     /usr
+[1.002s] 
+[1.002s]   For compatibility, find_package is ignoring the variable, but code in a
+[1.003s]   .cmake module might still use it.
+[1.003s] Call Stack (most recent call first):
+[1.003s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:261 (find_package)
+[1.003s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:306 (find_flann)
+[1.003s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:570 (find_external_library)
+[1.003s]   CMakeLists.txt:18 (find_package)
+[1.003s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.003s] [0m
+[1.003s] -- Found flann version 1.9.2
+[1.264s] -- Found OpenMP_CXX: -fopenmp (found version "4.5") 
+[1.264s] -- Found OpenMP: TRUE (found version "4.5") found components: CXX 
+[1.298s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.380s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.381s] -- Found Threads: TRUE  
+[1.383s] -- Found GLEW: /usr/lib/x86_64-linux-gnu/libGLEW.so  
+[1.393s] -- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so  found components: OpenGL GLX 
+[1.548s] -- Found MPI_C: /usr/lib/x86_64-linux-gnu/libmpi.so (found version "3.1") 
+[1.548s] -- Found MPI: TRUE (found version "3.1") found components: C 
+[1.551s] -- Found JsonCpp: /usr/lib/x86_64-linux-gnu/libjsoncpp.so (found suitable version "1.9.5", minimum required is "0.7.0") 
+[1.567s] -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.3")  
+[1.586s] -- Found PNG: /usr/lib/x86_64-linux-gnu/libpng.so (found version "1.6.43") 
+[1.599s] -- Found Eigen3: /usr/include/eigen3 (found version "3.4.0") 
+[1.724s] -- Found X11: /usr/include   
+[1.724s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so
+[1.805s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found
+[1.805s] -- Looking for gethostbyname
+[1.884s] -- Looking for gethostbyname - found
+[1.884s] -- Looking for connect
+[1.963s] -- Looking for connect - found
+[1.963s] -- Looking for remove
+[2.035s] -- Looking for remove - found
+[2.035s] -- Looking for shmat
+[2.110s] -- Looking for shmat - found
+[2.110s] -- Looking for IceConnectionNumber in ICE
+[2.189s] -- Looking for IceConnectionNumber in ICE - found
+[2.299s] -- Found EXPAT: /usr/lib/x86_64-linux-gnu/libexpat.so (found version "2.6.1") 
+[2.302s] -- Found double-conversion: /usr/lib/x86_64-linux-gnu/libdouble-conversion.so  
+[2.305s] -- Found LZ4: /usr/lib/x86_64-linux-gnu/liblz4.so (found version "1.9.4") 
+[2.307s] -- Found LZMA: /usr/lib/x86_64-linux-gnu/liblzma.so (found version "5.4.5") 
+[2.328s] -- Found JPEG: /usr/lib/x86_64-linux-gnu/libjpeg.so (found version "80") 
+[2.346s] -- Found TIFF: /usr/lib/x86_64-linux-gnu/libtiff.so (found version "4.5.1")  
+[2.349s] -- Found Freetype: /usr/lib/x86_64-linux-gnu/libfreetype.so (found version "2.13.2") 
+[2.354s] -- Found utf8cpp: /usr/include/utf8cpp  
+[2.432s] -- Checking for module 'libusb-1.0'
+[2.449s] --   Found libusb-1.0, version 1.0.27
+[2.486s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[2.487s] -- Found OpenNI: /usr/lib/libOpenNI.so;libusb::libusb (found version "1.5.4.0") 
+[2.487s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.547s] -- Found OpenNI2: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb (found version "2.2.0.33") 
+[2.547s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[2.549s] -- Found Pcap: /usr/lib/x86_64-linux-gnu/libpcap.so  
+[2.922s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.928s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[3.233s] -- Found Qhull version 8.0.2
+[3.551s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[3.852s] -- looking for PCL_COMMON
+[3.853s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[3.853s] -- looking for PCL_KDTREE
+[3.854s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[3.854s] -- looking for PCL_OCTREE
+[3.855s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[3.855s] -- looking for PCL_SEARCH
+[3.856s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[3.856s] -- looking for PCL_SAMPLE_CONSENSUS
+[3.857s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[3.857s] -- looking for PCL_FILTERS
+[3.858s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[3.858s] -- looking for PCL_2D
+[3.858s] -- Found PCL_2D: /usr/include/pcl-1.14  
+[3.858s] -- looking for PCL_GEOMETRY
+[3.858s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.14  
+[3.858s] -- looking for PCL_IO
+[3.859s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[3.859s] -- looking for PCL_FEATURES
+[3.860s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[3.860s] -- looking for PCL_ML
+[3.861s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[3.861s] -- looking for PCL_SEGMENTATION
+[3.862s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[3.862s] -- looking for PCL_VISUALIZATION
+[3.863s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[3.863s] -- looking for PCL_SURFACE
+[3.864s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[3.864s] -- looking for PCL_REGISTRATION
+[3.865s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[3.865s] -- looking for PCL_KEYPOINTS
+[3.866s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[3.866s] -- looking for PCL_TRACKING
+[3.867s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[3.867s] -- looking for PCL_RECOGNITION
+[3.868s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[3.868s] -- looking for PCL_STEREO
+[3.869s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[3.869s] -- looking for PCL_APPS
+[3.870s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[3.871s] -- looking for PCL_IN_HAND_SCANNER
+[3.871s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.14  
+[3.871s] -- looking for PCL_MODELER
+[3.871s] -- Found PCL_MODELER: /usr/include/pcl-1.14  
+[3.871s] -- looking for PCL_POINT_CLOUD_EDITOR
+[3.872s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.14  
+[3.872s] -- looking for PCL_OUTOFCORE
+[3.873s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[3.873s] -- looking for PCL_PEOPLE
+[3.874s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[3.875s] -- Found PCL: pcl_common;pcl_kdtree;pcl_octree;pcl_search;pcl_sample_consensus;pcl_filters;pcl_io;pcl_features;pcl_ml;pcl_segmentation;pcl_visualization;pcl_surface;pcl_registration;pcl_keypoints;pcl_tracking;pcl_recognition;pcl_stereo;pcl_apps;pcl_outofcore;pcl_people;Boost::system;Boost::filesystem;Boost::iostreams;Boost::serialization;/usr/lib/libOpenNI.so;libusb::libusb;/usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb;VTK::ChartsCore;VTK::CommonColor;VTK::CommonComputationalGeometry;VTK::CommonCore;VTK::CommonDataModel;VTK::CommonExecutionModel;VTK::CommonMath;VTK::CommonMisc;VTK::CommonTransforms;VTK::FiltersCore;VTK::FiltersExtraction;VTK::FiltersGeneral;VTK::FiltersGeometry;VTK::FiltersModeling;VTK::FiltersSources;VTK::ImagingCore;VTK::ImagingSources;VTK::InteractionImage;VTK::InteractionStyle;VTK::InteractionWidgets;VTK::IOCore;VTK::IOGeometry;VTK::IOImage;VTK::IOLegacy;VTK::IOPLY;VTK::RenderingAnnotation;VTK::RenderingCore;VTK::RenderingContext2D;VTK::RenderingLOD;VTK::RenderingFreeType;VTK::ViewsCore;VTK::ViewsContext2D;VTK::RenderingOpenGL2;VTK::RenderingContextOpenGL2;VTK::GUISupportQt;FLANN::FLANN;QHULL::QHULL (Required is at least version "1.7") 
+[3.896s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[4.007s] -- Added test 'copyright' to check source files copyright and LICENSE
+[4.009s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[4.009s] -- Configured cppcheck include dirs: /home/hanks/ego_planner_ros_jazzy/src/planner/path_searching/include;$<BUILD_INTERFACE:/home/hanks/ego_planner_ros_jazzy/src/planner/path_searching/include>
+[4.009s] -- Configured cppcheck exclude dirs and/or files: 
+[4.010s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[4.010s] -- Configured cpplint exclude dirs and/or files: 
+[4.011s] -- Added test 'lint_cmake' to check CMake code style
+[4.012s] -- Added test 'uncrustify' to check C / C++ code style
+[4.012s] -- Configured uncrustify additional arguments: 
+[4.013s] -- Added test 'xmllint' to check XML markup files
+[4.015s] -- Configuring done (4.0s)
+[4.041s] -- Generating done (0.0s)
+[4.046s] -- Build files have been written to: /home/hanks/ego_planner_ros_jazzy/build/path_searching

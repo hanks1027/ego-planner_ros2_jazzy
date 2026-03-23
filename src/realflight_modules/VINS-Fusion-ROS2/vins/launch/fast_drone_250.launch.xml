@@ -1,0 +1,14 @@
+<launch>
+   <!-- 定义配置文件路径变量 -->
+   <let name="vins_config_path" 
+        value="$(find-pkg-share vins)/config/fast_drone_250.yaml" />
+   
+   <node name="vins_fusion" 
+         pkg="vins"  
+         exec="vins_node" 
+         output="screen" 
+         args="$(var vins_config_path)"/>
+
+   <!-- 注释的 loop_fusion 节点（如需启用，也需去掉多余选项，仅传配置文件路径） -->
+   <!-- <node name="loop_fusion" pkg="loop_fusion"  exec="loop_fusion_node" args="$(var vins_config_path)" output="screen"/> -->
+</launch>

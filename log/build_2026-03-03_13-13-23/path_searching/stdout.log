@@ -1,0 +1,31 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/path_searching.dir/src/dyn_a_star.cpp.o[0m
+[100%] [32m[1mLinking CXX shared library libpath_searching.so[0m
+[100%] Built target path_searching
+-- Install configuration: "Release"
+-- Execute custom install script
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/path_searching/include//path_searching/dyn_a_star.h
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/path_searching/share/path_searching/environment/library_path.sh
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/path_searching/share/path_searching/environment/library_path.dsv
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/path_searching/share/ament_index/resource_index/package_run_dependencies/path_searching
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/path_searching/share/ament_index/resource_index/parent_prefix_path/path_searching
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/path_searching/share/path_searching/environment/ament_prefix_path.sh
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/path_searching/share/path_searching/environment/ament_prefix_path.dsv
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/path_searching/share/path_searching/environment/path.sh
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/path_searching/share/path_searching/environment/path.dsv
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/path_searching/share/path_searching/local_setup.bash
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/path_searching/share/path_searching/local_setup.sh
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/path_searching/share/path_searching/local_setup.zsh
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/path_searching/share/path_searching/local_setup.dsv
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/path_searching/share/path_searching/package.dsv
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/path_searching/share/ament_index/resource_index/packages/path_searching
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/path_searching/share/path_searching/cmake/ament_cmake_export_targets-extras.cmake
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/path_searching/share/path_searching/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/path_searching/share/path_searching/cmake/path_searchingConfig.cmake
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/path_searching/share/path_searching/cmake/path_searchingConfig-version.cmake
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/path_searching/share/path_searching/package.xml
+-- Installing: /home/hanks/ego_planner_ros_jazzy/install/path_searching/lib/libpath_searching.so
+-- Set non-toolchain portion of runtime path of "/home/hanks/ego_planner_ros_jazzy/install/path_searching/lib/libpath_searching.so" to ""
+-- Installing: /home/hanks/ego_planner_ros_jazzy/install/path_searching/lib/cmake/path_searching/path_searchingTargets.cmake
+-- Installing: /home/hanks/ego_planner_ros_jazzy/install/path_searching/lib/cmake/path_searching/path_searchingTargets-release.cmake
+-- Installing: /home/hanks/ego_planner_ros_jazzy/install/path_searching/share/path_searching/cmake/path_searchingTargetsExport.cmake
+-- Installing: /home/hanks/ego_planner_ros_jazzy/install/path_searching/share/path_searching/cmake/path_searchingTargetsExport-release.cmake

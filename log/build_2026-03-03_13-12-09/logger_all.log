@@ -1,0 +1,598 @@
+[0.176s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install', '--packages-select', 'quadrotor_msgs']
+[0.176s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['quadrotor_msgs'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x73d1bba68320>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x73d1bba05ca0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x73d1bba05ca0>>)
+[0.211s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.211s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.211s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.211s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.211s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.211s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.211s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/hanks/ego_planner_ros_jazzy'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(shfiles) by extensions ['ignore', 'ignore_ament_install']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(shfiles) by extension 'ignore'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(shfiles) by extension 'ignore_ament_install'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(shfiles) by extensions ['colcon_pkg']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(shfiles) by extension 'colcon_pkg'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(shfiles) by extensions ['colcon_meta']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(shfiles) by extension 'colcon_meta'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(shfiles) by extensions ['ros']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(shfiles) by extension 'ros'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(shfiles) by extensions ['cmake', 'python']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(shfiles) by extension 'cmake'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(shfiles) by extension 'python'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(shfiles) by extensions ['python_setup_py']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(shfiles) by extension 'python_setup_py'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner) by extensions ['ignore', 'ignore_ament_install']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner) by extension 'ignore'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner) by extension 'ignore_ament_install'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner) by extensions ['colcon_pkg']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner) by extension 'colcon_pkg'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner) by extensions ['colcon_meta']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner) by extension 'colcon_meta'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner) by extensions ['ros']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner) by extension 'ros'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner) by extensions ['cmake', 'python']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner) by extension 'cmake'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner) by extension 'python'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner) by extensions ['python_setup_py']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner) by extension 'python_setup_py'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/bridge_test) by extensions ['ignore', 'ignore_ament_install']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/bridge_test) by extension 'ignore'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/bridge_test) by extension 'ignore_ament_install'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/bridge_test) by extensions ['colcon_pkg']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/bridge_test) by extension 'colcon_pkg'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/bridge_test) by extensions ['colcon_meta']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/bridge_test) by extension 'colcon_meta'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/bridge_test) by extensions ['ros']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/bridge_test) by extension 'ros'
+[0.233s] DEBUG:colcon.colcon_core.package_identification:Package 'src/planner/bridge_test' with type 'ros.ament_cmake' and name 'bridge_test'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/bspline_opt) by extensions ['ignore', 'ignore_ament_install']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/bspline_opt) by extension 'ignore'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/bspline_opt) by extension 'ignore_ament_install'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/bspline_opt) by extensions ['colcon_pkg']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/bspline_opt) by extension 'colcon_pkg'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/bspline_opt) by extensions ['colcon_meta']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/bspline_opt) by extension 'colcon_meta'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/bspline_opt) by extensions ['ros']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/bspline_opt) by extension 'ros'
+[0.234s] DEBUG:colcon.colcon_core.package_identification:Package 'src/planner/bspline_opt' with type 'ros.ament_cmake' and name 'bspline_opt'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/new) by extensions ['ignore', 'ignore_ament_install']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/new) by extension 'ignore'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/new) by extension 'ignore_ament_install'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/new) by extensions ['colcon_pkg']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/new) by extension 'colcon_pkg'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/new) by extensions ['colcon_meta']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/new) by extension 'colcon_meta'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/new) by extensions ['ros']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/new) by extension 'ros'
+[0.234s] DEBUG:colcon.colcon_core.package_identification:Package 'src/planner/new' with type 'ros.ament_cmake' and name 'new'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/path_searching) by extensions ['ignore', 'ignore_ament_install']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/path_searching) by extension 'ignore'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/path_searching) by extension 'ignore_ament_install'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/path_searching) by extensions ['colcon_pkg']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/path_searching) by extension 'colcon_pkg'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/path_searching) by extensions ['colcon_meta']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/path_searching) by extension 'colcon_meta'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/path_searching) by extensions ['ros']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/path_searching) by extension 'ros'
+[0.235s] DEBUG:colcon.colcon_core.package_identification:Package 'src/planner/path_searching' with type 'ros.ament_cmake' and name 'path_searching'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_env) by extensions ['ignore', 'ignore_ament_install']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_env) by extension 'ignore'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_env) by extension 'ignore_ament_install'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_env) by extensions ['colcon_pkg']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_env) by extension 'colcon_pkg'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_env) by extensions ['colcon_meta']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_env) by extension 'colcon_meta'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_env) by extensions ['ros']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_env) by extension 'ros'
+[0.236s] DEBUG:colcon.colcon_core.package_identification:Package 'src/planner/plan_env' with type 'ros.ament_cmake' and name 'plan_env'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_manage) by extensions ['ignore', 'ignore_ament_install']
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_manage) by extension 'ignore'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_manage) by extension 'ignore_ament_install'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_manage) by extensions ['colcon_pkg']
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_manage) by extension 'colcon_pkg'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_manage) by extensions ['colcon_meta']
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_manage) by extension 'colcon_meta'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_manage) by extensions ['ros']
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_manage) by extension 'ros'
+[0.237s] DEBUG:colcon.colcon_core.package_identification:Package 'src/planner/plan_manage' with type 'ros.ament_cmake' and name 'ego_planner'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/traj_utils_so) by extensions ['ignore', 'ignore_ament_install']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/traj_utils_so) by extension 'ignore'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/traj_utils_so) by extension 'ignore_ament_install'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/traj_utils_so) by extensions ['colcon_pkg']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/traj_utils_so) by extension 'colcon_pkg'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/traj_utils_so) by extensions ['colcon_meta']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/traj_utils_so) by extension 'colcon_meta'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/traj_utils_so) by extensions ['ros']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/traj_utils_so) by extension 'ros'
+[0.238s] DEBUG:colcon.colcon_core.package_identification:Package 'src/planner/traj_utils_so' with type 'ros.ament_cmake' and name 'traj_utils_so'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/traj_utils_z) by extensions ['ignore', 'ignore_ament_install']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/traj_utils_z) by extension 'ignore'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/traj_utils_z) by extension 'ignore_ament_install'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/traj_utils_z) by extensions ['colcon_pkg']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/traj_utils_z) by extension 'colcon_pkg'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/traj_utils_z) by extensions ['colcon_meta']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/traj_utils_z) by extension 'colcon_meta'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/traj_utils_z) by extensions ['ros']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/traj_utils_z) by extension 'ros'
+[0.238s] DEBUG:colcon.colcon_core.package_identification:Package 'src/planner/traj_utils_z' with type 'ros.ament_cmake' and name 'traj_utils'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules) by extensions ['ignore', 'ignore_ament_install']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules) by extension 'ignore'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules) by extension 'ignore_ament_install'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules) by extensions ['colcon_pkg']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules) by extension 'colcon_pkg'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules) by extensions ['colcon_meta']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules) by extension 'colcon_meta'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules) by extensions ['ros']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules) by extension 'ros'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules) by extensions ['cmake', 'python']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules) by extension 'cmake'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules) by extension 'python'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules) by extensions ['python_setup_py']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules) by extension 'python_setup_py'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2) by extensions ['ignore', 'ignore_ament_install']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2) by extension 'ignore'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2) by extension 'ignore_ament_install'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2) by extensions ['colcon_pkg']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2) by extension 'colcon_pkg'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2) by extensions ['colcon_meta']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2) by extension 'colcon_meta'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2) by extensions ['ros']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2) by extension 'ros'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2) by extensions ['cmake', 'python']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2) by extension 'cmake'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2) by extension 'python'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2) by extensions ['python_setup_py']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2) by extension 'python_setup_py'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/camera_models) by extensions ['ignore', 'ignore_ament_install']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/camera_models) by extension 'ignore'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/camera_models) by extension 'ignore_ament_install'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/camera_models) by extensions ['colcon_pkg']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/camera_models) by extension 'colcon_pkg'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/camera_models) by extensions ['colcon_meta']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/camera_models) by extension 'colcon_meta'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/camera_models) by extensions ['ros']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/camera_models) by extension 'ros'
+[0.240s] DEBUG:colcon.colcon_core.package_identification:Package 'src/realflight_modules/VINS-Fusion-ROS2/camera_models' with type 'ros.ament_cmake' and name 'camera_models'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config) by extensions ['ignore', 'ignore_ament_install']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config) by extension 'ignore'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config) by extension 'ignore_ament_install'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config) by extensions ['colcon_pkg']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config) by extension 'colcon_pkg'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config) by extensions ['colcon_meta']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config) by extension 'colcon_meta'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config) by extensions ['ros']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config) by extension 'ros'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config) by extensions ['cmake', 'python']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config) by extension 'cmake'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config) by extension 'python'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config) by extensions ['python_setup_py']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config) by extension 'python_setup_py'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/A3_ptgrey) by extensions ['ignore', 'ignore_ament_install']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/A3_ptgrey) by extension 'ignore'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/A3_ptgrey) by extension 'ignore_ament_install'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/A3_ptgrey) by extensions ['colcon_pkg']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/A3_ptgrey) by extension 'colcon_pkg'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/A3_ptgrey) by extensions ['colcon_meta']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/A3_ptgrey) by extension 'colcon_meta'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/A3_ptgrey) by extensions ['ros']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/A3_ptgrey) by extension 'ros'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/A3_ptgrey) by extensions ['cmake', 'python']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/A3_ptgrey) by extension 'cmake'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/A3_ptgrey) by extension 'python'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/A3_ptgrey) by extensions ['python_setup_py']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/A3_ptgrey) by extension 'python_setup_py'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/euroc) by extensions ['ignore', 'ignore_ament_install']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/euroc) by extension 'ignore'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/euroc) by extension 'ignore_ament_install'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/euroc) by extensions ['colcon_pkg']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/euroc) by extension 'colcon_pkg'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/euroc) by extensions ['colcon_meta']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/euroc) by extension 'colcon_meta'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/euroc) by extensions ['ros']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/euroc) by extension 'ros'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/euroc) by extensions ['cmake', 'python']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/euroc) by extension 'cmake'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/euroc) by extension 'python'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/euroc) by extensions ['python_setup_py']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/euroc) by extension 'python_setup_py'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/kitti_odom) by extensions ['ignore', 'ignore_ament_install']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/kitti_odom) by extension 'ignore'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/kitti_odom) by extension 'ignore_ament_install'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/kitti_odom) by extensions ['colcon_pkg']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/kitti_odom) by extension 'colcon_pkg'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/kitti_odom) by extensions ['colcon_meta']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/kitti_odom) by extension 'colcon_meta'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/kitti_odom) by extensions ['ros']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/kitti_odom) by extension 'ros'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/kitti_odom) by extensions ['cmake', 'python']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/kitti_odom) by extension 'cmake'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/kitti_odom) by extension 'python'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/kitti_odom) by extensions ['python_setup_py']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/kitti_odom) by extension 'python_setup_py'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/kitti_raw) by extensions ['ignore', 'ignore_ament_install']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/kitti_raw) by extension 'ignore'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/kitti_raw) by extension 'ignore_ament_install'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/kitti_raw) by extensions ['colcon_pkg']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/kitti_raw) by extension 'colcon_pkg'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/kitti_raw) by extensions ['colcon_meta']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/kitti_raw) by extension 'colcon_meta'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/kitti_raw) by extensions ['ros']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/kitti_raw) by extension 'ros'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/kitti_raw) by extensions ['cmake', 'python']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/kitti_raw) by extension 'cmake'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/kitti_raw) by extension 'python'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/kitti_raw) by extensions ['python_setup_py']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/kitti_raw) by extension 'python_setup_py'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/mynteye) by extensions ['ignore', 'ignore_ament_install']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/mynteye) by extension 'ignore'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/mynteye) by extension 'ignore_ament_install'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/mynteye) by extensions ['colcon_pkg']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/mynteye) by extension 'colcon_pkg'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/mynteye) by extensions ['colcon_meta']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/mynteye) by extension 'colcon_meta'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/mynteye) by extensions ['ros']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/mynteye) by extension 'ros'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/mynteye) by extensions ['cmake', 'python']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/mynteye) by extension 'cmake'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/mynteye) by extension 'python'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/mynteye) by extensions ['python_setup_py']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/mynteye) by extension 'python_setup_py'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/realsense_d435i) by extensions ['ignore', 'ignore_ament_install']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/realsense_d435i) by extension 'ignore'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/realsense_d435i) by extension 'ignore_ament_install'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/realsense_d435i) by extensions ['colcon_pkg']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/realsense_d435i) by extension 'colcon_pkg'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/realsense_d435i) by extensions ['colcon_meta']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/realsense_d435i) by extension 'colcon_meta'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/realsense_d435i) by extensions ['ros']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/realsense_d435i) by extension 'ros'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/realsense_d435i) by extensions ['cmake', 'python']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/realsense_d435i) by extension 'cmake'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/realsense_d435i) by extension 'python'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/realsense_d435i) by extensions ['python_setup_py']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/realsense_d435i) by extension 'python_setup_py'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/simulation) by extensions ['ignore', 'ignore_ament_install']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/simulation) by extension 'ignore'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/simulation) by extension 'ignore_ament_install'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/simulation) by extensions ['colcon_pkg']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/simulation) by extension 'colcon_pkg'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/simulation) by extensions ['colcon_meta']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/simulation) by extension 'colcon_meta'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/simulation) by extensions ['ros']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/simulation) by extension 'ros'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/simulation) by extensions ['cmake', 'python']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/simulation) by extension 'cmake'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/simulation) by extension 'python'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/simulation) by extensions ['python_setup_py']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/simulation) by extension 'python_setup_py'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/vi_car) by extensions ['ignore', 'ignore_ament_install']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/vi_car) by extension 'ignore'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/vi_car) by extension 'ignore_ament_install'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/vi_car) by extensions ['colcon_pkg']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/vi_car) by extension 'colcon_pkg'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/vi_car) by extensions ['colcon_meta']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/vi_car) by extension 'colcon_meta'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/vi_car) by extensions ['ros']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/vi_car) by extension 'ros'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/vi_car) by extensions ['cmake', 'python']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/vi_car) by extension 'cmake'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/vi_car) by extension 'python'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/vi_car) by extensions ['python_setup_py']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/config/vi_car) by extension 'python_setup_py'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/docker) by extensions ['ignore', 'ignore_ament_install']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/docker) by extension 'ignore'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/docker) by extension 'ignore_ament_install'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/docker) by extensions ['colcon_pkg']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/docker) by extension 'colcon_pkg'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/docker) by extensions ['colcon_meta']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/docker) by extension 'colcon_meta'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/docker) by extensions ['ros']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/docker) by extension 'ros'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/docker) by extensions ['cmake', 'python']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/docker) by extension 'cmake'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/docker) by extension 'python'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/docker) by extensions ['python_setup_py']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/docker) by extension 'python_setup_py'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/global_fusion) by extensions ['ignore', 'ignore_ament_install']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/global_fusion) by extension 'ignore'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/global_fusion) by extension 'ignore_ament_install'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/global_fusion) by extensions ['colcon_pkg']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/global_fusion) by extension 'colcon_pkg'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/global_fusion) by extensions ['colcon_meta']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/global_fusion) by extension 'colcon_meta'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/global_fusion) by extensions ['ros']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/global_fusion) by extension 'ros'
+[0.245s] DEBUG:colcon.colcon_core.package_identification:Package 'src/realflight_modules/VINS-Fusion-ROS2/global_fusion' with type 'ros.ament_cmake' and name 'global_fusion'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/loop_fusion) by extensions ['ignore', 'ignore_ament_install']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/loop_fusion) by extension 'ignore'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/loop_fusion) by extension 'ignore_ament_install'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/loop_fusion) by extensions ['colcon_pkg']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/loop_fusion) by extension 'colcon_pkg'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/loop_fusion) by extensions ['colcon_meta']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/loop_fusion) by extension 'colcon_meta'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/loop_fusion) by extensions ['ros']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/loop_fusion) by extension 'ros'
+[0.245s] DEBUG:colcon.colcon_core.package_identification:Package 'src/realflight_modules/VINS-Fusion-ROS2/loop_fusion' with type 'ros.ament_cmake' and name 'loop_fusion'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/support_files) by extensions ['ignore', 'ignore_ament_install']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/support_files) by extension 'ignore'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/support_files) by extension 'ignore_ament_install'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/support_files) by extensions ['colcon_pkg']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/support_files) by extension 'colcon_pkg'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/support_files) by extensions ['colcon_meta']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/support_files) by extension 'colcon_meta'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/support_files) by extensions ['ros']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/support_files) by extension 'ros'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/support_files) by extensions ['cmake', 'python']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/support_files) by extension 'cmake'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/support_files) by extension 'python'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/support_files) by extensions ['python_setup_py']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/support_files) by extension 'python_setup_py'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/support_files/image) by extensions ['ignore', 'ignore_ament_install']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/support_files/image) by extension 'ignore'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/support_files/image) by extension 'ignore_ament_install'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/support_files/image) by extensions ['colcon_pkg']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/support_files/image) by extension 'colcon_pkg'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/support_files/image) by extensions ['colcon_meta']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/support_files/image) by extension 'colcon_meta'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/support_files/image) by extensions ['ros']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/support_files/image) by extension 'ros'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/support_files/image) by extensions ['cmake', 'python']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/support_files/image) by extension 'cmake'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/support_files/image) by extension 'python'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/support_files/image) by extensions ['python_setup_py']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/support_files/image) by extension 'python_setup_py'
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/vins) by extensions ['ignore', 'ignore_ament_install']
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/vins) by extension 'ignore'
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/vins) by extension 'ignore_ament_install'
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/vins) by extensions ['colcon_pkg']
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/vins) by extension 'colcon_pkg'
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/vins) by extensions ['colcon_meta']
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/vins) by extension 'colcon_meta'
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/vins) by extensions ['ros']
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/realflight_modules/VINS-Fusion-ROS2/vins) by extension 'ros'
+[0.248s] DEBUG:colcon.colcon_core.package_identification:Package 'src/realflight_modules/VINS-Fusion-ROS2/vins' with type 'ros.ament_cmake' and name 'vins'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator) by extensions ['ignore', 'ignore_ament_install']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator) by extension 'ignore'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator) by extension 'ignore_ament_install'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator) by extensions ['colcon_pkg']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator) by extension 'colcon_pkg'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator) by extensions ['colcon_meta']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator) by extension 'colcon_meta'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator) by extensions ['ros']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator) by extension 'ros'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator) by extensions ['cmake', 'python']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator) by extension 'cmake'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator) by extension 'python'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator) by extensions ['python_setup_py']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator) by extension 'python_setup_py'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils) by extensions ['ignore', 'ignore_ament_install']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils) by extension 'ignore'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils) by extension 'ignore_ament_install'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils) by extensions ['colcon_pkg']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils) by extension 'colcon_pkg'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils) by extensions ['colcon_meta']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils) by extension 'colcon_meta'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils) by extensions ['ros']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils) by extension 'ros'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils) by extensions ['cmake', 'python']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils) by extension 'cmake'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils) by extension 'python'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils) by extensions ['python_setup_py']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils) by extension 'python_setup_py'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/odom_visualization) by extensions ['ignore', 'ignore_ament_install']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/odom_visualization) by extension 'ignore'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/odom_visualization) by extension 'ignore_ament_install'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/odom_visualization) by extensions ['colcon_pkg']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/odom_visualization) by extension 'colcon_pkg'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/odom_visualization) by extensions ['colcon_meta']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/odom_visualization) by extension 'colcon_meta'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/odom_visualization) by extensions ['ros']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/odom_visualization) by extension 'ros'
+[0.249s] DEBUG:colcon.colcon_core.package_identification:Package 'src/uav_simulator/Utils/odom_visualization' with type 'ros.ament_cmake' and name 'odom_visualization'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/pose_utils) by extensions ['ignore', 'ignore_ament_install']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/pose_utils) by extension 'ignore'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/pose_utils) by extension 'ignore_ament_install'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/pose_utils) by extensions ['colcon_pkg']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/pose_utils) by extension 'colcon_pkg'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/pose_utils) by extensions ['colcon_meta']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/pose_utils) by extension 'colcon_meta'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/pose_utils) by extensions ['ros']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/pose_utils) by extension 'ros'
+[0.250s] DEBUG:colcon.colcon_core.package_identification:Package 'src/uav_simulator/Utils/pose_utils' with type 'ros.ament_cmake' and name 'pose_utils'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/quadrotor_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/quadrotor_msgs) by extension 'ignore'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/quadrotor_msgs) by extension 'ignore_ament_install'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/quadrotor_msgs) by extensions ['colcon_pkg']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/quadrotor_msgs) by extension 'colcon_pkg'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/quadrotor_msgs) by extensions ['colcon_meta']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/quadrotor_msgs) by extension 'colcon_meta'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/quadrotor_msgs) by extensions ['ros']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/quadrotor_msgs) by extension 'ros'
+[0.250s] DEBUG:colcon.colcon_core.package_identification:Package 'src/uav_simulator/Utils/quadrotor_msgs' with type 'ros.ament_cmake' and name 'quadrotor_msgs'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/fake_drone) by extensions ['ignore', 'ignore_ament_install']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/fake_drone) by extension 'ignore'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/fake_drone) by extension 'ignore_ament_install'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/fake_drone) by extensions ['colcon_pkg']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/fake_drone) by extension 'colcon_pkg'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/fake_drone) by extensions ['colcon_meta']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/fake_drone) by extension 'colcon_meta'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/fake_drone) by extensions ['ros']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/fake_drone) by extension 'ros'
+[0.251s] DEBUG:colcon.colcon_core.package_identification:Package 'src/uav_simulator/fake_drone' with type 'ros.ament_cmake' and name 'poscmd_2_odom'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/local_sensing) by extensions ['ignore', 'ignore_ament_install']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/local_sensing) by extension 'ignore'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/local_sensing) by extension 'ignore_ament_install'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/local_sensing) by extensions ['colcon_pkg']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/local_sensing) by extension 'colcon_pkg'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/local_sensing) by extensions ['colcon_meta']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/local_sensing) by extension 'colcon_meta'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/local_sensing) by extensions ['ros']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/local_sensing) by extension 'ros'
+[0.252s] DEBUG:colcon.colcon_core.package_identification:Package 'src/uav_simulator/local_sensing' with type 'ros.ament_cmake' and name 'local_sensing_node'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/map_generator) by extensions ['ignore', 'ignore_ament_install']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/map_generator) by extension 'ignore'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/map_generator) by extension 'ignore_ament_install'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/map_generator) by extensions ['colcon_pkg']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/map_generator) by extension 'colcon_pkg'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/map_generator) by extensions ['colcon_meta']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/map_generator) by extension 'colcon_meta'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/map_generator) by extensions ['ros']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/map_generator) by extension 'ros'
+[0.253s] DEBUG:colcon.colcon_core.package_identification:Package 'src/uav_simulator/map_generator' with type 'ros.ament_cmake' and name 'map_generator'
+[0.253s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.253s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.253s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.253s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.253s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.268s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'camera_models' in 'src/realflight_modules/VINS-Fusion-ROS2/camera_models'
+[0.268s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'global_fusion' in 'src/realflight_modules/VINS-Fusion-ROS2/global_fusion'
+[0.268s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'local_sensing_node' in 'src/uav_simulator/local_sensing'
+[0.268s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'map_generator' in 'src/uav_simulator/map_generator'
+[0.268s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'odom_visualization' in 'src/uav_simulator/Utils/odom_visualization'
+[0.268s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'plan_env' in 'src/planner/plan_env'
+[0.268s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'pose_utils' in 'src/uav_simulator/Utils/pose_utils'
+[0.268s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'traj_utils' in 'src/planner/traj_utils_z'
+[0.268s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'traj_utils_so' in 'src/planner/traj_utils_so'
+[0.268s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'bridge_test' in 'src/planner/bridge_test'
+[0.268s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'loop_fusion' in 'src/realflight_modules/VINS-Fusion-ROS2/loop_fusion'
+[0.268s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'new' in 'src/planner/new'
+[0.268s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'path_searching' in 'src/planner/path_searching'
+[0.268s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'poscmd_2_odom' in 'src/uav_simulator/fake_drone'
+[0.268s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'vins' in 'src/realflight_modules/VINS-Fusion-ROS2/vins'
+[0.268s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'bspline_opt' in 'src/planner/bspline_opt'
+[0.268s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'ego_planner' in 'src/planner/plan_manage'
+[0.269s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.269s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.270s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/hanks/octomap_rviz_plugins_ws/install
+[0.271s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 480 installed packages in /opt/ros/jazzy
+[0.272s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.312s] Level 5:colcon.colcon_core.verb:set package 'quadrotor_msgs' build argument 'cmake_args' from command line to 'None'
+[0.312s] Level 5:colcon.colcon_core.verb:set package 'quadrotor_msgs' build argument 'cmake_target' from command line to 'None'
+[0.312s] Level 5:colcon.colcon_core.verb:set package 'quadrotor_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.312s] Level 5:colcon.colcon_core.verb:set package 'quadrotor_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.312s] Level 5:colcon.colcon_core.verb:set package 'quadrotor_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.312s] Level 5:colcon.colcon_core.verb:set package 'quadrotor_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.312s] Level 5:colcon.colcon_core.verb:set package 'quadrotor_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.312s] Level 5:colcon.colcon_core.verb:set package 'quadrotor_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.312s] Level 5:colcon.colcon_core.verb:set package 'quadrotor_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.313s] DEBUG:colcon.colcon_core.verb:Building package 'quadrotor_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hanks/ego_planner_ros_jazzy/build/quadrotor_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs', 'merge_install': False, 'path': '/home/hanks/ego_planner_ros_jazzy/src/uav_simulator/Utils/quadrotor_msgs', 'symlink_install': True, 'test_result_base': None}
+[0.313s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.313s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.313s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/hanks/ego_planner_ros_jazzy/src/uav_simulator/Utils/quadrotor_msgs' with build type 'ament_cmake'
+[0.313s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/hanks/ego_planner_ros_jazzy/src/uav_simulator/Utils/quadrotor_msgs'
+[0.316s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.316s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.316s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.322s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/quadrotor_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hanks/ego_planner_ros_jazzy/src/uav_simulator/Utils/quadrotor_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs
+[2.695s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hanks/ego_planner_ros_jazzy/build/quadrotor_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hanks/ego_planner_ros_jazzy/src/uav_simulator/Utils/quadrotor_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs
+[2.696s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/quadrotor_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hanks/ego_planner_ros_jazzy/build/quadrotor_msgs -- -j16 -l16
+[4.231s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hanks/ego_planner_ros_jazzy/build/quadrotor_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hanks/ego_planner_ros_jazzy/build/quadrotor_msgs -- -j16 -l16
+[4.240s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/quadrotor_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hanks/ego_planner_ros_jazzy/build/quadrotor_msgs
+[4.620s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(quadrotor_msgs)
+[4.621s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hanks/ego_planner_ros_jazzy/build/quadrotor_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hanks/ego_planner_ros_jazzy/build/quadrotor_msgs
+[4.625s] Level 1:colcon.colcon_core.environment:checking '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs' for CMake module files
+[4.626s] Level 1:colcon.colcon_core.environment:checking '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs' for CMake config files
+[4.626s] Level 1:colcon.colcon_core.shell:create_environment_hook('quadrotor_msgs', 'cmake_prefix_path')
+[4.627s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/hook/cmake_prefix_path.ps1'
+[4.627s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/hook/cmake_prefix_path.dsv'
+[4.628s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/hook/cmake_prefix_path.sh'
+[4.628s] Level 1:colcon.colcon_core.environment:checking '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/lib'
+[4.628s] Level 1:colcon.colcon_core.shell:create_environment_hook('quadrotor_msgs', 'ld_library_path_lib')
+[4.628s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/hook/ld_library_path_lib.ps1'
+[4.629s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/hook/ld_library_path_lib.dsv'
+[4.629s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/hook/ld_library_path_lib.sh'
+[4.629s] Level 1:colcon.colcon_core.environment:checking '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/bin'
+[4.629s] Level 1:colcon.colcon_core.environment:checking '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/lib/pkgconfig/quadrotor_msgs.pc'
+[4.629s] Level 1:colcon.colcon_core.environment:checking '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/lib/python3.12/site-packages'
+[4.629s] Level 1:colcon.colcon_core.shell:create_environment_hook('quadrotor_msgs', 'pythonpath')
+[4.629s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/hook/pythonpath.ps1'
+[4.629s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/hook/pythonpath.dsv'
+[4.630s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/hook/pythonpath.sh'
+[4.630s] Level 1:colcon.colcon_core.environment:checking '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/bin'
+[4.630s] INFO:colcon.colcon_core.shell:Creating package script '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/package.ps1'
+[4.630s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/package.dsv'
+[4.631s] INFO:colcon.colcon_core.shell:Creating package script '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/package.sh'
+[4.631s] INFO:colcon.colcon_core.shell:Creating package script '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/package.bash'
+[4.632s] INFO:colcon.colcon_core.shell:Creating package script '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/package.zsh'
+[4.632s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/colcon-core/packages/quadrotor_msgs)
+[4.632s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(quadrotor_msgs)
+[4.633s] Level 1:colcon.colcon_core.environment:checking '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs' for CMake module files
+[4.633s] Level 1:colcon.colcon_core.environment:checking '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs' for CMake config files
+[4.633s] Level 1:colcon.colcon_core.shell:create_environment_hook('quadrotor_msgs', 'cmake_prefix_path')
+[4.633s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/hook/cmake_prefix_path.ps1'
+[4.633s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/hook/cmake_prefix_path.dsv'
+[4.633s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/hook/cmake_prefix_path.sh'
+[4.634s] Level 1:colcon.colcon_core.environment:checking '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/lib'
+[4.634s] Level 1:colcon.colcon_core.shell:create_environment_hook('quadrotor_msgs', 'ld_library_path_lib')
+[4.634s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/hook/ld_library_path_lib.ps1'
+[4.634s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/hook/ld_library_path_lib.dsv'
+[4.634s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/hook/ld_library_path_lib.sh'
+[4.634s] Level 1:colcon.colcon_core.environment:checking '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/bin'
+[4.634s] Level 1:colcon.colcon_core.environment:checking '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/lib/pkgconfig/quadrotor_msgs.pc'
+[4.635s] Level 1:colcon.colcon_core.environment:checking '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/lib/python3.12/site-packages'
+[4.635s] Level 1:colcon.colcon_core.shell:create_environment_hook('quadrotor_msgs', 'pythonpath')
+[4.635s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/hook/pythonpath.ps1'
+[4.635s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/hook/pythonpath.dsv'
+[4.635s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/hook/pythonpath.sh'
+[4.635s] Level 1:colcon.colcon_core.environment:checking '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/bin'
+[4.635s] INFO:colcon.colcon_core.shell:Creating package script '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/package.ps1'
+[4.636s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/package.dsv'
+[4.636s] INFO:colcon.colcon_core.shell:Creating package script '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/package.sh'
+[4.636s] INFO:colcon.colcon_core.shell:Creating package script '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/package.bash'
+[4.636s] INFO:colcon.colcon_core.shell:Creating package script '/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/quadrotor_msgs/package.zsh'
+[4.637s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs/share/colcon-core/packages/quadrotor_msgs)
+[4.637s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[4.637s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[4.637s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[4.637s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[4.640s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[4.641s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[4.641s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[4.660s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[4.660s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hanks/ego_planner_ros_jazzy/install/local_setup.ps1'
+[4.661s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/hanks/ego_planner_ros_jazzy/install/_local_setup_util_ps1.py'
+[4.661s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hanks/ego_planner_ros_jazzy/install/setup.ps1'
+[4.662s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hanks/ego_planner_ros_jazzy/install/local_setup.sh'
+[4.662s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/hanks/ego_planner_ros_jazzy/install/_local_setup_util_sh.py'
+[4.662s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hanks/ego_planner_ros_jazzy/install/setup.sh'
+[4.663s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hanks/ego_planner_ros_jazzy/install/local_setup.bash'
+[4.663s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hanks/ego_planner_ros_jazzy/install/setup.bash'
+[4.664s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hanks/ego_planner_ros_jazzy/install/local_setup.zsh'
+[4.664s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hanks/ego_planner_ros_jazzy/install/setup.zsh'

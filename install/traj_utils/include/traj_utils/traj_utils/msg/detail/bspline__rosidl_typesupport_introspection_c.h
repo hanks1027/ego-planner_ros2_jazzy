@@ -1,0 +1,1 @@
+/home/hanks/ego_planner_ros_jazzy/build/traj_utils/rosidl_typesupport_introspection_c/traj_utils/msg/detail/bspline__rosidl_typesupport_introspection_c.h

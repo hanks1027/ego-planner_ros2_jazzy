@@ -1,0 +1,636 @@
+[0.023s] Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/camera_models': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hanks/ego_planner_ros_jazzy/install/camera_models
+[0.087s] -- The C compiler identification is GNU 13.3.0
+[0.140s] -- The CXX compiler identification is GNU 13.3.0
+[0.151s] -- Detecting C compiler ABI info
+[0.230s] -- Detecting C compiler ABI info - done
+[0.241s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.242s] -- Detecting C compile features
+[0.242s] -- Detecting C compile features - done
+[0.250s] -- Detecting CXX compiler ABI info
+[0.338s] -- Detecting CXX compiler ABI info - done
+[0.351s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.352s] -- Detecting CXX compile features
+[0.352s] -- Detecting CXX compile features - done
+[0.357s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.506s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.571s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.610s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.675s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.697s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.721s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.748s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.865s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.871s] -- Found rmw_cyclonedds_cpp: 2.2.3 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)
+[0.914s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[1.019s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[1.070s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: filesystem program_options system 
+[1.086s] -- Found OpenCV: /usr (found version "4.6.0") 
+[1.091s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.175s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.176s] -- Found Threads: TRUE  
+[1.428s] -- Found OpenMP_C: -fopenmp (found version "4.5") 
+[1.428s] -- Found OpenMP: TRUE (found version "4.5") found components: C 
+[1.429s] -- SuiteSparse_config version: 7.6.1
+[1.429s] -- SuiteSparse_config include: /usr/include/suitesparse
+[1.429s] -- SuiteSparse_config library: /usr/lib/x86_64-linux-gnu/libsuitesparseconfig.so.7.6.1
+[1.429s] -- SuiteSparse_config static:  /usr/lib/x86_64-linux-gnu/libsuitesparseconfig.a
+[1.430s] -- CXSparse version: 4.3.1
+[1.430s] -- CXSparse include: /usr/include/suitesparse
+[1.430s] -- CXSparse library: /usr/lib/x86_64-linux-gnu/libcxsparse.so.4.3.1
+[1.430s] -- CXSparse static:  /usr/lib/x86_64-linux-gnu/libcxsparse.a
+[1.437s] -- Found required Ceres dependency: Eigen version 3.4.0 in /usr/share/eigen3/cmake
+[1.452s] -- Found required Ceres dependency: glog
+[1.452s] -- Found required Ceres dependency: gflags
+[1.453s] -- Found Ceres version: 2.1.0 installed in: /usr/local with components: [EigenSparse, SparseLinearAlgebraLibrary, LAPACK, CXSparse, SchurSpecializations, Multithreading]
+[1.553s] -- Configuring done (1.5s)
+[1.588s] -- Generating done (0.0s)
+[1.595s] -- Build files have been written to: /home/hanks/ego_planner_ros_jazzy/build/camera_models
+[1.613s] Invoked command in '/home/hanks/ego_planner_ros_jazzy/build/camera_models' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hanks/ego_planner_ros_jazzy/install/camera_models
+[1.614s] Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/camera_models': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hanks/ego_planner_ros_jazzy/build/camera_models -- -j16 -l16
+[1.697s] [  3%] [32mBuilding CXX object CMakeFiles/camera_models.dir/src/calib/CameraCalibration.cc.o[0m
+[1.697s] [  6%] [32mBuilding CXX object CMakeFiles/camera_models.dir/src/chessboard/Chessboard.cc.o[0m
+[1.697s] [ 10%] [32mBuilding CXX object CMakeFiles/camera_models.dir/src/camera_models/PinholeFullCamera.cc.o[0m
+[1.697s] [ 13%] [32mBuilding CXX object CMakeFiles/camera_models.dir/src/camera_models/CostFunctionFactory.cc.o[0m
+[1.697s] [ 17%] [32mBuilding CXX object CMakeFiles/camera_models.dir/src/camera_models/PinholeCamera.cc.o[0m
+[1.700s] [ 20%] [32mBuilding CXX object CMakeFiles/Calibrations.dir/src/chessboard/Chessboard.cc.o[0m
+[1.700s] [ 24%] [32mBuilding CXX object CMakeFiles/camera_models.dir/src/camera_models/Camera.cc.o[0m
+[1.700s] [ 27%] [32mBuilding CXX object CMakeFiles/camera_models.dir/src/camera_models/CameraFactory.cc.o[0m
+[1.700s] [ 31%] [32mBuilding CXX object CMakeFiles/Calibrations.dir/src/intrinsic_calib.cc.o[0m
+[1.700s] [ 34%] [32mBuilding CXX object CMakeFiles/camera_models.dir/src/camera_models/EquidistantCamera.cc.o[0m
+[1.700s] [ 37%] [32mBuilding CXX object CMakeFiles/Calibrations.dir/src/camera_models/CameraFactory.cc.o[0m
+[1.701s] [ 41%] [32mBuilding CXX object CMakeFiles/Calibrations.dir/src/camera_models/Camera.cc.o[0m
+[1.701s] [ 44%] [32mBuilding CXX object CMakeFiles/Calibrations.dir/src/calib/CameraCalibration.cc.o[0m
+[1.701s] [ 48%] [32mBuilding CXX object CMakeFiles/camera_models.dir/src/camera_models/CataCamera.cc.o[0m
+[1.701s] [ 51%] [32mBuilding CXX object CMakeFiles/camera_models.dir/src/camera_models/ScaramuzzaCamera.cc.o[0m
+[1.701s] [ 55%] [32mBuilding CXX object CMakeFiles/camera_models.dir/src/sparse_graph/Transform.cc.o[0m
+[4.503s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/sparse_graph/Transform.cc:1[m[K:
+[4.503s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/sparse_graph/Transform.h:22:5:[m[K [01;35m[Kwarning: [m[Ktype qualifiers ignored on function return type [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wignored-qualifiers-Wignored-qualifiers]8;;[m[K]
+[4.503s]    22 |     [01;35m[Kconst[m[K double* const rotationData(void) const;
+[4.504s]       |     [01;35m[K^~~~~[m[K
+[4.504s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/sparse_graph/Transform.h:27:5:[m[K [01;35m[Kwarning: [m[Ktype qualifiers ignored on function return type [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wignored-qualifiers-Wignored-qualifiers]8;;[m[K]
+[4.504s]    27 |     [01;35m[Kconst[m[K double* const translationData(void) const;
+[4.504s]       |     [01;35m[K^~~~~[m[K
+[4.623s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/sparse_graph/Transform.cc:36:1:[m[K [01;35m[Kwarning: [m[Ktype qualifiers ignored on function return type [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wignored-qualifiers-Wignored-qualifiers]8;;[m[K]
+[4.623s]    36 | [01;35m[Kconst[m[K double* const
+[4.623s]       | [01;35m[K^~~~~[m[K
+[4.623s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/sparse_graph/Transform.cc:60:1:[m[K [01;35m[Kwarning: [m[Ktype qualifiers ignored on function return type [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wignored-qualifiers-Wignored-qualifiers]8;;[m[K]
+[4.623s]    60 | [01;35m[Kconst[m[K double* const
+[4.623s]       | [01;35m[K^~~~~[m[K
+[4.735s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:1[m[K:
+[4.735s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/PinholeFullCamera.h:[m[K In member function ‘[01m[Kvoid camodocal::PinholeFullCamera::[01;32m[KsetInitIntrinsics[m[K(const std::vector<std::vector<cv::Point3_<float> > >&, const std::vector<std::vector<cv::Point_<float> > >&)[m[K’:
+[4.735s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/PinholeFullCamera.h:126:44:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::PinholeFullCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[4.735s]   126 |         Parameters params = getParameters( [01;35m[K)[m[K;
+[4.735s]       |                                            [01;35m[K^[m[K
+[4.736s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/PinholeFullCamera.h:66:21:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::PinholeFullCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::PinholeFullCamera::Parameters& camodocal::PinholeFullCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’
+[4.736s]    66 |         Parameters& [01;36m[Koperator[m[K=( const Parameters& other );
+[4.736s]       |                     [01;36m[K^~~~~~~~[m[K
+[5.028s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/calib/CameraCalibration.cc:15[m[K:
+[5.028s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/sparse_graph/Transform.h:22:5:[m[K [01;35m[Kwarning: [m[Ktype qualifiers ignored on function return type [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wignored-qualifiers-Wignored-qualifiers]8;;[m[K]
+[5.028s]    22 |     [01;35m[Kconst[m[K double* const rotationData(void) const;
+[5.028s]       |     [01;35m[K^~~~~[m[K
+[5.028s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/sparse_graph/Transform.h:27:5:[m[K [01;35m[Kwarning: [m[Ktype qualifiers ignored on function return type [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wignored-qualifiers-Wignored-qualifiers]8;;[m[K]
+[5.028s]    27 |     [01;35m[Kconst[m[K double* const translationData(void) const;
+[5.029s]       |     [01;35m[K^~~~~[m[K
+[5.409s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/EquidistantCamera.cc:[m[K In constructor ‘[01m[Kcamodocal::EquidistantCamera::[01;32m[KEquidistantCamera[m[K(const Parameters&)[m[K’:
+[5.409s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/EquidistantCamera.cc:278:4:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::EquidistantCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::EquidistantCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[5.409s]   278 |  : [01;35m[KmParameters(params)[m[K
+[5.409s]       |    [01;35m[K^~~~~~~~~~~~~~~~~~~[m[K
+[5.409s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/EquidistantCamera.cc:209:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::EquidistantCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::EquidistantCamera::Parameters& camodocal::EquidistantCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::EquidistantCamera::Parameters&)[m[K’
+[5.409s]   209 | [01;36m[KEquidistantCamera[m[K::Parameters::operator=(const EquidistantCamera::Parameters& other)
+[5.409s]       | [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[5.413s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/EquidistantCamera.cc:[m[K In member function ‘[01m[Kvirtual void camodocal::EquidistantCamera::[01;32m[KestimateIntrinsics[m[K(const cv::Size&, const std::vector<std::vector<cv::Point3_<float> > >&, const std::vector<std::vector<cv::Point_<float> > >&)[m[K’:
+[5.413s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/EquidistantCamera.cc:316:39:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::EquidistantCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::EquidistantCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[5.413s]   316 |     Parameters params = getParameters([01;35m[K)[m[K;
+[5.414s]       |                                       [01;35m[K^[m[K
+[5.414s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/EquidistantCamera.cc:209:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::EquidistantCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::EquidistantCamera::Parameters& camodocal::EquidistantCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::EquidistantCamera::Parameters&)[m[K’
+[5.414s]   209 | [01;36m[KEquidistantCamera[m[K::Parameters::operator=(const EquidistantCamera::Parameters& other)
+[5.414s]       | [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[5.433s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/EquidistantCamera.cc:345:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids variable length array ‘[01m[Kradius[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvla-Wvla]8;;[m[K]
+[5.433s]   345 |         double [01;35m[Kradius[m[K[boardSize.height];
+[5.433s]       |                [01;35m[K^~~~~~[m[K
+[5.495s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:[m[K In constructor ‘[01m[Kcamodocal::PinholeFullCamera::[01;32m[KPinholeFullCamera[m[K(const Parameters&)[m[K’:
+[5.495s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:381:3:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::PinholeFullCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[5.495s]   381 | : [01;35m[KmParameters( params )[m[K
+[5.495s]       |   [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[5.495s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:280:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::PinholeFullCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::PinholeFullCamera::Parameters& camodocal::PinholeFullCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’
+[5.495s]   280 | [01;36m[KPinholeFullCamera[m[K::Parameters::operator=( const PinholeFullCamera::Parameters& other )
+[5.496s]       | [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[5.496s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:[m[K In member function ‘[01m[Kvirtual void camodocal::PinholeFullCamera::[01;32m[KestimateIntrinsics[m[K(const cv::Size&, const std::vector<std::vector<cv::Point3_<float> > >&, const std::vector<std::vector<cv::Point_<float> > >&)[m[K’:
+[5.496s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:431:40:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::PinholeFullCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[5.496s]   431 |     Parameters params = getParameters( [01;35m[K)[m[K;
+[5.496s]       |                                        [01;35m[K^[m[K
+[5.496s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:280:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::PinholeFullCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::PinholeFullCamera::Parameters& camodocal::PinholeFullCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’
+[5.497s]   280 | [01;36m[KPinholeFullCamera[m[K::Parameters::operator=( const PinholeFullCamera::Parameters& other )
+[5.497s]       | [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[5.797s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CostFunctionFactory.cc:6[m[K:
+[5.797s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/PinholeFullCamera.h:[m[K In member function ‘[01m[Kvoid camodocal::PinholeFullCamera::[01;32m[KsetInitIntrinsics[m[K(const std::vector<std::vector<cv::Point3_<float> > >&, const std::vector<std::vector<cv::Point_<float> > >&)[m[K’:
+[5.797s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/PinholeFullCamera.h:126:44:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::PinholeFullCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[5.798s]   126 |         Parameters params = getParameters( [01;35m[K)[m[K;
+[5.798s]       |                                            [01;35m[K^[m[K
+[5.798s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/PinholeFullCamera.h:66:21:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::PinholeFullCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::PinholeFullCamera::Parameters& camodocal::PinholeFullCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’
+[5.798s]    66 |         Parameters& [01;36m[Koperator[m[K=( const Parameters& other );
+[5.798s]       |                     [01;36m[K^~~~~~~~[m[K
+[5.820s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/EquidistantCamera.cc:[m[K In member function ‘[01m[Kvirtual void camodocal::EquidistantCamera::[01;32m[KreadParameters[m[K(const std::vector<double, std::allocator<double> >&)[m[K’:
+[5.820s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/EquidistantCamera.cc:637:29:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kstd::vector<double, std::allocator<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[5.820s]   637 |     if ([01;35m[KparameterVec.size() != parameterCount()[m[K)
+[5.821s]       |         [01;35m[K~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~[m[K
+[5.821s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/EquidistantCamera.cc:642:39:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::EquidistantCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::EquidistantCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[5.821s]   642 |     Parameters params = getParameters([01;35m[K)[m[K;
+[5.821s]       |                                       [01;35m[K^[m[K
+[5.821s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/EquidistantCamera.cc:209:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::EquidistantCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::EquidistantCamera::Parameters& camodocal::EquidistantCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::EquidistantCamera::Parameters&)[m[K’
+[5.821s]   209 | [01;36m[KEquidistantCamera[m[K::Parameters::operator=(const EquidistantCamera::Parameters& other)
+[5.821s]       | [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[5.832s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/calib/CameraCalibration.cc:15[m[K:
+[5.832s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/sparse_graph/Transform.h:22:5:[m[K [01;35m[Kwarning: [m[Ktype qualifiers ignored on function return type [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wignored-qualifiers-Wignored-qualifiers]8;;[m[K]
+[5.832s]    22 |     [01;35m[Kconst[m[K double* const rotationData(void) const;
+[5.832s]       |     [01;35m[K^~~~~[m[K
+[5.833s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/sparse_graph/Transform.h:27:5:[m[K [01;35m[Kwarning: [m[Ktype qualifiers ignored on function return type [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wignored-qualifiers-Wignored-qualifiers]8;;[m[K]
+[5.833s]    27 |     [01;35m[Kconst[m[K double* const translationData(void) const;
+[5.833s]       |     [01;35m[K^~~~~[m[K
+[5.845s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:[m[K In member function ‘[01m[Kvirtual void camodocal::PinholeFullCamera::[01;32m[KreadParameters[m[K(const std::vector<double, std::allocator<double> >&)[m[K’:
+[5.845s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:950:40:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::PinholeFullCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[5.845s]   950 |     Parameters params = getParameters( [01;35m[K)[m[K;
+[5.845s]       |                                        [01;35m[K^[m[K
+[5.846s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:280:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::PinholeFullCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::PinholeFullCamera::Parameters& camodocal::PinholeFullCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’
+[5.846s]   280 | [01;36m[KPinholeFullCamera[m[K::Parameters::operator=( const PinholeFullCamera::Parameters& other )
+[5.846s]       | [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[5.871s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeCamera.cc:[m[K In constructor ‘[01m[Kcamodocal::PinholeCamera::[01;32m[KPinholeCamera[m[K(const Parameters&)[m[K’:
+[5.871s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeCamera.cc:299:4:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::PinholeCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::PinholeCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[5.871s]   299 |  : [01;35m[KmParameters(params)[m[K
+[5.871s]       |    [01;35m[K^~~~~~~~~~~~~~~~~~~[m[K
+[5.871s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeCamera.cc:214:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::PinholeCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::PinholeCamera::Parameters& camodocal::PinholeCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::PinholeCamera::Parameters&)[m[K’
+[5.871s]   214 | [01;36m[KPinholeCamera[m[K::Parameters::operator=(const PinholeCamera::Parameters& other)
+[5.871s]       | [01;36m[K^~~~~~~~~~~~~[m[K
+[5.872s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeCamera.cc:[m[K In member function ‘[01m[Kvirtual void camodocal::PinholeCamera::[01;32m[KestimateIntrinsics[m[K(const cv::Size&, const std::vector<std::vector<cv::Point3_<float> > >&, const std::vector<std::vector<cv::Point_<float> > >&)[m[K’:
+[5.872s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeCamera.cc:351:39:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::PinholeCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::PinholeCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[5.872s]   351 |     Parameters params = getParameters([01;35m[K)[m[K;
+[5.872s]       |                                       [01;35m[K^[m[K
+[5.875s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeCamera.cc:214:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::PinholeCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::PinholeCamera::Parameters& camodocal::PinholeCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::PinholeCamera::Parameters&)[m[K’
+[5.875s]   214 | [01;36m[KPinholeCamera[m[K::Parameters::operator=(const PinholeCamera::Parameters& other)
+[5.875s]       | [01;36m[K^~~~~~~~~~~~~[m[K
+[5.985s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/calib/CameraCalibration.cc:[m[K In member function ‘[01m[Kvoid camodocal::CameraCalibration::[01;32m[Koptimize[m[K(camodocal::CameraPtr&, std::vector<cv::Mat>&, std::vector<cv::Mat>&) const[m[K’:
+[5.985s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/calib/CameraCalibration.cc:507:39:[m[K [01;35m[Kwarning: [m[K‘[01m[KLocalParameterization[m[K’ is deprecated: LocalParameterizations will be removed from the Ceres Solver API in version 2.2.0. Use Manifolds instead. [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[5.986s]   507 |         ceres::LocalParameterization* [01;35m[KquaternionParameterization[m[K =
+[5.986s]       |                                       [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[5.986s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/gpl/EigenQuaternionParameterization.h:4[m[K,
+[5.986s]                  from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/calib/CameraCalibration.cc:16[m[K:
+[5.986s] [01m[K/usr/local/include/ceres/local_parameterization.h:121:18:[m[K [01;36m[Knote: [m[Kdeclared here
+[5.986s]   121 |     CERES_EXPORT [01;36m[KLocalParameterization[m[K {
+[5.986s]       |                  [01;36m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[5.987s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/calib/CameraCalibration.cc:510:36:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid ceres::Problem::[01;32m[KSetParameterization[m[K(double*, ceres::LocalParameterization*)[m[K’ is deprecated: LocalParameterizations are deprecated. Use SetManifold instead. [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[5.987s]   510 |         [01;35m[Kproblem.SetParameterization(transformVec.at(i).rotationData(),[m[K
+[5.987s]       |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[5.987s]   511 | [01;35m[K                                    quaternionParameterization)[m[K;
+[5.987s]       |                                     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[5.987s] In file included from [01m[K/usr/local/include/ceres/ceres.h:66[m[K,
+[5.987s]                  from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/calib/CameraCalibration.cc:20[m[K:
+[5.987s] [01m[K/usr/local/include/ceres/problem.h:395:8:[m[K [01;36m[Knote: [m[Kdeclared here
+[5.987s]   395 |   void [01;36m[KSetParameterization[m[K(double* values,
+[5.988s]       |        [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[6.119s] [ 58%] [32mBuilding CXX object CMakeFiles/camera_models.dir/src/gpl/gpl.cc.o[0m
+[6.302s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeCamera.cc:[m[K In member function ‘[01m[Kvirtual void camodocal::PinholeCamera::[01;32m[KreadParameters[m[K(const std::vector<double, std::allocator<double> >&)[m[K’:
+[6.302s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeCamera.cc:838:39:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::PinholeCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::PinholeCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[6.302s]   838 |     Parameters params = getParameters([01;35m[K)[m[K;
+[6.303s]       |                                       [01;35m[K^[m[K
+[6.303s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeCamera.cc:214:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::PinholeCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::PinholeCamera::Parameters& camodocal::PinholeCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::PinholeCamera::Parameters&)[m[K’
+[6.303s]   214 | [01;36m[KPinholeCamera[m[K::Parameters::operator=(const PinholeCamera::Parameters& other)
+[6.303s]       | [01;36m[K^~~~~~~~~~~~~[m[K
+[6.322s] [ 62%] [32mBuilding CXX object CMakeFiles/camera_models.dir/src/gpl/EigenQuaternionParameterization.cc.o[0m
+[6.406s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CataCamera.cc:[m[K In constructor ‘[01m[Kcamodocal::CataCamera::[01;32m[KCataCamera[m[K(const Parameters&)[m[K’:
+[6.407s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CataCamera.cc:327:4:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::CataCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::CataCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[6.407s]   327 |  : [01;35m[KmParameters(params)[m[K
+[6.407s]       |    [01;35m[K^~~~~~~~~~~~~~~~~~~[m[K
+[6.407s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CataCamera.cc:237:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::CataCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::CataCamera::Parameters& camodocal::CataCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::CataCamera::Parameters&)[m[K’
+[6.407s]   237 | [01;36m[KCataCamera[m[K::Parameters::operator=(const CataCamera::Parameters& other)
+[6.407s]       | [01;36m[K^~~~~~~~~~[m[K
+[6.409s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CataCamera.cc:[m[K In member function ‘[01m[Kvirtual void camodocal::CataCamera::[01;32m[KestimateIntrinsics[m[K(const cv::Size&, const std::vector<std::vector<cv::Point3_<float> > >&, const std::vector<std::vector<cv::Point_<float> > >&)[m[K’:
+[6.409s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CataCamera.cc:377:39:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::CataCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::CataCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[6.410s]   377 |     Parameters params = getParameters([01;35m[K)[m[K;
+[6.410s]       |                                       [01;35m[K^[m[K
+[6.410s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CataCamera.cc:237:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::CataCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::CataCamera::Parameters& camodocal::CataCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::CataCamera::Parameters&)[m[K’
+[6.410s]   237 | [01;36m[KCataCamera[m[K::Parameters::operator=(const CataCamera::Parameters& other)
+[6.410s]       | [01;36m[K^~~~~~~~~~[m[K
+[6.760s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CataCamera.cc:[m[K In member function ‘[01m[Kvirtual void camodocal::CataCamera::[01;32m[KreadParameters[m[K(const std::vector<double, std::allocator<double> >&)[m[K’:
+[6.760s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CataCamera.cc:960:39:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::CataCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::CataCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[6.761s]   960 |     Parameters params = getParameters([01;35m[K)[m[K;
+[6.761s]       |                                       [01;35m[K^[m[K
+[6.761s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CataCamera.cc:237:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::CataCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::CataCamera::Parameters& camodocal::CataCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::CataCamera::Parameters&)[m[K’
+[6.761s]   237 | [01;36m[KCataCamera[m[K::Parameters::operator=(const CataCamera::Parameters& other)
+[6.761s]       | [01;36m[K^~~~~~~~~~[m[K
+[6.812s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:[m[K In member function ‘[01m[Kvirtual void camodocal::PinholeFullCamera::[01;32m[KliftProjective[m[K(const Eigen::Vector2d&, Eigen::Vector3d&) const[m[K’:
+[6.812s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:599:32:[m[K [01;35m[Kwarning: [m[K‘[01m[Kxd[m[K’ may be used uninitialized [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmaybe-uninitialized-Wmaybe-uninitialized]8;;[m[K]
+[6.812s]   599 |             double x_proj = [01;35m[Kxd * fx[m[K + cx;
+[6.813s]       |                             [01;35m[K~~~^~~~[m[K
+[6.813s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:586:20:[m[K [01;36m[Knote: [m[K‘[01m[Kxd[m[K’ was declared here
+[6.813s]   586 |             double [01;36m[Kxd[m[K, yd, xd0, yd0;
+[6.813s]       |                    [01;36m[K^~[m[K
+[6.817s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:600:32:[m[K [01;35m[Kwarning: [m[K‘[01m[Kyd[m[K’ may be used uninitialized [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmaybe-uninitialized-Wmaybe-uninitialized]8;;[m[K]
+[6.817s]   600 |             double y_proj = [01;35m[Kyd * fy[m[K + cy;
+[6.817s]       |                             [01;35m[K~~~^~~~[m[K
+[6.817s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:586:24:[m[K [01;36m[Knote: [m[K‘[01m[Kyd[m[K’ was declared here
+[6.818s]   586 |             double xd, [01;36m[Kyd[m[K, xd0, yd0;
+[6.818s]       |                        [01;36m[K^~[m[K
+[6.830s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:[m[K In member function ‘[01m[Kvoid camodocal::PinholeFullCamera::[01;32m[KspaceToPlane[m[K(const Eigen::Vector3d&, Eigen::Vector2d&, Eigen::Matrix<double, 2, 3>&) const[m[K’:
+[6.830s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:701:29:[m[K [01;35m[Kwarning: [m[K‘[01m[Kdxdmx[m[K’ may be used uninitialized [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmaybe-uninitialized-Wmaybe-uninitialized]8;;[m[K]
+[6.830s]   701 |     inv_denom = fx * ( [01;35m[Kdudx * dxdmx[m[K + dvdx * dxdmy ); // reuse
+[6.830s]       |                        [01;35m[K~~~~~^~~~~~~[m[K
+[6.830s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:668:12:[m[K [01;36m[Knote: [m[K‘[01m[Kdxdmx[m[K’ was declared here
+[6.831s]   668 |     double [01;36m[Kdxdmx[m[K, dydmx, dxdmy, dydmy;
+[6.831s]       |            [01;36m[K^~~~~[m[K
+[6.831s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:701:44:[m[K [01;35m[Kwarning: [m[K‘[01m[Kdxdmy[m[K’ may be used uninitialized [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmaybe-uninitialized-Wmaybe-uninitialized]8;;[m[K]
+[6.831s]   701 |     inv_denom = fx * ( dudx * dxdmx + [01;35m[Kdvdx * dxdmy[m[K ); // reuse
+[6.831s]       |                                       [01;35m[K~~~~~^~~~~~~[m[K
+[6.831s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:668:26:[m[K [01;36m[Knote: [m[K‘[01m[Kdxdmy[m[K’ was declared here
+[6.831s]   668 |     double dxdmx, dydmx, [01;36m[Kdxdmy[m[K, dydmy;
+[6.832s]       |                          [01;36m[K^~~~~[m[K
+[6.832s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:702:29:[m[K [01;35m[Kwarning: [m[K‘[01m[Kdydmx[m[K’ may be used uninitialized [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmaybe-uninitialized-Wmaybe-uninitialized]8;;[m[K]
+[6.832s]   702 |     dvdx      = fy * ( [01;35m[Kdudx * dydmx[m[K + dvdx * dydmy );
+[6.832s]       |                        [01;35m[K~~~~~^~~~~~~[m[K
+[6.832s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:668:19:[m[K [01;36m[Knote: [m[K‘[01m[Kdydmx[m[K’ was declared here
+[6.832s]   668 |     double dxdmx, [01;36m[Kdydmx[m[K, dxdmy, dydmy;
+[6.832s]       |                   [01;36m[K^~~~~[m[K
+[6.832s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:702:44:[m[K [01;35m[Kwarning: [m[K‘[01m[Kdydmy[m[K’ may be used uninitialized [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmaybe-uninitialized-Wmaybe-uninitialized]8;;[m[K]
+[6.833s]   702 |     dvdx      = fy * ( dudx * dydmx + [01;35m[Kdvdx * dydmy[m[K );
+[6.833s]       |                                       [01;35m[K~~~~~^~~~~~~[m[K
+[6.833s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:668:33:[m[K [01;36m[Knote: [m[K‘[01m[Kdydmy[m[K’ was declared here
+[6.833s]   668 |     double dxdmx, dydmx, dxdmy, [01;36m[Kdydmy[m[K;
+[6.833s]       |                                 [01;36m[K^~~~~[m[K
+[7.003s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:8[m[K:
+[7.003s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/PinholeFullCamera.h:[m[K In member function ‘[01m[Kvoid camodocal::PinholeFullCamera::[01;32m[KsetInitIntrinsics[m[K(const std::vector<std::vector<cv::Point3_<float> > >&, const std::vector<std::vector<cv::Point_<float> > >&)[m[K’:
+[7.003s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/PinholeFullCamera.h:126:44:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::PinholeFullCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[7.004s]   126 |         Parameters params = getParameters( [01;35m[K)[m[K;
+[7.004s]       |                                            [01;35m[K^[m[K
+[7.004s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/PinholeFullCamera.h:66:21:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::PinholeFullCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::PinholeFullCamera::Parameters& camodocal::PinholeFullCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’
+[7.004s]    66 |         Parameters& [01;36m[Koperator[m[K=( const Parameters& other );
+[7.004s]       |                     [01;36m[K^~~~~~~~[m[K
+[7.209s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/calib/CameraCalibration.cc:[m[K In member function ‘[01m[Kvoid camodocal::CameraCalibration::[01;32m[Koptimize[m[K(camodocal::CameraPtr&, std::vector<cv::Mat>&, std::vector<cv::Mat>&) const[m[K’:
+[7.209s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/calib/CameraCalibration.cc:507:39:[m[K [01;35m[Kwarning: [m[K‘[01m[KLocalParameterization[m[K’ is deprecated: LocalParameterizations will be removed from the Ceres Solver API in version 2.2.0. Use Manifolds instead. [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[7.209s]   507 |         ceres::LocalParameterization* [01;35m[KquaternionParameterization[m[K =
+[7.210s]       |                                       [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[7.210s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/gpl/EigenQuaternionParameterization.h:4[m[K,
+[7.210s]                  from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/calib/CameraCalibration.cc:16[m[K:
+[7.210s] [01m[K/usr/local/include/ceres/local_parameterization.h:121:18:[m[K [01;36m[Knote: [m[Kdeclared here
+[7.210s]   121 |     CERES_EXPORT [01;36m[KLocalParameterization[m[K {
+[7.210s]       |                  [01;36m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[7.210s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/calib/CameraCalibration.cc:510:36:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid ceres::Problem::[01;32m[KSetParameterization[m[K(double*, ceres::LocalParameterization*)[m[K’ is deprecated: LocalParameterizations are deprecated. Use SetManifold instead. [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[7.210s]   510 |         [01;35m[Kproblem.SetParameterization(transformVec.at(i).rotationData(),[m[K
+[7.210s]       |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[7.211s]   511 | [01;35m[K                                    quaternionParameterization)[m[K;
+[7.211s]       |                                     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[7.211s] In file included from [01m[K/usr/local/include/ceres/ceres.h:66[m[K,
+[7.211s]                  from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/calib/CameraCalibration.cc:20[m[K:
+[7.211s] [01m[K/usr/local/include/ceres/problem.h:395:8:[m[K [01;36m[Knote: [m[Kdeclared here
+[7.211s]   395 |   void [01;36m[KSetParameterization[m[K(double* values,
+[7.211s]       |        [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[7.418s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:8[m[K:
+[7.418s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/PinholeFullCamera.h:[m[K In member function ‘[01m[Kvoid camodocal::PinholeFullCamera::[01;32m[KsetInitIntrinsics[m[K(const std::vector<std::vector<cv::Point3_<float> > >&, const std::vector<std::vector<cv::Point_<float> > >&)[m[K’:
+[7.419s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/PinholeFullCamera.h:126:44:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::PinholeFullCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[7.419s]   126 |         Parameters params = getParameters( [01;35m[K)[m[K;
+[7.419s]       |                                            [01;35m[K^[m[K
+[7.419s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/PinholeFullCamera.h:66:21:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::PinholeFullCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::PinholeFullCamera::Parameters& camodocal::PinholeFullCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’
+[7.419s]    66 |         Parameters& [01;36m[Koperator[m[K=( const Parameters& other );
+[7.419s]       |                     [01;36m[K^~~~~~~~[m[K
+[7.566s] [ 65%] [32mBuilding CXX object CMakeFiles/Calibrations.dir/src/camera_models/CostFunctionFactory.cc.o[0m
+[7.743s] [ 68%] [32mBuilding CXX object CMakeFiles/Calibrations.dir/src/camera_models/PinholeCamera.cc.o[0m
+[7.806s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:[m[K In member function ‘[01m[Kcamodocal::CameraPtr camodocal::CameraFactory::[01;32m[KgenerateCamera[m[K(camodocal::Camera::ModelType, const std::string&, cv::Size) const[m[K’:
+[7.806s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:40:75:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::EquidistantCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::EquidistantCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[7.806s]    40 |             EquidistantCamera::Parameters params = camera->getParameters( [01;35m[K)[m[K;
+[7.806s]       |                                                                           [01;35m[K^[m[K
+[7.808s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:6[m[K:
+[7.808s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/EquidistantCamera.h:52:21:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::EquidistantCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::EquidistantCamera::Parameters& camodocal::EquidistantCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::EquidistantCamera::Parameters&)[m[K’
+[7.808s]    52 |         Parameters& [01;36m[Koperator[m[K=(const Parameters& other);
+[7.808s]       |                     [01;36m[K^~~~~~~~[m[K
+[7.808s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:51:71:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::PinholeCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::PinholeCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[7.809s]    51 |             PinholeCamera::Parameters params = camera->getParameters( [01;35m[K)[m[K;
+[7.809s]       |                                                                       [01;35m[K^[m[K
+[7.809s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:7[m[K:
+[7.809s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/PinholeCamera.h:47:21:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::PinholeCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::PinholeCamera::Parameters& camodocal::PinholeCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::PinholeCamera::Parameters&)[m[K’
+[7.809s]    47 |         Parameters& [01;36m[Koperator[m[K=(const Parameters& other);
+[7.809s]       |                     [01;36m[K^~~~~~~~[m[K
+[7.812s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:62:75:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::PinholeFullCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[7.812s]    62 |             PinholeFullCamera::Parameters params = camera->getParameters( [01;35m[K)[m[K;
+[7.812s]       |                                                                           [01;35m[K^[m[K
+[7.814s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/PinholeFullCamera.h:66:21:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::PinholeFullCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::PinholeFullCamera::Parameters& camodocal::PinholeFullCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’
+[7.814s]    66 |         Parameters& [01;36m[Koperator[m[K=( const Parameters& other );
+[7.814s]       |                     [01;36m[K^~~~~~~~[m[K
+[7.815s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:73:68:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::OCAMCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::OCAMCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[7.815s]    73 |             OCAMCamera::Parameters params = camera->getParameters( [01;35m[K)[m[K;
+[7.816s]       |                                                                    [01;35m[K^[m[K
+[7.816s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:9[m[K:
+[7.816s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/ScaramuzzaCamera.h:54:21:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::OCAMCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::OCAMCamera::Parameters& camodocal::OCAMCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::OCAMCamera::Parameters&)[m[K’
+[7.816s]    54 |         Parameters& [01;36m[Koperator[m[K=(const Parameters& other);
+[7.819s]       |                     [01;36m[K^~~~~~~~[m[K
+[7.819s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:85:68:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::CataCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::CataCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[7.819s]    85 |             CataCamera::Parameters params = camera->getParameters( [01;35m[K)[m[K;
+[7.819s]       |                                                                    [01;35m[K^[m[K
+[7.823s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:5[m[K:
+[7.823s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/CataCamera.h:54:21:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::CataCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::CataCamera::Parameters& camodocal::CataCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::CataCamera::Parameters&)[m[K’
+[7.823s]    54 |         Parameters& [01;36m[Koperator[m[K=(const Parameters& other);
+[7.823s]       |                     [01;36m[K^~~~~~~~[m[K
+[7.824s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:[m[K In member function ‘[01m[Kcamodocal::CameraPtr camodocal::CameraFactory::[01;32m[KgenerateCameraFromYamlFile[m[K(const std::string&)[m[K’:
+[7.824s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:144:75:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::EquidistantCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::EquidistantCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[7.824s]   144 |             EquidistantCamera::Parameters params = camera->getParameters( [01;35m[K)[m[K;
+[7.824s]       |                                                                           [01;35m[K^[m[K
+[7.825s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/EquidistantCamera.h:52:21:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::EquidistantCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::EquidistantCamera::Parameters& camodocal::EquidistantCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::EquidistantCamera::Parameters&)[m[K’
+[7.825s]    52 |         Parameters& [01;36m[Koperator[m[K=(const Parameters& other);
+[7.826s]       |                     [01;36m[K^~~~~~~~[m[K
+[7.826s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:153:71:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::PinholeCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::PinholeCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[7.826s]   153 |             PinholeCamera::Parameters params = camera->getParameters( [01;35m[K)[m[K;
+[7.826s]       |                                                                       [01;35m[K^[m[K
+[7.826s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/PinholeCamera.h:47:21:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::PinholeCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::PinholeCamera::Parameters& camodocal::PinholeCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::PinholeCamera::Parameters&)[m[K’
+[7.827s]    47 |         Parameters& [01;36m[Koperator[m[K=(const Parameters& other);
+[7.827s]       |                     [01;36m[K^~~~~~~~[m[K
+[7.828s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:162:75:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::PinholeFullCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[7.828s]   162 |             PinholeFullCamera::Parameters params = camera->getParameters( [01;35m[K)[m[K;
+[7.828s]       |                                                                           [01;35m[K^[m[K
+[7.829s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/PinholeFullCamera.h:66:21:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::PinholeFullCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::PinholeFullCamera::Parameters& camodocal::PinholeFullCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’
+[7.829s]    66 |         Parameters& [01;36m[Koperator[m[K=( const Parameters& other );
+[7.829s]       |                     [01;36m[K^~~~~~~~[m[K
+[7.829s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:171:68:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::OCAMCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::OCAMCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[7.829s]   171 |             OCAMCamera::Parameters params = camera->getParameters( [01;35m[K)[m[K;
+[7.829s]       |                                                                    [01;35m[K^[m[K
+[7.830s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/ScaramuzzaCamera.h:54:21:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::OCAMCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::OCAMCamera::Parameters& camodocal::OCAMCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::OCAMCamera::Parameters&)[m[K’
+[7.830s]    54 |         Parameters& [01;36m[Koperator[m[K=(const Parameters& other);
+[7.830s]       |                     [01;36m[K^~~~~~~~[m[K
+[7.832s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:181:68:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::CataCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::CataCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[7.832s]   181 |             CataCamera::Parameters params = camera->getParameters( [01;35m[K)[m[K;
+[7.832s]       |                                                                    [01;35m[K^[m[K
+[7.832s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/CataCamera.h:54:21:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::CataCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::CataCamera::Parameters& camodocal::CataCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::CataCamera::Parameters&)[m[K’
+[7.833s]    54 |         Parameters& [01;36m[Koperator[m[K=(const Parameters& other);
+[7.833s]       |                     [01;36m[K^~~~~~~~[m[K
+[7.857s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:[m[K In member function ‘[01m[Kcamodocal::CameraPtr camodocal::CameraFactory::[01;32m[KgenerateCamera[m[K(camodocal::Camera::ModelType, const std::string&, cv::Size) const[m[K’:
+[7.857s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:40:75:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::EquidistantCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::EquidistantCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[7.857s]    40 |             EquidistantCamera::Parameters params = camera->getParameters( [01;35m[K)[m[K;
+[7.857s]       |                                                                           [01;35m[K^[m[K
+[7.857s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:6[m[K:
+[7.857s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/EquidistantCamera.h:52:21:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::EquidistantCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::EquidistantCamera::Parameters& camodocal::EquidistantCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::EquidistantCamera::Parameters&)[m[K’
+[7.857s]    52 |         Parameters& [01;36m[Koperator[m[K=(const Parameters& other);
+[7.858s]       |                     [01;36m[K^~~~~~~~[m[K
+[7.862s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:51:71:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::PinholeCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::PinholeCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[7.862s]    51 |             PinholeCamera::Parameters params = camera->getParameters( [01;35m[K)[m[K;
+[7.862s]       |                                                                       [01;35m[K^[m[K
+[7.862s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:7[m[K:
+[7.862s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/PinholeCamera.h:47:21:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::PinholeCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::PinholeCamera::Parameters& camodocal::PinholeCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::PinholeCamera::Parameters&)[m[K’
+[7.863s]    47 |         Parameters& [01;36m[Koperator[m[K=(const Parameters& other);
+[7.863s]       |                     [01;36m[K^~~~~~~~[m[K
+[7.864s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:62:75:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::PinholeFullCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[7.864s]    62 |             PinholeFullCamera::Parameters params = camera->getParameters( [01;35m[K)[m[K;
+[7.864s]       |                                                                           [01;35m[K^[m[K
+[7.864s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/PinholeFullCamera.h:66:21:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::PinholeFullCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::PinholeFullCamera::Parameters& camodocal::PinholeFullCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’
+[7.864s]    66 |         Parameters& [01;36m[Koperator[m[K=( const Parameters& other );
+[7.864s]       |                     [01;36m[K^~~~~~~~[m[K
+[7.869s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:73:68:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::OCAMCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::OCAMCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[7.869s]    73 |             OCAMCamera::Parameters params = camera->getParameters( [01;35m[K)[m[K;
+[7.869s]       |                                                                    [01;35m[K^[m[K
+[7.869s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:9[m[K:
+[7.869s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/ScaramuzzaCamera.h:54:21:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::OCAMCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::OCAMCamera::Parameters& camodocal::OCAMCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::OCAMCamera::Parameters&)[m[K’
+[7.869s]    54 |         Parameters& [01;36m[Koperator[m[K=(const Parameters& other);
+[7.869s]       |                     [01;36m[K^~~~~~~~[m[K
+[7.876s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:85:68:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::CataCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::CataCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[7.876s]    85 |             CataCamera::Parameters params = camera->getParameters( [01;35m[K)[m[K;
+[7.876s]       |                                                                    [01;35m[K^[m[K
+[7.876s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:5[m[K:
+[7.876s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/CataCamera.h:54:21:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::CataCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::CataCamera::Parameters& camodocal::CataCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::CataCamera::Parameters&)[m[K’
+[7.877s]    54 |         Parameters& [01;36m[Koperator[m[K=(const Parameters& other);
+[7.877s]       |                     [01;36m[K^~~~~~~~[m[K
+[7.880s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:[m[K In member function ‘[01m[Kcamodocal::CameraPtr camodocal::CameraFactory::[01;32m[KgenerateCameraFromYamlFile[m[K(const std::string&)[m[K’:
+[7.881s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:144:75:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::EquidistantCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::EquidistantCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[7.884s]   144 |             EquidistantCamera::Parameters params = camera->getParameters( [01;35m[K)[m[K;
+[7.884s]       |                                                                           [01;35m[K^[m[K
+[7.884s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/EquidistantCamera.h:52:21:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::EquidistantCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::EquidistantCamera::Parameters& camodocal::EquidistantCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::EquidistantCamera::Parameters&)[m[K’
+[7.884s]    52 |         Parameters& [01;36m[Koperator[m[K=(const Parameters& other);
+[7.884s]       |                     [01;36m[K^~~~~~~~[m[K
+[7.888s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:153:71:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::PinholeCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::PinholeCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[7.888s]   153 |             PinholeCamera::Parameters params = camera->getParameters( [01;35m[K)[m[K;
+[7.888s]       |                                                                       [01;35m[K^[m[K
+[7.888s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/PinholeCamera.h:47:21:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::PinholeCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::PinholeCamera::Parameters& camodocal::PinholeCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::PinholeCamera::Parameters&)[m[K’
+[7.889s]    47 |         Parameters& [01;36m[Koperator[m[K=(const Parameters& other);
+[7.889s]       |                     [01;36m[K^~~~~~~~[m[K
+[7.889s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:162:75:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::PinholeFullCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[7.889s]   162 |             PinholeFullCamera::Parameters params = camera->getParameters( [01;35m[K)[m[K;
+[7.889s]       |                                                                           [01;35m[K^[m[K
+[7.889s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/PinholeFullCamera.h:66:21:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::PinholeFullCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::PinholeFullCamera::Parameters& camodocal::PinholeFullCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’
+[7.889s]    66 |         Parameters& [01;36m[Koperator[m[K=( const Parameters& other );
+[7.889s]       |                     [01;36m[K^~~~~~~~[m[K
+[7.889s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:171:68:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::OCAMCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::OCAMCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[7.889s]   171 |             OCAMCamera::Parameters params = camera->getParameters( [01;35m[K)[m[K;
+[7.889s]       |                                                                    [01;35m[K^[m[K
+[7.889s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/ScaramuzzaCamera.h:54:21:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::OCAMCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::OCAMCamera::Parameters& camodocal::OCAMCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::OCAMCamera::Parameters&)[m[K’
+[7.889s]    54 |         Parameters& [01;36m[Koperator[m[K=(const Parameters& other);
+[7.889s]       |                     [01;36m[K^~~~~~~~[m[K
+[7.889s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CameraFactory.cc:181:68:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::CataCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::CataCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[7.890s]   181 |             CataCamera::Parameters params = camera->getParameters( [01;35m[K)[m[K;
+[7.890s]       |                                                                    [01;35m[K^[m[K
+[7.890s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/CataCamera.h:54:21:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::CataCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::CataCamera::Parameters& camodocal::CataCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::CataCamera::Parameters&)[m[K’
+[7.890s]    54 |         Parameters& [01;36m[Koperator[m[K=(const Parameters& other);
+[7.890s]       |                     [01;36m[K^~~~~~~~[m[K
+[8.246s] [ 72%] [32mBuilding CXX object CMakeFiles/Calibrations.dir/src/camera_models/PinholeFullCamera.cc.o[0m
+[8.585s] [ 75%] [32mBuilding CXX object CMakeFiles/Calibrations.dir/src/camera_models/CataCamera.cc.o[0m
+[8.611s] [ 79%] [32mBuilding CXX object CMakeFiles/Calibrations.dir/src/camera_models/EquidistantCamera.cc.o[0m
+[8.869s] [ 82%] [32mBuilding CXX object CMakeFiles/Calibrations.dir/src/camera_models/ScaramuzzaCamera.cc.o[0m
+[8.908s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/ScaramuzzaCamera.cc:[m[K In constructor ‘[01m[Kcamodocal::OCAMCamera::[01;32m[KOCAMCamera[m[K(const Parameters&)[m[K’:
+[8.908s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/ScaramuzzaCamera.cc:198:4:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::OCAMCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::OCAMCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[8.908s]   198 |  : [01;35m[KmParameters(params)[m[K
+[8.908s]       |    [01;35m[K^~~~~~~~~~~~~~~~~~~[m[K
+[8.908s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/ScaramuzzaCamera.cc:141:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::OCAMCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::OCAMCamera::Parameters& camodocal::OCAMCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::OCAMCamera::Parameters&)[m[K’
+[8.909s]   141 | [01;36m[KOCAMCamera[m[K::Parameters::operator=(const OCAMCamera::Parameters& other)
+[8.911s]       | [01;36m[K^~~~~~~~~~[m[K
+[9.046s] [ 86%] [32mBuilding CXX object CMakeFiles/Calibrations.dir/src/sparse_graph/Transform.cc.o[0m
+[9.106s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/ScaramuzzaCamera.cc:[m[K In member function ‘[01m[Kvirtual void camodocal::OCAMCamera::[01;32m[KestimateIntrinsics[m[K(const cv::Size&, const std::vector<std::vector<cv::Point3_<float> > >&, const std::vector<std::vector<cv::Point_<float> > >&)[m[K’:
+[9.107s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/ScaramuzzaCamera.cc:517:39:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::OCAMCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::OCAMCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[9.107s]   517 |     Parameters params = getParameters([01;35m[K)[m[K;
+[9.107s]       |                                       [01;35m[K^[m[K
+[9.107s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/ScaramuzzaCamera.cc:141:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::OCAMCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::OCAMCamera::Parameters& camodocal::OCAMCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::OCAMCamera::Parameters&)[m[K’
+[9.107s]   141 | [01;36m[KOCAMCamera[m[K::Parameters::operator=(const OCAMCamera::Parameters& other)
+[9.111s]       | [01;36m[K^~~~~~~~~~[m[K
+[9.216s] [ 89%] [32mBuilding CXX object CMakeFiles/Calibrations.dir/src/gpl/gpl.cc.o[0m
+[9.222s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/ScaramuzzaCamera.cc:[m[K In member function ‘[01m[Kvirtual void camodocal::OCAMCamera::[01;32m[KreadParameters[m[K(const std::vector<double, std::allocator<double> >&)[m[K’:
+[9.222s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/ScaramuzzaCamera.cc:788:39:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::OCAMCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::OCAMCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[9.222s]   788 |     Parameters params = getParameters([01;35m[K)[m[K;
+[9.223s]       |                                       [01;35m[K^[m[K
+[9.223s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/ScaramuzzaCamera.cc:141:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::OCAMCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::OCAMCamera::Parameters& camodocal::OCAMCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::OCAMCamera::Parameters&)[m[K’
+[9.223s]   141 | [01;36m[KOCAMCamera[m[K::Parameters::operator=(const OCAMCamera::Parameters& other)
+[9.223s]       | [01;36m[K^~~~~~~~~~[m[K
+[9.516s] [ 93%] [32mBuilding CXX object CMakeFiles/Calibrations.dir/src/gpl/EigenQuaternionParameterization.cc.o[0m
+[10.559s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeCamera.cc:[m[K In constructor ‘[01m[Kcamodocal::PinholeCamera::[01;32m[KPinholeCamera[m[K(const Parameters&)[m[K’:
+[10.559s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeCamera.cc:299:4:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::PinholeCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::PinholeCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[10.559s]   299 |  : [01;35m[KmParameters(params)[m[K
+[10.559s]       |    [01;35m[K^~~~~~~~~~~~~~~~~~~[m[K
+[10.559s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeCamera.cc:214:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::PinholeCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::PinholeCamera::Parameters& camodocal::PinholeCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::PinholeCamera::Parameters&)[m[K’
+[10.559s]   214 | [01;36m[KPinholeCamera[m[K::Parameters::operator=(const PinholeCamera::Parameters& other)
+[10.559s]       | [01;36m[K^~~~~~~~~~~~~[m[K
+[10.560s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeCamera.cc:[m[K In member function ‘[01m[Kvirtual void camodocal::PinholeCamera::[01;32m[KestimateIntrinsics[m[K(const cv::Size&, const std::vector<std::vector<cv::Point3_<float> > >&, const std::vector<std::vector<cv::Point_<float> > >&)[m[K’:
+[10.560s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeCamera.cc:351:39:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::PinholeCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::PinholeCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[10.560s]   351 |     Parameters params = getParameters([01;35m[K)[m[K;
+[10.560s]       |                                       [01;35m[K^[m[K
+[10.560s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeCamera.cc:214:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::PinholeCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::PinholeCamera::Parameters& camodocal::PinholeCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::PinholeCamera::Parameters&)[m[K’
+[10.561s]   214 | [01;36m[KPinholeCamera[m[K::Parameters::operator=(const PinholeCamera::Parameters& other)
+[10.561s]       | [01;36m[K^~~~~~~~~~~~~[m[K
+[10.607s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CostFunctionFactory.cc:6[m[K:
+[10.607s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/PinholeFullCamera.h:[m[K In member function ‘[01m[Kvoid camodocal::PinholeFullCamera::[01;32m[KsetInitIntrinsics[m[K(const std::vector<std::vector<cv::Point3_<float> > >&, const std::vector<std::vector<cv::Point_<float> > >&)[m[K’:
+[10.608s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/PinholeFullCamera.h:126:44:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::PinholeFullCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[10.608s]   126 |         Parameters params = getParameters( [01;35m[K)[m[K;
+[10.608s]       |                                            [01;35m[K^[m[K
+[10.609s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/PinholeFullCamera.h:66:21:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::PinholeFullCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::PinholeFullCamera::Parameters& camodocal::PinholeFullCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’
+[10.609s]    66 |         Parameters& [01;36m[Koperator[m[K=( const Parameters& other );
+[10.612s]       |                     [01;36m[K^~~~~~~~[m[K
+[10.754s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeCamera.cc:[m[K In member function ‘[01m[Kvirtual void camodocal::PinholeCamera::[01;32m[KreadParameters[m[K(const std::vector<double, std::allocator<double> >&)[m[K’:
+[10.754s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeCamera.cc:838:39:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::PinholeCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::PinholeCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[10.754s]   838 |     Parameters params = getParameters([01;35m[K)[m[K;
+[10.754s]       |                                       [01;35m[K^[m[K
+[10.755s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeCamera.cc:214:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::PinholeCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::PinholeCamera::Parameters& camodocal::PinholeCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::PinholeCamera::Parameters&)[m[K’
+[10.755s]   214 | [01;36m[KPinholeCamera[m[K::Parameters::operator=(const PinholeCamera::Parameters& other)
+[10.755s]       | [01;36m[K^~~~~~~~~~~~~[m[K
+[11.669s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:1[m[K:
+[11.669s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/PinholeFullCamera.h:[m[K In member function ‘[01m[Kvoid camodocal::PinholeFullCamera::[01;32m[KsetInitIntrinsics[m[K(const std::vector<std::vector<cv::Point3_<float> > >&, const std::vector<std::vector<cv::Point_<float> > >&)[m[K’:
+[11.669s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/PinholeFullCamera.h:126:44:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::PinholeFullCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[11.669s]   126 |         Parameters params = getParameters( [01;35m[K)[m[K;
+[11.669s]       |                                            [01;35m[K^[m[K
+[11.672s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/camera_models/PinholeFullCamera.h:66:21:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::PinholeFullCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::PinholeFullCamera::Parameters& camodocal::PinholeFullCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’
+[11.672s]    66 |         Parameters& [01;36m[Koperator[m[K=( const Parameters& other );
+[11.672s]       |                     [01;36m[K^~~~~~~~[m[K
+[11.842s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/sparse_graph/Transform.cc:1[m[K:
+[11.842s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/sparse_graph/Transform.h:22:5:[m[K [01;35m[Kwarning: [m[Ktype qualifiers ignored on function return type [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wignored-qualifiers-Wignored-qualifiers]8;;[m[K]
+[11.842s]    22 |     [01;35m[Kconst[m[K double* const rotationData(void) const;
+[11.842s]       |     [01;35m[K^~~~~[m[K
+[11.843s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/include/camodocal/sparse_graph/Transform.h:27:5:[m[K [01;35m[Kwarning: [m[Ktype qualifiers ignored on function return type [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wignored-qualifiers-Wignored-qualifiers]8;;[m[K]
+[11.843s]    27 |     [01;35m[Kconst[m[K double* const translationData(void) const;
+[11.843s]       |     [01;35m[K^~~~~[m[K
+[12.011s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/sparse_graph/Transform.cc:36:1:[m[K [01;35m[Kwarning: [m[Ktype qualifiers ignored on function return type [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wignored-qualifiers-Wignored-qualifiers]8;;[m[K]
+[12.011s]    36 | [01;35m[Kconst[m[K double* const
+[12.011s]       | [01;35m[K^~~~~[m[K
+[12.011s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/sparse_graph/Transform.cc:60:1:[m[K [01;35m[Kwarning: [m[Ktype qualifiers ignored on function return type [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wignored-qualifiers-Wignored-qualifiers]8;;[m[K]
+[12.011s]    60 | [01;35m[Kconst[m[K double* const
+[12.011s]       | [01;35m[K^~~~~[m[K
+[12.421s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:[m[K In constructor ‘[01m[Kcamodocal::PinholeFullCamera::[01;32m[KPinholeFullCamera[m[K(const Parameters&)[m[K’:
+[12.421s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:381:3:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::PinholeFullCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[12.421s]   381 | : [01;35m[KmParameters( params )[m[K
+[12.421s]       |   [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[12.421s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:280:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::PinholeFullCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::PinholeFullCamera::Parameters& camodocal::PinholeFullCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’
+[12.421s]   280 | [01;36m[KPinholeFullCamera[m[K::Parameters::operator=( const PinholeFullCamera::Parameters& other )
+[12.421s]       | [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[12.425s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:[m[K In member function ‘[01m[Kvirtual void camodocal::PinholeFullCamera::[01;32m[KestimateIntrinsics[m[K(const cv::Size&, const std::vector<std::vector<cv::Point3_<float> > >&, const std::vector<std::vector<cv::Point_<float> > >&)[m[K’:
+[12.425s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:431:40:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::PinholeFullCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[12.425s]   431 |     Parameters params = getParameters( [01;35m[K)[m[K;
+[12.425s]       |                                        [01;35m[K^[m[K
+[12.425s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:280:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::PinholeFullCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::PinholeFullCamera::Parameters& camodocal::PinholeFullCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’
+[12.425s]   280 | [01;36m[KPinholeFullCamera[m[K::Parameters::operator=( const PinholeFullCamera::Parameters& other )
+[12.425s]       | [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[12.576s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CataCamera.cc:[m[K In constructor ‘[01m[Kcamodocal::CataCamera::[01;32m[KCataCamera[m[K(const Parameters&)[m[K’:
+[12.576s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CataCamera.cc:327:4:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::CataCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::CataCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[12.576s]   327 |  : [01;35m[KmParameters(params)[m[K
+[12.576s]       |    [01;35m[K^~~~~~~~~~~~~~~~~~~[m[K
+[12.577s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CataCamera.cc:237:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::CataCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::CataCamera::Parameters& camodocal::CataCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::CataCamera::Parameters&)[m[K’
+[12.577s]   237 | [01;36m[KCataCamera[m[K::Parameters::operator=(const CataCamera::Parameters& other)
+[12.577s]       | [01;36m[K^~~~~~~~~~[m[K
+[12.577s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CataCamera.cc:[m[K In member function ‘[01m[Kvirtual void camodocal::CataCamera::[01;32m[KestimateIntrinsics[m[K(const cv::Size&, const std::vector<std::vector<cv::Point3_<float> > >&, const std::vector<std::vector<cv::Point_<float> > >&)[m[K’:
+[12.577s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CataCamera.cc:377:39:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::CataCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::CataCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[12.577s]   377 |     Parameters params = getParameters([01;35m[K)[m[K;
+[12.577s]       |                                       [01;35m[K^[m[K
+[12.577s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CataCamera.cc:237:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::CataCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::CataCamera::Parameters& camodocal::CataCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::CataCamera::Parameters&)[m[K’
+[12.577s]   237 | [01;36m[KCataCamera[m[K::Parameters::operator=(const CataCamera::Parameters& other)
+[12.578s]       | [01;36m[K^~~~~~~~~~[m[K
+[12.799s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:[m[K In member function ‘[01m[Kvirtual void camodocal::PinholeFullCamera::[01;32m[KreadParameters[m[K(const std::vector<double, std::allocator<double> >&)[m[K’:
+[12.799s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:950:40:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::PinholeFullCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[12.799s]   950 |     Parameters params = getParameters( [01;35m[K)[m[K;
+[12.799s]       |                                        [01;35m[K^[m[K
+[12.799s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:280:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::PinholeFullCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::PinholeFullCamera::Parameters& camodocal::PinholeFullCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::PinholeFullCamera::Parameters&)[m[K’
+[12.799s]   280 | [01;36m[KPinholeFullCamera[m[K::Parameters::operator=( const PinholeFullCamera::Parameters& other )
+[12.799s]       | [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[12.818s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/EquidistantCamera.cc:[m[K In constructor ‘[01m[Kcamodocal::EquidistantCamera::[01;32m[KEquidistantCamera[m[K(const Parameters&)[m[K’:
+[12.818s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/EquidistantCamera.cc:278:4:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::EquidistantCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::EquidistantCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[12.818s]   278 |  : [01;35m[KmParameters(params)[m[K
+[12.818s]       |    [01;35m[K^~~~~~~~~~~~~~~~~~~[m[K
+[12.819s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/EquidistantCamera.cc:209:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::EquidistantCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::EquidistantCamera::Parameters& camodocal::EquidistantCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::EquidistantCamera::Parameters&)[m[K’
+[12.819s]   209 | [01;36m[KEquidistantCamera[m[K::Parameters::operator=(const EquidistantCamera::Parameters& other)
+[12.819s]       | [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[12.822s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/EquidistantCamera.cc:[m[K In member function ‘[01m[Kvirtual void camodocal::EquidistantCamera::[01;32m[KestimateIntrinsics[m[K(const cv::Size&, const std::vector<std::vector<cv::Point3_<float> > >&, const std::vector<std::vector<cv::Point_<float> > >&)[m[K’:
+[12.822s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/EquidistantCamera.cc:316:39:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::EquidistantCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::EquidistantCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[12.822s]   316 |     Parameters params = getParameters([01;35m[K)[m[K;
+[12.822s]       |                                       [01;35m[K^[m[K
+[12.822s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/EquidistantCamera.cc:209:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::EquidistantCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::EquidistantCamera::Parameters& camodocal::EquidistantCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::EquidistantCamera::Parameters&)[m[K’
+[12.823s]   209 | [01;36m[KEquidistantCamera[m[K::Parameters::operator=(const EquidistantCamera::Parameters& other)
+[12.823s]       | [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[12.843s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/EquidistantCamera.cc:345:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids variable length array ‘[01m[Kradius[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvla-Wvla]8;;[m[K]
+[12.843s]   345 |         double [01;35m[Kradius[m[K[boardSize.height];
+[12.843s]       |                [01;35m[K^~~~~~[m[K
+[12.846s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CataCamera.cc:[m[K In member function ‘[01m[Kvirtual void camodocal::CataCamera::[01;32m[KreadParameters[m[K(const std::vector<double, std::allocator<double> >&)[m[K’:
+[12.846s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CataCamera.cc:960:39:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::CataCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::CataCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[12.846s]   960 |     Parameters params = getParameters([01;35m[K)[m[K;
+[12.846s]       |                                       [01;35m[K^[m[K
+[12.847s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/CataCamera.cc:237:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::CataCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::CataCamera::Parameters& camodocal::CataCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::CataCamera::Parameters&)[m[K’
+[12.847s]   237 | [01;36m[KCataCamera[m[K::Parameters::operator=(const CataCamera::Parameters& other)
+[12.847s]       | [01;36m[K^~~~~~~~~~[m[K
+[13.033s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/EquidistantCamera.cc:[m[K In member function ‘[01m[Kvirtual void camodocal::EquidistantCamera::[01;32m[KreadParameters[m[K(const std::vector<double, std::allocator<double> >&)[m[K’:
+[13.033s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/EquidistantCamera.cc:637:29:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kstd::vector<double, std::allocator<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[13.033s]   637 |     if ([01;35m[KparameterVec.size() != parameterCount()[m[K)
+[13.033s]       |         [01;35m[K~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~[m[K
+[13.034s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/EquidistantCamera.cc:642:39:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::EquidistantCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::EquidistantCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[13.034s]   642 |     Parameters params = getParameters([01;35m[K)[m[K;
+[13.034s]       |                                       [01;35m[K^[m[K
+[13.034s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/EquidistantCamera.cc:209:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::EquidistantCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::EquidistantCamera::Parameters& camodocal::EquidistantCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::EquidistantCamera::Parameters&)[m[K’
+[13.034s]   209 | [01;36m[KEquidistantCamera[m[K::Parameters::operator=(const EquidistantCamera::Parameters& other)
+[13.034s]       | [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[14.454s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:[m[K In member function ‘[01m[Kvirtual void camodocal::PinholeFullCamera::[01;32m[KliftProjective[m[K(const Eigen::Vector2d&, Eigen::Vector3d&) const[m[K’:
+[14.454s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:599:32:[m[K [01;35m[Kwarning: [m[K‘[01m[Kxd[m[K’ may be used uninitialized [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmaybe-uninitialized-Wmaybe-uninitialized]8;;[m[K]
+[14.455s]   599 |             double x_proj = [01;35m[Kxd * fx[m[K + cx;
+[14.455s]       |                             [01;35m[K~~~^~~~[m[K
+[14.455s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:586:20:[m[K [01;36m[Knote: [m[K‘[01m[Kxd[m[K’ was declared here
+[14.455s]   586 |             double [01;36m[Kxd[m[K, yd, xd0, yd0;
+[14.455s]       |                    [01;36m[K^~[m[K
+[14.455s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:600:32:[m[K [01;35m[Kwarning: [m[K‘[01m[Kyd[m[K’ may be used uninitialized [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmaybe-uninitialized-Wmaybe-uninitialized]8;;[m[K]
+[14.455s]   600 |             double y_proj = [01;35m[Kyd * fy[m[K + cy;
+[14.455s]       |                             [01;35m[K~~~^~~~[m[K
+[14.455s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:586:24:[m[K [01;36m[Knote: [m[K‘[01m[Kyd[m[K’ was declared here
+[14.456s]   586 |             double xd, [01;36m[Kyd[m[K, xd0, yd0;
+[14.456s]       |                        [01;36m[K^~[m[K
+[14.487s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:[m[K In member function ‘[01m[Kvoid camodocal::PinholeFullCamera::[01;32m[KspaceToPlane[m[K(const Eigen::Vector3d&, Eigen::Vector2d&, Eigen::Matrix<double, 2, 3>&) const[m[K’:
+[14.488s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:701:29:[m[K [01;35m[Kwarning: [m[K‘[01m[Kdxdmx[m[K’ may be used uninitialized [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmaybe-uninitialized-Wmaybe-uninitialized]8;;[m[K]
+[14.488s]   701 |     inv_denom = fx * ( [01;35m[Kdudx * dxdmx[m[K + dvdx * dxdmy ); // reuse
+[14.488s]       |                        [01;35m[K~~~~~^~~~~~~[m[K
+[14.488s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:668:12:[m[K [01;36m[Knote: [m[K‘[01m[Kdxdmx[m[K’ was declared here
+[14.489s]   668 |     double [01;36m[Kdxdmx[m[K, dydmx, dxdmy, dydmy;
+[14.489s]       |            [01;36m[K^~~~~[m[K
+[14.490s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:701:44:[m[K [01;35m[Kwarning: [m[K‘[01m[Kdxdmy[m[K’ may be used uninitialized [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmaybe-uninitialized-Wmaybe-uninitialized]8;;[m[K]
+[14.490s]   701 |     inv_denom = fx * ( dudx * dxdmx + [01;35m[Kdvdx * dxdmy[m[K ); // reuse
+[14.490s]       |                                       [01;35m[K~~~~~^~~~~~~[m[K
+[14.490s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:668:26:[m[K [01;36m[Knote: [m[K‘[01m[Kdxdmy[m[K’ was declared here
+[14.490s]   668 |     double dxdmx, dydmx, [01;36m[Kdxdmy[m[K, dydmy;
+[14.491s]       |                          [01;36m[K^~~~~[m[K
+[14.491s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:702:29:[m[K [01;35m[Kwarning: [m[K‘[01m[Kdydmx[m[K’ may be used uninitialized [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmaybe-uninitialized-Wmaybe-uninitialized]8;;[m[K]
+[14.491s]   702 |     dvdx      = fy * ( [01;35m[Kdudx * dydmx[m[K + dvdx * dydmy );
+[14.491s]       |                        [01;35m[K~~~~~^~~~~~~[m[K
+[14.491s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:668:19:[m[K [01;36m[Knote: [m[K‘[01m[Kdydmx[m[K’ was declared here
+[14.491s]   668 |     double dxdmx, [01;36m[Kdydmx[m[K, dxdmy, dydmy;
+[14.491s]       |                   [01;36m[K^~~~~[m[K
+[14.491s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:702:44:[m[K [01;35m[Kwarning: [m[K‘[01m[Kdydmy[m[K’ may be used uninitialized [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmaybe-uninitialized-Wmaybe-uninitialized]8;;[m[K]
+[14.491s]   702 |     dvdx      = fy * ( dudx * dydmx + [01;35m[Kdvdx * dydmy[m[K );
+[14.492s]       |                                       [01;35m[K~~~~~^~~~~~~[m[K
+[14.494s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/PinholeFullCamera.cc:668:33:[m[K [01;36m[Knote: [m[K‘[01m[Kdydmy[m[K’ was declared here
+[14.494s]   668 |     double dxdmx, dydmx, dxdmy, [01;36m[Kdydmy[m[K;
+[14.494s]       |                                 [01;36m[K^~~~~[m[K
+[16.009s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/ScaramuzzaCamera.cc:[m[K In constructor ‘[01m[Kcamodocal::OCAMCamera::[01;32m[KOCAMCamera[m[K(const Parameters&)[m[K’:
+[16.009s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/ScaramuzzaCamera.cc:198:4:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::OCAMCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::OCAMCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[16.009s]   198 |  : [01;35m[KmParameters(params)[m[K
+[16.010s]       |    [01;35m[K^~~~~~~~~~~~~~~~~~~[m[K
+[16.010s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/ScaramuzzaCamera.cc:141:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::OCAMCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::OCAMCamera::Parameters& camodocal::OCAMCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::OCAMCamera::Parameters&)[m[K’
+[16.010s]   141 | [01;36m[KOCAMCamera[m[K::Parameters::operator=(const OCAMCamera::Parameters& other)
+[16.010s]       | [01;36m[K^~~~~~~~~~[m[K
+[16.273s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/ScaramuzzaCamera.cc:[m[K In member function ‘[01m[Kvirtual void camodocal::OCAMCamera::[01;32m[KestimateIntrinsics[m[K(const cv::Size&, const std::vector<std::vector<cv::Point3_<float> > >&, const std::vector<std::vector<cv::Point_<float> > >&)[m[K’:
+[16.273s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/ScaramuzzaCamera.cc:517:39:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::OCAMCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::OCAMCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[16.273s]   517 |     Parameters params = getParameters([01;35m[K)[m[K;
+[16.274s]       |                                       [01;35m[K^[m[K
+[16.274s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/ScaramuzzaCamera.cc:141:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::OCAMCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::OCAMCamera::Parameters& camodocal::OCAMCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::OCAMCamera::Parameters&)[m[K’
+[16.274s]   141 | [01;36m[KOCAMCamera[m[K::Parameters::operator=(const OCAMCamera::Parameters& other)
+[16.274s]       | [01;36m[K^~~~~~~~~~[m[K
+[16.378s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/ScaramuzzaCamera.cc:[m[K In member function ‘[01m[Kvirtual void camodocal::OCAMCamera::[01;32m[KreadParameters[m[K(const std::vector<double, std::allocator<double> >&)[m[K’:
+[16.378s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/ScaramuzzaCamera.cc:788:39:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[Kcamodocal::OCAMCamera::Parameters::[01;32m[KParameters[m[K(const camodocal::OCAMCamera::Parameters&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+[16.378s]   788 |     Parameters params = getParameters([01;35m[K)[m[K;
+[16.378s]       |                                       [01;35m[K^[m[K
+[16.379s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/camera_models/src/camera_models/ScaramuzzaCamera.cc:141:1:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[Kcamodocal::OCAMCamera::Parameters[m[K’ has user-provided ‘[01m[Kcamodocal::OCAMCamera::Parameters& camodocal::OCAMCamera::Parameters::[01;32m[Koperator=[m[K(const camodocal::OCAMCamera::Parameters&)[m[K’
+[16.379s]   141 | [01;36m[KOCAMCamera[m[K::Parameters::operator=(const OCAMCamera::Parameters& other)
+[16.379s]       | [01;36m[K^~~~~~~~~~[m[K
+[52.316s] [ 96%] [32m[1mLinking CXX executable Calibrations[0m
+[52.827s] [100%] [32m[1mLinking CXX static library libcamera_models.a[0m
+[53.430s] [100%] Built target camera_models
+[54.259s] [100%] Built target Calibrations

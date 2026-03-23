@@ -1,0 +1,179 @@
+In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/parameters.h:15[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.h:23[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:10[m[K:
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/../utility/utility.h:148:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  148 |     }[01;35m[K;[m[K
+      |      [01;35m[K^[m[K
+      |      [31m[K-[m[K
+In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/../estimator/parameters.h:15[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.h:34[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/feature_tracker.cpp:12[m[K:
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/featureTracker/../estimator/../utility/utility.h:148:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  148 |     }[01;35m[K;[m[K
+      |      [01;35m[K^[m[K
+      |      [31m[K-[m[K
+In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/utility/../estimator/parameters.h:15[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/utility/../estimator/estimator.h:23[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/utility/visualization.h:31[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/utility/visualization.cpp:10[m[K:
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/utility/../estimator/../utility/utility.h:148:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  148 |     }[01;35m[K;[m[K
+      |      [01;35m[K^[m[K
+      |      [31m[K-[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:[m[K In member function ‘[01m[Kbool Estimator::[01;32m[KinitialStructure[m[K()[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:663:17:[m[K [01;35m[Kwarning: [m[KISO C++ forbids variable length array ‘[01m[KQ[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvla-Wvla]8;;[m[K]
+  663 |     Quaterniond [01;35m[KQ[m[K[frame_count + 1];
+      |                 [01;35m[K^[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:664:14:[m[K [01;35m[Kwarning: [m[KISO C++ forbids variable length array ‘[01m[KT[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvla-Wvla]8;;[m[K]
+  664 |     Vector3d [01;35m[KT[m[K[frame_count + 1];
+      |              [01;35m[K^[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:[m[K In member function ‘[01m[Kvoid Estimator::[01;32m[Koptimization[m[K()[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:1071:39:[m[K [01;35m[Kwarning: [m[K‘[01m[KLocalParameterization[m[K’ is deprecated: LocalParameterizations will be removed from the Ceres Solver API in version 2.2.0. Use Manifolds instead. [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+ 1071 |         ceres::LocalParameterization *[01;35m[Klocal_parameterization[m[K = new PoseLocalParameterization();
+      |                                       [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/usr/local/include/ceres/autodiff_local_parameterization.h:39[m[K,
+                 from [01m[K/usr/local/include/ceres/ceres.h:39[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.h:16[m[K:
+[01m[K/usr/local/include/ceres/local_parameterization.h:121:18:[m[K [01;36m[Knote: [m[Kdeclared here
+  121 |     CERES_EXPORT [01;36m[KLocalParameterization[m[K {
+      |                  [01;36m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:1072:34:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid ceres::Problem::[01;32m[KAddParameterBlock[m[K(double*, int, ceres::LocalParameterization*)[m[K’ is deprecated: LocalParameterizations are deprecated. Use the version with Manifolds instead. [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+ 1072 |         [01;35m[Kproblem.AddParameterBlock(para_Pose[i], SIZE_POSE, local_parameterization)[m[K;
+      |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/usr/local/include/ceres/ceres.h:66[m[K:
+[01m[K/usr/local/include/ceres/problem.h:302:8:[m[K [01;36m[Knote: [m[Kdeclared here
+  302 |   void [01;36m[KAddParameterBlock[m[K(double* values,
+      |        [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:1081:39:[m[K [01;35m[Kwarning: [m[K‘[01m[KLocalParameterization[m[K’ is deprecated: LocalParameterizations will be removed from the Ceres Solver API in version 2.2.0. Use Manifolds instead. [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+ 1081 |         ceres::LocalParameterization *[01;35m[Klocal_parameterization[m[K = new PoseLocalParameterization();
+      |                                       [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/local/include/ceres/local_parameterization.h:121:18:[m[K [01;36m[Knote: [m[Kdeclared here
+  121 |     CERES_EXPORT [01;36m[KLocalParameterization[m[K {
+      |                  [01;36m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:1082:34:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid ceres::Problem::[01;32m[KAddParameterBlock[m[K(double*, int, ceres::LocalParameterization*)[m[K’ is deprecated: LocalParameterizations are deprecated. Use the version with Manifolds instead. [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+ 1082 |         [01;35m[Kproblem.AddParameterBlock(para_Ex_Pose[i], SIZE_POSE, local_parameterization)[m[K;
+      |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/local/include/ceres/problem.h:302:8:[m[K [01;36m[Knote: [m[Kdeclared here
+  302 |   void [01;36m[KAddParameterBlock[m[K(double* values,
+      |        [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/usr/include/eigen3/Eigen/src/Core/util/ConfigureVectorization.h:346[m[K,
+                 from [01m[K/usr/include/eigen3/Eigen/Core:22[m[K,
+                 from [01m[K/usr/local/include/ceres/internal/fixed_array.h:33[m[K,
+                 from [01m[K/usr/local/include/ceres/internal/array_selector.h:38[m[K,
+                 from [01m[K/usr/local/include/ceres/internal/autodiff.h:147[m[K,
+                 from [01m[K/usr/local/include/ceres/autodiff_cost_function.h:130[m[K,
+                 from [01m[K/usr/local/include/ceres/ceres.h:37[m[K:
+In function ‘[01m[K__m128d[01;32m[K _mm_add_pd[m[K(__m128d, __m128d)[m[K’,
+    inlined from ‘[01m[KPacket Eigen::internal::[01;32m[Kpadd[m[K(const Packet&, const Packet&) [35m[K[with Packet = __vector(2) double][m[K[m[K’ at [01m[K/usr/include/eigen3/Eigen/src/Core/arch/SSE/PacketMath.h:290:113[m[K,
+    inlined from ‘[01m[Kvoid Eigen::internal::add_assign_op<DstScalar, SrcScalar>::[01;32m[KassignPacket[m[K(DstScalar*, const Packet&) const [35m[K[with int Alignment = 0; Packet = __vector(2) double; DstScalar = double; SrcScalar = double][m[K[m[K’ at [01m[K/usr/include/eigen3/Eigen/src/Core/functors/AssignmentFunctors.h:53:67[m[K,
+    inlined from ‘[01m[Kvoid Eigen::internal::generic_dense_assignment_kernel<DstEvaluatorTypeT, SrcEvaluatorTypeT, Functor, Version>::[01;32m[KassignPacket[m[K(Eigen::Index, Eigen::Index) [35m[K[with int StoreMode = 0; int LoadMode = 0; PacketType = __vector(2) double; DstEvaluatorTypeT = Eigen::internal::evaluator<Eigen::Matrix<double, 3, 1> >; SrcEvaluatorTypeT = Eigen::internal::evaluator<Eigen::Matrix<double, 3, 1> >; Functor = Eigen::internal::add_assign_op<double, double>; int Version = 0][m[K[m[K’ at [01m[K/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:675:47[m[K,
+    inlined from ‘[01m[Kvoid Eigen::internal::generic_dense_assignment_kernel<DstEvaluatorTypeT, SrcEvaluatorTypeT, Functor, Version>::[01;32m[KassignPacketByOuterInner[m[K(Eigen::Index, Eigen::Index) [35m[K[with int StoreMode = 0; int LoadMode = 0; PacketType = __vector(2) double; DstEvaluatorTypeT = Eigen::internal::evaluator<Eigen::Matrix<double, 3, 1> >; SrcEvaluatorTypeT = Eigen::internal::evaluator<Eigen::Matrix<double, 3, 1> >; Functor = Eigen::internal::add_assign_op<double, double>; int Version = 0][m[K[m[K’ at [01m[K/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:689:48[m[K,
+    inlined from ‘[01m[Kstatic void Eigen::internal::copy_using_evaluator_innervec_CompleteUnrolling<Kernel, Index, Stop>::[01;32m[Krun[m[K(Kernel&) [35m[K[with Kernel = Eigen::internal::generic_dense_assignment_kernel<Eigen::internal::evaluator<Eigen::Matrix<double, 3, 1> >, Eigen::internal::evaluator<Eigen::Matrix<double, 3, 1> >, Eigen::internal::add_assign_op<double, double>, 0>; int Index = 0; int Stop = 2][m[K[m[K’ at [01m[K/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:279:85[m[K,
+    inlined from ‘[01m[Kstatic void Eigen::internal::dense_assignment_loop<Kernel, 3, 2>::[01;32m[Krun[m[K(Kernel&) [35m[K[with Kernel = Eigen::internal::generic_dense_assignment_kernel<Eigen::internal::evaluator<Eigen::Matrix<double, 3, 1> >, Eigen::internal::evaluator<Eigen::Matrix<double, 3, 1> >, Eigen::internal::add_assign_op<double, double>, 0>][m[K[m[K’ at [01m[K/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:455:81[m[K,
+    inlined from ‘[01m[Kvoid Eigen::internal::[01;32m[Kcall_dense_assignment_loop[m[K(DstXprType&, const SrcXprType&, const Functor&) [35m[K[with DstXprType = Eigen::Matrix<double, 3, 1>; SrcXprType = Eigen::Matrix<double, 3, 1>; Functor = add_assign_op<double, double>][m[K[m[K’ at [01m[K/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:785:37[m[K,
+    inlined from ‘[01m[Kstatic void Eigen::internal::Assignment<DstXprType, SrcXprType, Functor, Eigen::internal::Dense2Dense, Weak>::[01;32m[Krun[m[K(DstXprType&, const SrcXprType&, const Functor&) [35m[K[with DstXprType = Eigen::Matrix<double, 3, 1>; SrcXprType = Eigen::Matrix<double, 3, 1>; Functor = Eigen::internal::add_assign_op<double, double>; Weak = void][m[K[m[K’ at [01m[K/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:954:31[m[K,
+    inlined from ‘[01m[Kvoid Eigen::internal::[01;32m[Kcall_assignment_no_alias[m[K(Dst&, const Src&, const Func&) [35m[K[with Dst = Eigen::Matrix<double, 3, 1>; Src = Eigen::Matrix<double, 3, 1>; Func = add_assign_op<double, double>][m[K[m[K’ at [01m[K/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:890:49[m[K,
+    inlined from ‘[01m[Kvoid Eigen::internal::[01;32m[Kcall_assignment[m[K(Dst&, const Src&, const Func&, typename enable_if<(! evaluator_assume_aliasing<Src>::value), void*>::type) [35m[K[with Dst = Eigen::Matrix<double, 3, 1>; Src = Eigen::Matrix<double, 3, 1>; Func = add_assign_op<double, double>][m[K[m[K’ at [01m[K/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:858:27[m[K,
+    inlined from ‘[01m[KDerived& Eigen::MatrixBase<Derived>::[01;32m[Koperator+=[m[K(const Eigen::MatrixBase<OtherDerived>&) [35m[K[with OtherDerived = Eigen::Matrix<double, 3, 1>; Derived = Eigen::Matrix<double, 3, 1>][m[K[m[K’ at [01m[K/usr/include/eigen3/Eigen/src/Core/CwiseBinaryOp.h:177:18[m[K,
+    inlined from ‘[01m[Kbool Estimator::[01;32m[KinitialStructure[m[K()[m[K’ at [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:642:22[m[K:
+[01m[K/usr/lib/gcc/x86_64-linux-gnu/13/include/emmintrin.h:251:46:[m[K [01;35m[Kwarning: [m[K‘[01m[K*(__m128d_u*)((char*)&sum_g + offsetof(Eigen::Vector3d, Eigen::Matrix<double, 3, 1, 0, 3, 1>::<unnamed>.Eigen::PlainObjectBase<Eigen::Matrix<double, 3, 1, 0, 3, 1> >::<unnamed>.Eigen::MatrixBase<Eigen::Matrix<double, 3, 1, 0, 3, 1> >::<unnamed>.Eigen::DenseBase<Eigen::Matrix<double, 3, 1, 0, 3, 1> >::<unnamed>.Eigen::DenseCoeffsBase<Eigen::Matrix<double, 3, 1, 0, 3, 1>, 3>::<unnamed>.Eigen::DenseCoeffsBase<Eigen::Matrix<double, 3, 1, 0, 3, 1>, 1>::<unnamed>.Eigen::DenseCoeffsBase<Eigen::Matrix<double, 3, 1, 0, 3, 1>, 0>::<unnamed>))[m[K’ may be used uninitialized [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmaybe-uninitialized-Wmaybe-uninitialized]8;;[m[K]
+  251 |   return (__m128d) ((__v2df)__A + (__v2df)__B[01;35m[K)[m[K;
+      |                                              [01;35m[K^[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:[m[K In member function ‘[01m[Kbool Estimator::[01;32m[KinitialStructure[m[K()[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:637:18:[m[K [01;36m[Knote: [m[K‘[01m[K*(__m128d_u*)((char*)&sum_g + offsetof(Eigen::Vector3d, Eigen::Matrix<double, 3, 1, 0, 3, 1>::<unnamed>.Eigen::PlainObjectBase<Eigen::Matrix<double, 3, 1, 0, 3, 1> >::<unnamed>.Eigen::MatrixBase<Eigen::Matrix<double, 3, 1, 0, 3, 1> >::<unnamed>.Eigen::DenseBase<Eigen::Matrix<double, 3, 1, 0, 3, 1> >::<unnamed>.Eigen::DenseCoeffsBase<Eigen::Matrix<double, 3, 1, 0, 3, 1>, 3>::<unnamed>.Eigen::DenseCoeffsBase<Eigen::Matrix<double, 3, 1, 0, 3, 1>, 1>::<unnamed>.Eigen::DenseCoeffsBase<Eigen::Matrix<double, 3, 1, 0, 3, 1>, 0>::<unnamed>))[m[K’ was declared here
+  637 |         Vector3d [01;36m[Ksum_g[m[K;
+      |                  [01;36m[K^~~~~[m[K
+In file included from [01m[K/usr/include/eigen3/Eigen/Core:257[m[K:
+In member function ‘[01m[Kvoid Eigen::internal::add_assign_op<DstScalar, SrcScalar>::[01;32m[KassignCoeff[m[K(DstScalar&, const SrcScalar&) const [35m[K[with DstScalar = double; SrcScalar = double][m[K[m[K’,
+    inlined from ‘[01m[Kvoid Eigen::internal::generic_dense_assignment_kernel<DstEvaluatorTypeT, SrcEvaluatorTypeT, Functor, Version>::[01;32m[KassignCoeff[m[K(Eigen::Index, Eigen::Index) [35m[K[with DstEvaluatorTypeT = Eigen::internal::evaluator<Eigen::Matrix<double, 3, 1> >; SrcEvaluatorTypeT = Eigen::internal::evaluator<Eigen::Matrix<double, 3, 1> >; Functor = Eigen::internal::add_assign_op<double, double>; int Version = 0][m[K[m[K’ at [01m[K/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:654:26[m[K,
+    inlined from ‘[01m[Kvoid Eigen::internal::generic_dense_assignment_kernel<DstEvaluatorTypeT, SrcEvaluatorTypeT, Functor, Version>::[01;32m[KassignCoeffByOuterInner[m[K(Eigen::Index, Eigen::Index) [35m[K[with DstEvaluatorTypeT = Eigen::internal::evaluator<Eigen::Matrix<double, 3, 1> >; SrcEvaluatorTypeT = Eigen::internal::evaluator<Eigen::Matrix<double, 3, 1> >; Functor = Eigen::internal::add_assign_op<double, double>; int Version = 0][m[K[m[K’ at [01m[K/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:668:16[m[K,
+    inlined from ‘[01m[Kstatic void Eigen::internal::copy_using_evaluator_DefaultTraversal_CompleteUnrolling<Kernel, Index, Stop>::[01;32m[Krun[m[K(Kernel&) [35m[K[with Kernel = Eigen::internal::generic_dense_assignment_kernel<Eigen::internal::evaluator<Eigen::Matrix<double, 3, 1> >, Eigen::internal::evaluator<Eigen::Matrix<double, 3, 1> >, Eigen::internal::add_assign_op<double, double>, 0>; int Index = 2; int Stop = 3][m[K[m[K’ at [01m[K/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:211:35[m[K,
+    inlined from ‘[01m[Kstatic void Eigen::internal::dense_assignment_loop<Kernel, 3, 2>::[01;32m[Krun[m[K(Kernel&) [35m[K[with Kernel = Eigen::internal::generic_dense_assignment_kernel<Eigen::internal::evaluator<Eigen::Matrix<double, 3, 1> >, Eigen::internal::evaluator<Eigen::Matrix<double, 3, 1> >, Eigen::internal::add_assign_op<double, double>, 0>][m[K[m[K’ at [01m[K/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:456:92[m[K,
+    inlined from ‘[01m[Kvoid Eigen::internal::[01;32m[Kcall_dense_assignment_loop[m[K(DstXprType&, const SrcXprType&, const Functor&) [35m[K[with DstXprType = Eigen::Matrix<double, 3, 1>; SrcXprType = Eigen::Matrix<double, 3, 1>; Functor = add_assign_op<double, double>][m[K[m[K’ at [01m[K/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:785:37[m[K,
+    inlined from ‘[01m[Kstatic void Eigen::internal::Assignment<DstXprType, SrcXprType, Functor, Eigen::internal::Dense2Dense, Weak>::[01;32m[Krun[m[K(DstXprType&, const SrcXprType&, const Functor&) [35m[K[with DstXprType = Eigen::Matrix<double, 3, 1>; SrcXprType = Eigen::Matrix<double, 3, 1>; Functor = Eigen::internal::add_assign_op<double, double>; Weak = void][m[K[m[K’ at [01m[K/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:954:31[m[K,
+    inlined from ‘[01m[Kvoid Eigen::internal::[01;32m[Kcall_assignment_no_alias[m[K(Dst&, const Src&, const Func&) [35m[K[with Dst = Eigen::Matrix<double, 3, 1>; Src = Eigen::Matrix<double, 3, 1>; Func = add_assign_op<double, double>][m[K[m[K’ at [01m[K/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:890:49[m[K,
+    inlined from ‘[01m[Kvoid Eigen::internal::[01;32m[Kcall_assignment[m[K(Dst&, const Src&, const Func&, typename enable_if<(! evaluator_assume_aliasing<Src>::value), void*>::type) [35m[K[with Dst = Eigen::Matrix<double, 3, 1>; Src = Eigen::Matrix<double, 3, 1>; Func = add_assign_op<double, double>][m[K[m[K’ at [01m[K/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:858:27[m[K,
+    inlined from ‘[01m[KDerived& Eigen::MatrixBase<Derived>::[01;32m[Koperator+=[m[K(const Eigen::MatrixBase<OtherDerived>&) [35m[K[with OtherDerived = Eigen::Matrix<double, 3, 1>; Derived = Eigen::Matrix<double, 3, 1>][m[K[m[K’ at [01m[K/usr/include/eigen3/Eigen/src/Core/CwiseBinaryOp.h:177:18[m[K,
+    inlined from ‘[01m[Kbool Estimator::[01;32m[KinitialStructure[m[K()[m[K’ at [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:642:22[m[K:
+[01m[K/usr/include/eigen3/Eigen/src/Core/functors/AssignmentFunctors.h:49:102:[m[K [01;35m[Kwarning: [m[K‘[01m[Ksum_g.Eigen::Matrix<double, 3, 1, 0, 3, 1>::<unnamed>.Eigen::PlainObjectBase<Eigen::Matrix<double, 3, 1, 0, 3, 1> >::m_storage.Eigen::DenseStorage<double, 3, 3, 1, 0>::m_data.Eigen::internal::plain_array<double, 3, 0, 0>::array[2][m[K’ may be used uninitialized [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmaybe-uninitialized-Wmaybe-uninitialized]8;;[m[K]
+   49 |   EIGEN_DEVICE_FUNC EIGEN_STRONG_INLINE void assignCoeff(DstScalar& a, const SrcScalar& b) const { [01;35m[Ka += b[m[K; }
+      |                                                                                                    [01;35m[K~~^~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:[m[K In member function ‘[01m[Kbool Estimator::[01;32m[KinitialStructure[m[K()[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.cpp:637:18:[m[K [01;36m[Knote: [m[K‘[01m[Ksum_g.Eigen::Matrix<double, 3, 1, 0, 3, 1>::<unnamed>.Eigen::PlainObjectBase<Eigen::Matrix<double, 3, 1, 0, 3, 1> >::m_storage.Eigen::DenseStorage<double, 3, 3, 1, 0>::m_data.Eigen::internal::plain_array<double, 3, 0, 0>::array[2][m[K’ was declared here
+  637 |         Vector3d [01;36m[Ksum_g[m[K;
+      |                  [01;36m[K^~~~~[m[K
+In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/parameters.h:15[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.h:23[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/KITTIGPSTest.cpp:20[m[K:
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/../utility/utility.h:148:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  148 |     }[01;35m[K;[m[K
+      |      [01;35m[K^[m[K
+      |      [31m[K-[m[K
+In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/parameters.h:15[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.h:23[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/rosNodeTest.cpp:20[m[K:
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/../utility/utility.h:148:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  148 |     }[01;35m[K;[m[K
+      |      [01;35m[K^[m[K
+      |      [31m[K-[m[K
+In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/parameters.h:15[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/estimator.h:23[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/KITTIOdomTest.cpp:20[m[K:
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/estimator/../utility/utility.h:148:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+  148 |     }[01;35m[K;[m[K
+      |      [01;35m[K^[m[K
+      |      [31m[K-[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/rosNodeTest.cpp:26:30:[m[K [01;35m[Kwarning: [m[K‘[01m[Ksensor_msgs::msg::Imu_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+   26 | queue<sensor_msgs::msg::Imu::[01;35m[KConstPtr[m[K> imu_buf;
+      |                              [01;35m[K^~~~~~~~[m[K
+In file included from [01m[K/opt/ros/jazzy/include/sensor_msgs/sensor_msgs/msg/imu.hpp:7[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/utility/visualization.h:16[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/rosNodeTest.cpp:22[m[K:
+[01m[K/opt/ros/jazzy/include/sensor_msgs/sensor_msgs/msg/detail/imu__struct.hpp:186:5:[m[K [01;36m[Knote: [m[Kdeclared here
+  186 |     [01;36m[KConstPtr[m[K;
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/rosNodeTest.cpp:27:37:[m[K [01;35m[Kwarning: [m[K‘[01m[Ksensor_msgs::msg::PointCloud_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+   27 | queue<sensor_msgs::msg::PointCloud::[01;35m[KConstPtr[m[K> feature_buf;
+      |                                     [01;35m[K^~~~~~~~[m[K
+In file included from [01m[K/opt/ros/jazzy/include/sensor_msgs/sensor_msgs/msg/point_cloud.hpp:7[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/utility/visualization.h:17[m[K:
+[01m[K/opt/ros/jazzy/include/sensor_msgs/sensor_msgs/msg/detail/point_cloud__struct.hpp:128:5:[m[K [01;36m[Knote: [m[Kdeclared here
+  128 |     [01;36m[KConstPtr[m[K;
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/rosNodeTest.cpp:28:32:[m[K [01;35m[Kwarning: [m[K‘[01m[Ksensor_msgs::msg::Image_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+   28 | queue<sensor_msgs::msg::Image::[01;35m[KConstPtr[m[K> img0_buf;
+      |                                [01;35m[K^~~~~~~~[m[K
+In file included from [01m[K/opt/ros/jazzy/include/sensor_msgs/sensor_msgs/msg/image.hpp:7[m[K,
+                 from [01m[K/opt/ros/jazzy/include/cv_bridge/cv_bridge/cv_bridge.hpp:40[m[K,
+                 from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/rosNodeTest.cpp:18[m[K:
+[01m[K/opt/ros/jazzy/include/sensor_msgs/sensor_msgs/msg/detail/image__struct.hpp:177:5:[m[K [01;36m[Knote: [m[Kdeclared here
+  177 |     [01;36m[KConstPtr[m[K;
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/rosNodeTest.cpp:29:32:[m[K [01;35m[Kwarning: [m[K‘[01m[Ksensor_msgs::msg::Image_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+   29 | queue<sensor_msgs::msg::Image::[01;35m[KConstPtr[m[K> img1_buf;
+      |                                [01;35m[K^~~~~~~~[m[K
+[01m[K/opt/ros/jazzy/include/sensor_msgs/sensor_msgs/msg/detail/image__struct.hpp:177:5:[m[K [01;36m[Knote: [m[Kdeclared here
+  177 |     [01;36m[KConstPtr[m[K;
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/rosNodeTest.cpp:51:73:[m[K [01;35m[Kwarning: [m[K‘[01m[Ksensor_msgs::msg::Image_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+   51 | cv::Mat getImageFromMsg(const sensor_msgs::msg::Image::ConstPtr &img_msg[01;35m[K)[m[K
+      |                                                                         [01;35m[K^[m[K
+[01m[K/opt/ros/jazzy/include/sensor_msgs/sensor_msgs/msg/detail/image__struct.hpp:177:5:[m[K [01;36m[Knote: [m[Kdeclared here
+  177 |     [01;36m[KConstPtr[m[K;
+      |     [01;36m[K^~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/KITTIGPSTest.cpp:[m[K In function ‘[01m[Kint[01;32m[K main[m[K(int, char**)[m[K’:
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/KITTIGPSTest.cpp:146:31:[m[K [01;35m[Kwarning: [m[Kignoring return value of ‘[01m[Kint[01;32m[K fscanf[m[K(FILE*, const char*, ...)[m[K’ declared with attribute ‘[01m[Kwarn_unused_result[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-result-Wunused-result]8;;[m[K]
+  146 |                         [01;35m[Kfscanf(GPSFile, "%lf %lf %lf %lf %lf %lf ", &lat, &lon, &alt, &roll, &pitch, &yaw)[m[K;
+      |                         [01;35m[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/KITTIGPSTest.cpp:148:31:[m[K [01;35m[Kwarning: [m[Kignoring return value of ‘[01m[Kint[01;32m[K fscanf[m[K(FILE*, const char*, ...)[m[K’ declared with attribute ‘[01m[Kwarn_unused_result[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-result-Wunused-result]8;;[m[K]
+  148 |                         [01;35m[Kfscanf(GPSFile, "%lf %lf %lf %lf %lf ", &vn, &ve, &vf, &vl, &vu)[m[K;
+      |                         [01;35m[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/KITTIGPSTest.cpp:150:31:[m[K [01;35m[Kwarning: [m[Kignoring return value of ‘[01m[Kint[01;32m[K fscanf[m[K(FILE*, const char*, ...)[m[K’ declared with attribute ‘[01m[Kwarn_unused_result[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-result-Wunused-result]8;;[m[K]
+  150 |                         [01;35m[Kfscanf(GPSFile, "%lf %lf %lf %lf %lf %lf ", &ax, &ay, &az, &af, &al, &au)[m[K;
+      |                         [01;35m[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/KITTIGPSTest.cpp:152:31:[m[K [01;35m[Kwarning: [m[Kignoring return value of ‘[01m[Kint[01;32m[K fscanf[m[K(FILE*, const char*, ...)[m[K’ declared with attribute ‘[01m[Kwarn_unused_result[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-result-Wunused-result]8;;[m[K]
+  152 |                         [01;35m[Kfscanf(GPSFile, "%lf %lf %lf %lf %lf %lf ", &wx, &wy, &wz, &wf, &wl, &wu)[m[K;
+      |                         [01;35m[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/vins/src/KITTIGPSTest.cpp:154:31:[m[K [01;35m[Kwarning: [m[Kignoring return value of ‘[01m[Kint[01;32m[K fscanf[m[K(FILE*, const char*, ...)[m[K’ declared with attribute ‘[01m[Kwarn_unused_result[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-result-Wunused-result]8;;[m[K]
+  154 |                         [01;35m[Kfscanf(GPSFile, "%lf %lf %lf %lf %lf %lf ", &pos_accuracy, &vel_accuracy, &navstat, &numsats, &velmode, &orimode)[m[K;
+      |                         [01;35m[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K

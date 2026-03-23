@@ -1,0 +1,25 @@
+[0.024s] Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/odom_visualization': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hanks/ego_planner_ros_jazzy/build/odom_visualization -- -j16 -l16
+[0.083s] [ 50%] [32m[1mLinking CXX executable odom_visualization[0m
+[0.629s] [100%] Built target odom_visualization
+[0.640s] Invoked command in '/home/hanks/ego_planner_ros_jazzy/build/odom_visualization' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hanks/ego_planner_ros_jazzy/build/odom_visualization -- -j16 -l16
+[0.641s] Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/odom_visualization': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hanks/ego_planner_ros_jazzy/build/odom_visualization
+[0.661s] -- Install configuration: "Release"
+[0.661s] -- Execute custom install script
+[0.661s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/odom_visualization/lib/odom_visualization/odom_visualization
+[0.661s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/odom_visualization/share/odom_visualization/meshes/hummingbird.mesh
+[0.667s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/odom_visualization/share/ament_index/resource_index/package_run_dependencies/odom_visualization
+[0.676s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/odom_visualization/share/ament_index/resource_index/parent_prefix_path/odom_visualization
+[0.682s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/odom_visualization/share/odom_visualization/environment/ament_prefix_path.sh
+[0.692s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/odom_visualization/share/odom_visualization/environment/ament_prefix_path.dsv
+[0.700s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/odom_visualization/share/odom_visualization/environment/path.sh
+[0.708s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/odom_visualization/share/odom_visualization/environment/path.dsv
+[0.716s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/odom_visualization/share/odom_visualization/local_setup.bash
+[0.723s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/odom_visualization/share/odom_visualization/local_setup.sh
+[0.731s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/odom_visualization/share/odom_visualization/local_setup.zsh
+[0.738s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/odom_visualization/share/odom_visualization/local_setup.dsv
+[0.744s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/odom_visualization/share/odom_visualization/package.dsv
+[0.752s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/odom_visualization/share/ament_index/resource_index/packages/odom_visualization
+[0.760s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/odom_visualization/share/odom_visualization/cmake/odom_visualizationConfig.cmake
+[0.766s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/odom_visualization/share/odom_visualization/cmake/odom_visualizationConfig-version.cmake
+[0.771s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/odom_visualization/share/odom_visualization/package.xml
+[0.778s] Invoked command in '/home/hanks/ego_planner_ros_jazzy/build/odom_visualization' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hanks/ego_planner_ros_jazzy/build/odom_visualization

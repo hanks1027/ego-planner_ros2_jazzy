@@ -1,0 +1,26 @@
+[0.027s] Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/global_fusion': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hanks/ego_planner_ros_jazzy/build/global_fusion -- -j16 -l16
+[0.072s] [ 57%] Built target libGeographiccc
+[0.111s] [100%] Built target global_fusion_node
+[0.150s] Invoked command in '/home/hanks/ego_planner_ros_jazzy/build/global_fusion' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hanks/ego_planner_ros_jazzy/build/global_fusion -- -j16 -l16
+[0.150s] Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/global_fusion': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hanks/ego_planner_ros_jazzy/build/global_fusion
+[0.159s] -- Install configuration: "Release"
+[0.160s] -- Execute custom install script
+[0.160s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/lib/global_fusion/global_fusion_node
+[0.161s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/bin/global_fusion_node
+[0.161s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/lib/global_fusion/global_fusion_node
+[0.161s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/ament_index/resource_index/package_run_dependencies/global_fusion
+[0.161s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/ament_index/resource_index/parent_prefix_path/global_fusion
+[0.161s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/global_fusion/environment/ament_prefix_path.sh
+[0.164s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/global_fusion/environment/ament_prefix_path.dsv
+[0.164s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/global_fusion/environment/path.sh
+[0.166s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/global_fusion/environment/path.dsv
+[0.166s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/global_fusion/local_setup.bash
+[0.167s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/global_fusion/local_setup.sh
+[0.167s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/global_fusion/local_setup.zsh
+[0.168s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/global_fusion/local_setup.dsv
+[0.168s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/global_fusion/package.dsv
+[0.184s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/ament_index/resource_index/packages/global_fusion
+[0.184s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/global_fusion/cmake/global_fusionConfig.cmake
+[0.185s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/global_fusion/cmake/global_fusionConfig-version.cmake
+[0.185s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/global_fusion/package.xml
+[0.240s] Invoked command in '/home/hanks/ego_planner_ros_jazzy/build/global_fusion' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hanks/ego_planner_ros_jazzy/build/global_fusion

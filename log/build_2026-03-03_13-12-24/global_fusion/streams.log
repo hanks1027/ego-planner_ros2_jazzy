@@ -1,0 +1,135 @@
+[0.020s] Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/global_fusion': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/global_fusion -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hanks/ego_planner_ros_jazzy/install/global_fusion
+[0.059s] -- The C compiler identification is GNU 13.3.0
+[0.116s] -- The CXX compiler identification is GNU 13.3.0
+[0.134s] -- Detecting C compiler ABI info
+[0.218s] -- Detecting C compiler ABI info - done
+[0.230s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.230s] -- Detecting C compile features
+[0.230s] -- Detecting C compile features - done
+[0.238s] -- Detecting CXX compiler ABI info
+[0.324s] -- Detecting CXX compiler ABI info - done
+[0.333s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.333s] -- Detecting CXX compile features
+[0.333s] -- Detecting CXX compile features - done
+[0.337s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.470s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.575s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.634s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.697s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.713s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.727s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.744s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.816s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.820s] -- Found rmw_cyclonedds_cpp: 2.2.3 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)
+[0.849s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.912s] -- Found rclpy: 7.1.9 (/opt/ros/jazzy/share/rclpy/cmake)
+[0.915s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.927s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[0.964s] -- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[0.990s] -- Found visualization_msgs: 5.3.6 (/opt/ros/jazzy/share/visualization_msgs/cmake)
+[1.018s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.085s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.085s] -- Found Threads: TRUE  
+[1.304s] -- Found OpenMP_C: -fopenmp (found version "4.5") 
+[1.304s] -- Found OpenMP: TRUE (found version "4.5") found components: C 
+[1.305s] -- SuiteSparse_config version: 7.6.1
+[1.305s] -- SuiteSparse_config include: /usr/include/suitesparse
+[1.305s] -- SuiteSparse_config library: /usr/lib/x86_64-linux-gnu/libsuitesparseconfig.so.7.6.1
+[1.305s] -- SuiteSparse_config static:  /usr/lib/x86_64-linux-gnu/libsuitesparseconfig.a
+[1.306s] -- CXSparse version: 4.3.1
+[1.306s] -- CXSparse include: /usr/include/suitesparse
+[1.306s] -- CXSparse library: /usr/lib/x86_64-linux-gnu/libcxsparse.so.4.3.1
+[1.306s] -- CXSparse static:  /usr/lib/x86_64-linux-gnu/libcxsparse.a
+[1.316s] -- Found required Ceres dependency: Eigen version 3.4.0 in /usr/share/eigen3/cmake
+[1.336s] -- Found required Ceres dependency: glog
+[1.337s] -- Found required Ceres dependency: gflags
+[1.337s] -- Found Ceres version: 2.1.0 installed in: /usr/local with components: [EigenSparse, SparseLinearAlgebraLibrary, LAPACK, CXSparse, SchurSpecializations, Multithreading]
+[1.340s] [0mCMake Deprecation Warning at ThirdParty/GeographicLib/CMakeLists.txt:19 (cmake_minimum_required):
+[1.340s]   Compatibility with CMake < 3.5 will be removed from a future version of
+[1.340s]   CMake.
+[1.340s] 
+[1.340s]   Update the VERSION argument <min> value or use a ...<max> suffix to tell
+[1.340s]   CMake that the project does not need compatibility with older versions.
+[1.341s] 
+[1.341s] [0m
+[1.455s] -- Configuring done (1.4s)
+[1.473s] -- Generating done (0.0s)
+[1.477s] -- Build files have been written to: /home/hanks/ego_planner_ros_jazzy/build/global_fusion
+[1.486s] Invoked command in '/home/hanks/ego_planner_ros_jazzy/build/global_fusion' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/global_fusion -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hanks/ego_planner_ros_jazzy/install/global_fusion
+[1.487s] Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/global_fusion': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hanks/ego_planner_ros_jazzy/build/global_fusion -- -j16 -l16
+[1.607s] [ 14%] [32mBuilding CXX object ThirdParty/GeographicLib/CMakeFiles/libGeographiccc.dir/src/LocalCartesian.cpp.o[0m
+[1.607s] [ 28%] [32mBuilding CXX object ThirdParty/GeographicLib/CMakeFiles/libGeographiccc.dir/src/Math.cpp.o[0m
+[1.607s] [ 42%] [32mBuilding CXX object ThirdParty/GeographicLib/CMakeFiles/libGeographiccc.dir/src/Geocentric.cpp.o[0m
+[2.281s] [ 57%] [32m[1mLinking CXX static library liblibGeographiccc.a[0m
+[2.382s] [ 57%] Built target libGeographiccc
+[2.441s] [ 71%] [32mBuilding CXX object CMakeFiles/global_fusion_node.dir/src/globalOptNode.cpp.o[0m
+[2.450s] [ 85%] [32mBuilding CXX object CMakeFiles/global_fusion_node.dir/src/globalOpt.cpp.o[0m
+[11.310s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/global_fusion/src/globalOptNode.cpp:[m[K In function ‘[01m[Kvoid[01;32m[K vio_callback[m[K(nav_msgs::msg::Odometry_<std::allocator<void> >::SharedPtr)[m[K’:
+[11.310s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/global_fusion/src/globalOptNode.cpp:99:47:[m[K [01;35m[Kwarning: [m[K‘[01m[Ksensor_msgs::msg::NavSatFix_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[11.310s]    99 |         sensor_msgs::msg::NavSatFix::ConstPtr [01;35m[KGPS_msg[m[K = gpsQueue.front();
+[11.310s]       |                                               [01;35m[K^~~~~~~[m[K
+[11.310s] In file included from [01m[K/opt/ros/jazzy/include/sensor_msgs/sensor_msgs/msg/nav_sat_fix.hpp:7[m[K,
+[11.310s]                  from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/global_fusion/src/globalOpt.h:28[m[K,
+[11.310s]                  from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/global_fusion/src/globalOptNode.cpp:13[m[K:
+[11.311s] [01m[K/opt/ros/jazzy/include/sensor_msgs/sensor_msgs/msg/detail/nav_sat_fix__struct.hpp:189:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[11.311s]   189 |     [01;36m[KConstPtr[m[K;
+[11.311s]       |     [01;36m[K^~~~~~~~[m[K
+[11.406s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/global_fusion/src/globalOptNode.cpp:[m[K In function ‘[01m[Kint[01;32m[K main[m[K(int, char**)[m[K’:
+[11.407s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/global_fusion/src/globalOptNode.cpp:177:10:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kqos_profile[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+[11.407s]   177 |     auto [01;35m[Kqos_profile[m[K = rclcpp::QoS(rclcpp::KeepLast(100));
+[11.407s]       |          [01;35m[K^~~~~~~~~~~[m[K
+[11.746s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/global_fusion/src/globalOpt.cpp:[m[K In member function ‘[01m[Kvoid GlobalOptimization::[01;32m[Koptimize[m[K()[m[K’:
+[11.746s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/global_fusion/src/globalOpt.cpp:117:43:[m[K [01;35m[Kwarning: [m[K‘[01m[KLocalParameterization[m[K’ is deprecated: LocalParameterizations will be removed from the Ceres Solver API in version 2.2.0. Use Manifolds instead. [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[11.746s]   117 |             ceres::LocalParameterization* [01;35m[Klocal_parameterization[m[K = new ceres::QuaternionParameterization();
+[11.746s]       |                                           [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[11.747s] In file included from [01m[K/usr/local/include/ceres/autodiff_local_parameterization.h:39[m[K,
+[11.747s]                  from [01m[K/usr/local/include/ceres/ceres.h:39[m[K,
+[11.750s]                  from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/global_fusion/src/globalOpt.h:20[m[K,
+[11.750s]                  from [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/global_fusion/src/globalOpt.cpp:12[m[K:
+[11.750s] [01m[K/usr/local/include/ceres/local_parameterization.h:121:18:[m[K [01;36m[Knote: [m[Kdeclared here
+[11.750s]   121 |     CERES_EXPORT [01;36m[KLocalParameterization[m[K {
+[11.750s]       |                  [01;36m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[11.751s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/global_fusion/src/globalOpt.cpp:117:79:[m[K [01;35m[Kwarning: [m[K‘[01m[KQuaternionParameterization[m[K’ is deprecated: Use QuaternionManifold instead. [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[11.751s]   117 |             ceres::LocalParameterization* local_parameterization = new ceres::[01;35m[KQuaternionParameterization[m[K();
+[11.751s]       |                                                                               [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[11.751s] [01m[K/usr/local/include/ceres/local_parameterization.h:211:18:[m[K [01;36m[Knote: [m[Kdeclared here
+[11.751s]   211 |     CERES_EXPORT [01;36m[KQuaternionParameterization[m[K : public LocalParameterization {
+[11.751s]       |                  [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[11.751s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/global_fusion/src/globalOpt.cpp:123:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids variable length array ‘[01m[Kt_array[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvla-Wvla]8;;[m[K]
+[11.751s]   123 |             double [01;35m[Kt_array[m[K[length][3];
+[11.751s]       |                    [01;35m[K^~~~~~~[m[K
+[11.752s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/global_fusion/src/globalOpt.cpp:124:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids variable length array ‘[01m[Kq_array[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvla-Wvla]8;;[m[K]
+[11.752s]   124 |             double [01;35m[Kq_array[m[K[length][4];
+[11.752s]       |                    [01;35m[K^~~~~~~[m[K
+[11.752s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/realflight_modules/VINS-Fusion-ROS2/global_fusion/src/globalOpt.cpp:136:42:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid ceres::Problem::[01;32m[KAddParameterBlock[m[K(double*, int, ceres::LocalParameterization*)[m[K’ is deprecated: LocalParameterizations are deprecated. Use the version with Manifolds instead. [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[11.752s]   136 |                 [01;35m[Kproblem.AddParameterBlock(q_array[i], 4, local_parameterization)[m[K;
+[11.752s]       |                 [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[11.752s] In file included from [01m[K/usr/local/include/ceres/ceres.h:66[m[K:
+[11.752s] [01m[K/usr/local/include/ceres/problem.h:302:8:[m[K [01;36m[Knote: [m[Kdeclared here
+[11.752s]   302 |   void [01;36m[KAddParameterBlock[m[K(double* values,
+[11.752s]       |        [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[38.157s] [100%] [32m[1mLinking CXX executable global_fusion_node[0m
+[38.702s] [100%] Built target global_fusion_node
+[38.732s] Invoked command in '/home/hanks/ego_planner_ros_jazzy/build/global_fusion' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hanks/ego_planner_ros_jazzy/build/global_fusion -- -j16 -l16
+[38.734s] Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/global_fusion': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hanks/ego_planner_ros_jazzy/build/global_fusion
+[38.743s] -- Install configuration: "Release"
+[38.744s] -- Execute custom install script
+[38.744s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/lib/global_fusion/global_fusion_node
+[38.755s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/bin/global_fusion_node
+[38.765s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/lib/global_fusion/global_fusion_node
+[38.766s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/ament_index/resource_index/package_run_dependencies/global_fusion
+[38.776s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/ament_index/resource_index/parent_prefix_path/global_fusion
+[38.787s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/global_fusion/environment/ament_prefix_path.sh
+[38.798s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/global_fusion/environment/ament_prefix_path.dsv
+[38.809s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/global_fusion/environment/path.sh
+[38.820s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/global_fusion/environment/path.dsv
+[38.831s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/global_fusion/local_setup.bash
+[38.843s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/global_fusion/local_setup.sh
+[38.854s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/global_fusion/local_setup.zsh
+[38.865s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/global_fusion/local_setup.dsv
+[38.876s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/global_fusion/package.dsv
+[38.887s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/ament_index/resource_index/packages/global_fusion
+[38.898s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/global_fusion/cmake/global_fusionConfig.cmake
+[38.909s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/global_fusion/cmake/global_fusionConfig-version.cmake
+[38.920s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/global_fusion/share/global_fusion/package.xml
+[38.935s] Invoked command in '/home/hanks/ego_planner_ros_jazzy/build/global_fusion' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hanks/ego_planner_ros_jazzy/build/global_fusion

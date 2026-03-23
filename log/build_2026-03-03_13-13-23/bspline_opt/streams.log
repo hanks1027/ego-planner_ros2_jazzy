@@ -1,0 +1,179 @@
+[0.015s] Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/bspline_opt': AMENT_PREFIX_PATH=/home/hanks/ego_planner_ros_jazzy/install/path_searching:/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so:/home/hanks/ego_planner_ros_jazzy/install/plan_env:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hanks/ego_planner_ros_jazzy/install/path_searching:/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so:/home/hanks/ego_planner_ros_jazzy/install/plan_env:/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs:/home/hanks/octomap_rviz_plugins_ws/install/octomap_rviz_plugins:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/hanks/ego_planner_ros_jazzy/install/path_searching/lib:/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib:/home/hanks/ego_planner_ros_jazzy/install/plan_env/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hanks/ego_planner_ros_jazzy/install/bspline_opt
+[0.065s] -- The C compiler identification is GNU 13.3.0
+[0.108s] -- The CXX compiler identification is GNU 13.3.0
+[0.124s] -- Detecting C compiler ABI info
+[0.200s] -- Detecting C compiler ABI info - done
+[0.209s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.209s] -- Detecting C compile features
+[0.209s] -- Detecting C compile features - done
+[0.218s] -- Detecting CXX compiler ABI info
+[0.303s] -- Detecting CXX compiler ABI info - done
+[0.314s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.314s] -- Detecting CXX compile features
+[0.315s] -- Detecting CXX compile features - done
+[0.317s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.441s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.510s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.551s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.595s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.609s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.625s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.642s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.714s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.717s] -- Found rmw_cyclonedds_cpp: 2.2.3 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)
+[0.744s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.806s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.818s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[0.831s] -- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[0.855s] -- Found visualization_msgs: 5.3.6 (/opt/ros/jazzy/share/visualization_msgs/cmake)
+[0.902s] -- Found pcl_conversions: 2.6.2 (/opt/ros/jazzy/share/pcl_conversions/cmake)
+[0.970s] [33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/pcl/Modules/FindFLANN.cmake:45 (find_package):
+[0.970s]   Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT
+[0.970s]   variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the
+[0.970s]   cmake_policy command to set the policy and suppress this warning.
+[0.970s] 
+[0.970s]   CMake variable FLANN_ROOT is set to:
+[0.970s] 
+[0.970s]     /usr
+[0.970s] 
+[0.970s]   For compatibility, find_package is ignoring the variable, but code in a
+[0.970s]   .cmake module might still use it.
+[0.970s] Call Stack (most recent call first):
+[0.970s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:261 (find_package)
+[0.971s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:306 (find_flann)
+[0.971s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:570 (find_external_library)
+[0.971s]   /opt/ros/jazzy/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[0.971s]   /opt/ros/jazzy/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)
+[0.971s]   CMakeLists.txt:17 (find_package)
+[0.971s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.971s] [0m
+[0.971s] -- Found flann version 1.9.2
+[1.219s] -- Found OpenMP_CXX: -fopenmp (found version "4.5") 
+[1.219s] -- Found OpenMP: TRUE (found version "4.5") found components: CXX 
+[2.288s] -- Checking for module 'libusb-1.0'
+[2.303s] --   Found libusb-1.0, version 1.0.27
+[2.336s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[2.336s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.388s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[2.390s] -- Found Pcap: /usr/lib/x86_64-linux-gnu/libpcap.so  
+[2.400s] -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.3")  
+[2.414s] -- Found PNG: /usr/lib/x86_64-linux-gnu/libpng.so (found version "1.6.43") 
+[2.736s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.742s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[3.071s] -- Found Qhull version 8.0.2
+[3.393s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[3.744s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[3.745s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[3.746s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[3.747s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[3.748s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[3.749s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[3.749s] -- Found PCL_2D: /usr/include/pcl-1.14  
+[3.750s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.14  
+[3.751s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[3.752s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[3.753s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[3.754s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[3.755s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[3.756s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[3.757s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[3.758s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[3.759s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[3.760s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[3.761s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[3.762s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[3.763s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.14  
+[3.763s] -- Found PCL_MODELER: /usr/include/pcl-1.14  
+[3.763s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.14  
+[3.764s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[3.765s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[3.770s] -- Found pcl_ros: 2.6.2 (/opt/ros/jazzy/share/pcl_ros/cmake)
+[3.927s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[3.929s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[3.929s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[3.933s] -- Found plan_env: 0.0.0 (/home/hanks/ego_planner_ros_jazzy/install/plan_env/share/plan_env/cmake)
+[3.967s] -- Found path_searching: 0.0.0 (/home/hanks/ego_planner_ros_jazzy/install/path_searching/share/path_searching/cmake)
+[3.977s] -- Found traj_utils_so: 0.0.0 (/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/share/traj_utils_so/cmake)
+[4.339s] -- Configuring done (4.3s)
+[4.685s] -- Generating done (0.2s)
+[4.700s] -- Build files have been written to: /home/hanks/ego_planner_ros_jazzy/build/bspline_opt
+[4.722s] Invoked command in '/home/hanks/ego_planner_ros_jazzy/build/bspline_opt' returned '0': AMENT_PREFIX_PATH=/home/hanks/ego_planner_ros_jazzy/install/path_searching:/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so:/home/hanks/ego_planner_ros_jazzy/install/plan_env:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hanks/ego_planner_ros_jazzy/install/path_searching:/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so:/home/hanks/ego_planner_ros_jazzy/install/plan_env:/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs:/home/hanks/octomap_rviz_plugins_ws/install/octomap_rviz_plugins:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/hanks/ego_planner_ros_jazzy/install/path_searching/lib:/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib:/home/hanks/ego_planner_ros_jazzy/install/plan_env/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hanks/ego_planner_ros_jazzy/install/bspline_opt
+[4.724s] Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/bspline_opt': AMENT_PREFIX_PATH=/home/hanks/ego_planner_ros_jazzy/install/path_searching:/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so:/home/hanks/ego_planner_ros_jazzy/install/plan_env:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hanks/ego_planner_ros_jazzy/install/path_searching:/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so:/home/hanks/ego_planner_ros_jazzy/install/plan_env:/home/hanks/ego_planner_ros_jazzy/install/quadrotor_msgs:/home/hanks/octomap_rviz_plugins_ws/install/octomap_rviz_plugins:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/hanks/ego_planner_ros_jazzy/install/path_searching/lib:/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib:/home/hanks/ego_planner_ros_jazzy/install/plan_env/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/hanks/ego_planner_ros_jazzy/build/bspline_opt -- -j16 -l16
+[4.797s] [ 66%] [32mBuilding CXX object CMakeFiles/bspline_opt.dir/src/uniform_bspline.cpp.o[0m
+[4.797s] [ 66%] [32mBuilding CXX object CMakeFiles/bspline_opt.dir/src/bspline_optimizer.cpp.o[0m
+[8.575s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/include/bspline_opt/bspline_optimizer.h:10[m[K,
+[8.575s]                  from [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/src/bspline_optimizer.cpp:1[m[K:
+[8.576s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/include/bspline_opt/lbfgs.hpp:[m[K In function ‘[01m[Kint lbfgs::[01;32m[Kline_search_morethuente[m[K(int, double*, double*, double*, double*, double*, const double*, const double*, const double*, const double*, callback_data_t*, const lbfgs_parameter_t*)[m[K’:
+[8.576s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/include/bspline_opt/lbfgs.hpp:723:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgp[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[8.576s]   723 |                                        [01;35m[Kconst double *gp[m[K,
+[8.576s]       |                                        [01;35m[K~~~~~~~~~~~~~~^~[m[K
+[8.579s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/plan_container.hpp:9[m[K,
+[8.579s]                  from [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/include/bspline_opt/bspline_optimizer.h:11[m[K:
+[8.579s] [01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kvoid PolynomialTraj::[01;32m[Kinit[m[K()[m[K’:
+[8.579s] [01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:47:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double, std::allocator<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[8.579s]    47 |     for (int i = 0; [01;35m[Ki < times.size()[m[K; ++i)
+[8.579s]       |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[8.582s] [01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kdouble PolynomialTraj::[01;32m[KgetLength[m[K()[m[K’:
+[8.583s] [01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:186:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<double, 3, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[8.583s]   186 |     for (int i = 1; [01;35m[Ki < traj_vec3d.size()[m[K; ++i)
+[8.583s]       |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~[m[K
+[8.583s] [01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kdouble PolynomialTraj::[01;32m[KgetAccCost[m[K()[m[K’:
+[8.583s] [01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:206:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double, std::allocator<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[8.583s]   206 |     for (int s = 0; [01;35m[Ks < times.size()[m[K; ++s)
+[8.583s]       |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[8.583s] [01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kdouble PolynomialTraj::[01;32m[KgetJerk[m[K()[m[K’:
+[8.583s] [01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:221:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double, std::allocator<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[8.583s]   221 |     for (int s = 0; [01;35m[Ks < times.size()[m[K; ++s)
+[8.583s]       |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[8.603s] [01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kvoid PolynomialTraj::[01;32m[KgetMeanAndMaxVel[m[K(double&, double&)[m[K’:
+[8.604s] [01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:254:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double, std::allocator<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[8.604s]   254 |     for (int s = 0; [01;35m[Ks < times.size()[m[K; ++s)
+[8.604s]       |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[8.604s] [01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:[m[K In member function ‘[01m[Kvoid PolynomialTraj::[01;32m[KgetMeanAndMaxAcc[m[K(double&, double&)[m[K’:
+[8.604s] [01m[K/home/hanks/ego_planner_ros_jazzy/install/traj_utils_so/include/traj_utils/polynomial_traj.h:293:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double, std::allocator<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[8.604s]   293 |     for (int s = 0; [01;35m[Ks < times.size()[m[K; ++s)
+[8.605s]       |                     [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[8.621s] In file included from [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/src/bspline_optimizer.cpp:2[m[K:
+[8.621s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/include/bspline_opt/gradient_descent_optimizer.h:[m[K At global scope:
+[8.621s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/include/bspline_opt/gradient_descent_optimizer.h:14:34:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[8.621s]    14 |   EIGEN_MAKE_ALIGNED_OPERATOR_NEW[01;35m[K;[m[K
+[8.621s]       |                                  [01;35m[K^[m[K
+[8.621s]       |                                  [31m[K-[m[K
+[8.754s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/src/bspline_optimizer.cpp:[m[K In static member function ‘[01m[Kstatic int ego_planner::BsplineOptimizer::[01;32m[KearlyExit[m[K(void*, const double*, const double*, double, double, double, double, int, int, int)[m[K’:
+[8.754s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/src/bspline_optimizer.cpp:773:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kx[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[8.754s]   773 |   int BsplineOptimizer::earlyExit(void *func_data, [01;35m[Kconst double *x[m[K, const double *g, const double fx, const double xnorm, const double gnorm, const double step, int n, int k, int ls)
+[8.754s]       |                                                    [01;35m[K~~~~~~~~~~~~~~^[m[K
+[8.754s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/src/bspline_optimizer.cpp:773:83:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[8.754s]   773 |   int BsplineOptimizer::earlyExit(void *func_data, const double *x, [01;35m[Kconst double *g[m[K, const double fx, const double xnorm, const double gnorm, const double step, int n, int k, int ls)
+[8.754s]       |                                                                     [01;35m[K~~~~~~~~~~~~~~^[m[K
+[8.755s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/src/bspline_optimizer.cpp:773:99:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kfx[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[8.755s]   773 |   int BsplineOptimizer::earlyExit(void *func_data, const double *x, const double *g, [01;35m[Kconst double fx[m[K, const double xnorm, const double gnorm, const double step, int n, int k, int ls)
+[8.755s]       |                                                                                      [01;35m[K~~~~~~~~~~~~~^~[m[K
+[8.755s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/src/bspline_optimizer.cpp:773:116:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kxnorm[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[8.755s]   773 |   int BsplineOptimizer::earlyExit(void *func_data, const double *x, const double *g, const double fx, [01;35m[Kconst double xnorm[m[K, const double gnorm, const double step, int n, int k, int ls)
+[8.755s]       |                                                                                                       [01;35m[K~~~~~~~~~~~~~^~~~~[m[K
+[8.755s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/src/bspline_optimizer.cpp:773:136:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgnorm[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[8.755s]   773 |   int BsplineOptimizer::earlyExit(void *func_data, const double *x, const double *g, const double fx, const double xnorm, [01;35m[Kconst double gnorm[m[K, const double step, int n, int k, int ls)
+[8.755s]       |                                                                                                                           [01;35m[K~~~~~~~~~~~~~^~~~~[m[K
+[8.755s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/src/bspline_optimizer.cpp:773:156:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kstep[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[8.755s]   773 |   int BsplineOptimizer::earlyExit(void *func_data, const double *x, const double *g, const double fx, const double xnorm, const double gnorm, [01;35m[Kconst double step[m[K, int n, int k, int ls)
+[8.755s]       |                                                                                                                                               [01;35m[K~~~~~~~~~~~~~^~~~[m[K
+[8.755s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/src/bspline_optimizer.cpp:773:166:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kn[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[8.755s]   773 |   int BsplineOptimizer::earlyExit(void *func_data, const double *x, const double *g, const double fx, const double xnorm, const double gnorm, const double step, [01;35m[Kint n[m[K, int k, int ls)
+[8.755s]       |                                                                                                                                                                  [01;35m[K~~~~^[m[K
+[8.755s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/src/bspline_optimizer.cpp:773:173:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kk[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[8.755s]   773 |   int BsplineOptimizer::earlyExit(void *func_data, const double *x, const double *g, const double fx, const double xnorm, const double gnorm, const double step, int n, [01;35m[Kint k[m[K, int ls)
+[8.755s]       |                                                                                                                                                                         [01;35m[K~~~~^[m[K
+[8.755s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/src/bspline_optimizer.cpp:773:180:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kls[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[8.755s]   773 |   int BsplineOptimizer::earlyExit(void *func_data, const double *x, const double *g, const double fx, const double xnorm, const double gnorm, const double step, int n, int k, [01;35m[Kint ls[m[K)
+[8.755s]       |                                                                                                                                                                                [01;35m[K~~~~^~[m[K
+[8.912s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/src/bspline_optimizer.cpp:[m[K In member function ‘[01m[Kbool ego_planner::BsplineOptimizer::[01;32m[Krebound_optimize[m[K(double&)[m[K’:
+[8.912s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/src/bspline_optimizer.cpp:1490:14:[m[K [01;35m[Kwarning: [m[KISO C++ forbids variable length array ‘[01m[Kq[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvla-Wvla]8;;[m[K]
+[8.912s]  1490 |       double [01;35m[Kq[m[K[variable_num_];
+[8.912s]       |              [01;35m[K^[m[K
+[8.920s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/src/bspline_optimizer.cpp:[m[K In member function ‘[01m[Kbool ego_planner::BsplineOptimizer::[01;32m[Krefine_optimize[m[K()[m[K’:
+[8.920s] [01m[K/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/src/bspline_optimizer.cpp:1645:12:[m[K [01;35m[Kwarning: [m[KISO C++ forbids variable length array ‘[01m[Kq[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvla-Wvla]8;;[m[K]
+[8.920s]  1645 |     double [01;35m[Kq[m[K[variable_num_];
+[8.920s]       |            [01;35m[K^[m[K
+[13.889s] [100%] [32m[1mLinking CXX shared library libbspline_opt.so[0m
+[19.611s] [100%] Built target bspline_opt

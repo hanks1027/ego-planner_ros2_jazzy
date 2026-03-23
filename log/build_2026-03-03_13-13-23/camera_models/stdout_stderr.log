@@ -1,0 +1,45 @@
+[ 48%] Built target camera_models
+[100%] Built target Calibrations
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/share/camera_models/environment/library_path.sh
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/share/camera_models/environment/library_path.dsv
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/lib/camera_models/Calibrations
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/bin/Calibrations
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/lib/libcamera_models.a
+-- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/camera_models/lib/camera_models/Calibrations
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/include//camodocal/calib/CameraCalibration.h
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/include//camodocal/camera_models/Camera.h
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/include//camodocal/camera_models/CameraFactory.h
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/include//camodocal/camera_models/CataCamera.h
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/include//camodocal/camera_models/CostFunctionFactory.h
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/include//camodocal/camera_models/EquidistantCamera.h
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/include//camodocal/camera_models/PinholeCamera.h
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/include//camodocal/camera_models/PinholeFullCamera.h
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/include//camodocal/camera_models/ScaramuzzaCamera.h
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/include//camodocal/chessboard/Chessboard.h
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/include//camodocal/chessboard/ChessboardCorner.h
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/include//camodocal/chessboard/ChessboardQuad.h
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/include//camodocal/chessboard/Spline.h
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/include//camodocal/gpl/EigenQuaternionParameterization.h
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/include//camodocal/gpl/EigenUtils.h
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/include//camodocal/gpl/gpl.h
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/include//camodocal/sparse_graph/Transform.h
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/share/ament_index/resource_index/package_run_dependencies/camera_models
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/share/ament_index/resource_index/parent_prefix_path/camera_models
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/share/camera_models/environment/ament_prefix_path.sh
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/share/camera_models/environment/ament_prefix_path.dsv
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/share/camera_models/environment/path.sh
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/share/camera_models/environment/path.dsv
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/share/camera_models/local_setup.bash
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/share/camera_models/local_setup.sh
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/share/camera_models/local_setup.zsh
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/share/camera_models/local_setup.dsv
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/share/camera_models/package.dsv
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/share/ament_index/resource_index/packages/camera_models
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/share/camera_models/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/share/camera_models/cmake/ament_cmake_export_libraries-extras.cmake
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/share/camera_models/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/share/camera_models/cmake/camera_modelsConfig.cmake
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/share/camera_models/cmake/camera_modelsConfig-version.cmake
+-- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/camera_models/share/camera_models/package.xml

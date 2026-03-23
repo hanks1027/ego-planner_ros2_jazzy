@@ -1,0 +1,1 @@
+/home/hanks/ego_planner_ros_jazzy/build/map_generator/ament_cmake_environment_hooks/local_setup.sh

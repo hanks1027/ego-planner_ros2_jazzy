@@ -1,0 +1,23 @@
+[0.021s] Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/new': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hanks/ego_planner_ros_jazzy/build/new -- -j16 -l16
+[0.077s] [100%] Built target testpub
+[0.088s] Invoked command in '/home/hanks/ego_planner_ros_jazzy/build/new' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hanks/ego_planner_ros_jazzy/build/new -- -j16 -l16
+[0.089s] Invoking command in '/home/hanks/ego_planner_ros_jazzy/build/new': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hanks/ego_planner_ros_jazzy/build/new
+[0.098s] -- Install configuration: ""
+[0.098s] -- Execute custom install script
+[0.099s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/new/lib/new/testpub
+[0.099s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/new/share/ament_index/resource_index/package_run_dependencies/new
+[0.099s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/new/share/ament_index/resource_index/parent_prefix_path/new
+[0.099s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/new/share/new/environment/ament_prefix_path.sh
+[0.099s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/new/share/new/environment/ament_prefix_path.dsv
+[0.099s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/new/share/new/environment/path.sh
+[0.099s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/new/share/new/environment/path.dsv
+[0.101s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/new/share/new/local_setup.bash
+[0.101s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/new/share/new/local_setup.sh
+[0.101s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/new/share/new/local_setup.zsh
+[0.101s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/new/share/new/local_setup.dsv
+[0.101s] -- Symlinking: /home/hanks/ego_planner_ros_jazzy/install/new/share/new/package.dsv
+[0.110s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/new/share/ament_index/resource_index/packages/new
+[0.110s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/new/share/new/cmake/newConfig.cmake
+[0.110s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/new/share/new/cmake/newConfig-version.cmake
+[0.111s] -- Up-to-date symlink: /home/hanks/ego_planner_ros_jazzy/install/new/share/new/package.xml
+[0.137s] Invoked command in '/home/hanks/ego_planner_ros_jazzy/build/new' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hanks/ego_planner_ros_jazzy/build/new

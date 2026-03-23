@@ -1,0 +1,1 @@
+/home/hanks/ego_planner_ros_jazzy/build/new/ament_cmake_core/newConfig-version.cmake
