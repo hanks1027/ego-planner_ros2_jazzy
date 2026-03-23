@@ -1,4 +1,0 @@
-gmake[2]: *** 没有规则可制作目标“/home/hanks/ego_planner_ros_jazzy/install/pose_utils/lib/pose_utils/libpose_utils.so”，由“odom_visualization” 需求。 停止。
-gmake[2]: *** 正在等待未完成的任务....
-gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/odom_visualization.dir/all] 错误 2
-gmake: *** [Makefile:146：all] 错误 2

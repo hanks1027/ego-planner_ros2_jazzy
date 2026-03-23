@@ -1,1 +1,0 @@
-/home/hanks/ego_planner_ros_jazzy/build/traj_utils_so/rosidl_cmake/rosidl_cmake-extras.cmake

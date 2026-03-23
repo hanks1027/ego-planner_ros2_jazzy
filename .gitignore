@@ -1,0 +1,31 @@
+# ROS 编译产物（核心忽略项）
+build/
+devel/
+install/
+log/
+build_isolated/
+devel_isolated/
+install_isolated/
+
+# 编辑器缓存
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 二进制/临时文件
+*.a
+*.o
+*.bin
+*.so
+*.lib
+*.dll
+*.tmp
+*.bak
+
+# 系统/日志文件
+*.log
+*.pid
+

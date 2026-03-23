@@ -1,1 +1,0 @@
-/home/hanks/ego_planner_ros_jazzy/build/traj_utils_so/ament_cmake_core/traj_utils_soConfig-version.cmake

@@ -1,1 +1,0 @@
-/home/hanks/ego_planner_ros_jazzy/build/bspline_opt/ament_cmake_core/bspline_optConfig.cmake

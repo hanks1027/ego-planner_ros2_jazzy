@@ -1,1 +1,0 @@
-/home/hanks/ego_planner_ros_jazzy/src/planner/traj_utils_z/msg/Bspline.msg

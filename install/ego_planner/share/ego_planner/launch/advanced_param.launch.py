@@ -1,1 +1,0 @@
-/home/hanks/ego_planner_ros_jazzy/src/planner/plan_manage/launch/advanced_param.launch.py

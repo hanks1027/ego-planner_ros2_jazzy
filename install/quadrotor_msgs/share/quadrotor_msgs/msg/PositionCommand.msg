@@ -1,1 +1,0 @@
-/home/hanks/ego_planner_ros_jazzy/src/uav_simulator/Utils/quadrotor_msgs/msg/PositionCommand.msg

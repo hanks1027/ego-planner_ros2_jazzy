@@ -1,1 +1,0 @@
-/home/hanks/ego_planner_ros_jazzy/build/traj_utils_so/rosidl_typesupport_fastrtps_cpp/traj_utils_so/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h

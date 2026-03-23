@@ -1,1 +1,0 @@
-/home/hanks/ego_planner_ros_jazzy/build/traj_utils_so/rosidl_generator_cpp/traj_utils_so/msg/detail/bspline__traits.hpp

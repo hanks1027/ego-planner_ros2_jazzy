@@ -1,1 +1,0 @@
-/home/hanks/ego_planner_ros_jazzy/src/planner/bspline_opt/include/bspline_opt/bspline_optimizer.h
