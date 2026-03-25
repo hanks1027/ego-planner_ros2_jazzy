@@ -11,13 +11,13 @@ void GridMap::initMap(std::shared_ptr<rclcpp::Node> &nh)
 
   /* get parameter */
   double x_size, y_size, z_size;
-  node_->declare_parameter<double>("grid_map/resolution",-1.0);
+  node_->declare_parameter<double>("grid_map/resolution",0.2);
   node_->declare_parameter<double>("grid_map/map_size_x",-1.0);
   node_->declare_parameter<double>("grid_map/map_size_y",-1.0);
   node_->declare_parameter<double>("grid_map/map_size_z",-1.0);
-  node_->declare_parameter<double>("grid_map/local_update_range_x",-1.0);
-  node_->declare_parameter<double>("grid_map/local_update_range_y",-1.0);
-  node_->declare_parameter<double>("grid_map/local_update_range_z",-1.0);
+  node_->declare_parameter<double>("grid_map/local_update_range_x",4.5);
+  node_->declare_parameter<double>("grid_map/local_update_range_y",4.5);
+  node_->declare_parameter<double>("grid_map/local_update_range_z",3.0);
   node_->declare_parameter<double>("grid_map/obstacles_inflation",-1.0);
   node_->declare_parameter<double>("grid_map/fx",-1.0);
   node_->declare_parameter<double>("grid_map/fy",-1.0);
@@ -29,7 +29,7 @@ void GridMap::initMap(std::shared_ptr<rclcpp::Node> &nh)
   node_->declare_parameter<double>("grid_map/depth_filter_mindist",-1.0);
   node_->declare_parameter<int>("grid_map/depth_filter_margin",-1);
   node_->declare_parameter<double>("grid_map/k_depth_scaling_factor",-1.0);
-  node_->declare_parameter<int>("grid_map/skip_pixel",-1);
+  node_->declare_parameter<int>("grid_map/skip_pixel",5);
   node_->declare_parameter<double>("grid_map/p_hit",0.70);
   node_->declare_parameter<double>("grid_map/p_miss",0.35);
   node_->declare_parameter<double>("grid_map/p_min",0.12);
@@ -173,7 +173,8 @@ void GridMap::initMap(std::shared_ptr<rclcpp::Node> &nh)
       0.0, 0.0, 0.0, 1.0;
 
   /* init callback */
-
+  auto qos = rclcpp::SensorDataQoS();
+  qos.keep_last(1); // 只留最新一帧，解决堆积导致的频率下降
   // depth_sub_.reset(new message_filters::Subscriber<sensor_msgs::msg::Image>(node_, "grid_map/depth"));
   depth_sub_.subscribe(node_.get(), "grid_map/depth");
 
@@ -210,7 +211,7 @@ void GridMap::initMap(std::shared_ptr<rclcpp::Node> &nh)
   occ_timer_ = node_->create_wall_timer(std::chrono::milliseconds(50), 
       std::bind(&GridMap::updateOccupancyCallback, this));
 
-  vis_timer_ = node_->create_wall_timer(std::chrono::milliseconds(110), 
+  vis_timer_ = node_->create_wall_timer(std::chrono::milliseconds(100), 
       std::bind(&GridMap::visCallback, this));
 
   map_pub_ = node_->create_publisher<sensor_msgs::msg::PointCloud2>("grid_map/occupancy", 10);
@@ -1073,7 +1074,7 @@ void GridMap::extrinsicCallback(const nav_msgs::msg::Odometry::SharedPtr odom)
 void GridMap::depthOdomCallback(const sensor_msgs::msg::Image::ConstSharedPtr& img,
                                 const nav_msgs::msg::Odometry::ConstSharedPtr& odom)
 {
-  
+  RCLCPP_INFO_THROTTLE(node_->get_logger(), *node_->get_clock(), 1000, "Depth-Odom Sync Success!");
   /* get pose */
   Eigen::Quaterniond body_q = Eigen::Quaterniond(odom->pose.pose.orientation.w,
                                                  odom->pose.pose.orientation.x,

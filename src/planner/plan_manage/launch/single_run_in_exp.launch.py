@@ -51,7 +51,22 @@ def generate_launch_description():
         DeclareLaunchArgument('point4_z', default_value='0.0'),
     ]
 
-    # --- 2. 静态 TF 发布 (解决 Rviz 坐标报错) ---
+    # --- 1. 补全 odom_visualization 节点 (解决 TF 断裂问题的关键) ---
+    odom_visual_node = Node(
+        package='odom_visualization',
+        executable='odom_visualization',
+        name='odom_visualization',
+        parameters=[{
+            'fixed_frame': 'world',      # 父系
+            'target_frame': 'base_link'  # 子系，必须对应 VINS 修改后的 ID
+        }],
+        remappings=[
+            ('/odom', odometry_topic),   # 将 VINS 的里程计输入给可视化节点
+        ]
+    )
+
+    # --- 2. 修正静态 TF ---
+    # map 和 world 通常在单机实验中是重合的，保留即可
     static_tf_node = Node(
         package='tf2_ros',
         executable='static_transform_publisher',
@@ -125,6 +140,7 @@ def generate_launch_description():
     for arg in arg_declarations:
         ld.add_action(arg)
     ld.add_action(static_tf_node)
+    ld.add_action(odom_visual_node)
     ld.add_action(included_launch_advanced_param)
     ld.add_action(traj_server_node)
 

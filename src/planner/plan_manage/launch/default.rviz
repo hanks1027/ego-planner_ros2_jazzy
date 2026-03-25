@@ -11,12 +11,10 @@ Panels:
         - /optimal_traj1/Topic1
         - /InitTraj1
         - /InitTraj1/Topic1
-        - /drone_path1
         - /map inflate1
-        - /robot1
         - /Image1
         - /Path1
-        - /Odometry1/Shape1
+        - /Odometry1
       Splitter Ratio: 0.43611112236976624
     Tree Height: 754
   - Class: rviz_common/Selection
@@ -64,19 +62,6 @@ Visualization Manager:
       Plane: XY
       Plane Cell Count: 1000
       Reference Frame: <Fixed Frame>
-      Value: true
-    - Class: rviz_default_plugins/Marker
-      Enabled: true
-      Name: goal_point
-      Namespaces:
-        {}
-      Topic:
-        Depth: 5
-        Durability Policy: Volatile
-        Filter size: 10
-        History Policy: Keep Last
-        Reliability Policy: Reliable
-        Value: ""
       Value: true
     - Class: rviz_default_plugins/Marker
       Enabled: true
@@ -131,38 +116,10 @@ Visualization Manager:
         Value: /init_list
       Value: true
     - Alpha: 1
-      Buffer Length: 1
-      Class: rviz_default_plugins/Path
-      Color: 29; 108; 212
-      Enabled: true
-      Head Diameter: 0.30000001192092896
-      Head Length: 0.20000000298023224
-      Length: 0.30000001192092896
-      Line Style: Billboards
-      Line Width: 0.10000000149011612
-      Name: drone_path
-      Offset:
-        X: 0
-        Y: 0
-        Z: 0
-      Pose Color: 255; 85; 255
-      Pose Style: None
-      Radius: 0.029999999329447746
-      Shaft Diameter: 0.10000000149011612
-      Shaft Length: 0.10000000149011612
-      Topic:
-        Depth: 5
-        Durability Policy: Volatile
-        Filter size: 10
-        History Policy: Keep Last
-        Reliability Policy: Reliable
-        Value: /drone_0_odom_visualization/path
-      Value: true
-    - Alpha: 1
       Autocompute Intensity Bounds: true
       Autocompute Value Bounds:
-        Max Value: 1.2649999856948853
-        Min Value: 0.06499999761581421
+        Max Value: 1.690000057220459
+        Min Value: 0.09000000357627869
         Value: true
       Axis: Z
       Channel Name: intensity
@@ -187,22 +144,9 @@ Visualization Manager:
         Durability Policy: Volatile
         History Policy: Keep Last
         Reliability Policy: Reliable
-        Value: /grid_map/occupancy
+        Value: /grid_map/occupancy_inflate
       Use Fixed Frame: true
       Use rainbow: true
-      Value: true
-    - Class: rviz_default_plugins/Marker
-      Enabled: true
-      Name: robot
-      Namespaces:
-        {}
-      Topic:
-        Depth: 5
-        Durability Policy: Volatile
-        Filter size: 10
-        History Policy: Keep Last
-        Reliability Policy: Reliable
-        Value: ""
       Value: true
     - Class: rviz_default_plugins/Image
       Enabled: true
@@ -244,7 +188,7 @@ Visualization Manager:
         Filter size: 10
         History Policy: Keep Last
         Reliability Policy: Reliable
-        Value: /vins_fusion/path
+        Value: /path
       Value: true
     - Angle Tolerance: 0.10000000149011612
       Class: rviz_default_plugins/Odometry
@@ -269,8 +213,8 @@ Visualization Manager:
       Position Tolerance: 0.10000000149011612
       Shape:
         Alpha: 1
-        Axes Length: 0.5
-        Axes Radius: 0.20000000298023224
+        Axes Length: 1
+        Axes Radius: 0.10000000149011612
         Color: 255; 25; 0
         Head Length: 0.30000001192092896
         Head Radius: 0.10000000149011612
@@ -283,7 +227,7 @@ Visualization Manager:
         Filter size: 10
         History Policy: Keep Last
         Reliability Policy: Reliable
-        Value: /vins_fusion/odometry
+        Value: /odometry
       Value: true
   Enabled: true
   Global Options:
@@ -330,25 +274,25 @@ Visualization Manager:
   Views:
     Current:
       Class: rviz_default_plugins/ThirdPersonFollower
-      Distance: 19.189165115356445
+      Distance: 11.931785583496094
       Enable Stereo Rendering:
         Stereo Eye Separation: 0.05999999865889549
         Stereo Focal Distance: 1
         Swap Stereo Eyes: false
         Value: false
       Focal Point:
-        X: 0.8707747459411621
-        Y: 0.9518139362335205
-        Z: 5.279659944790183e-06
+        X: 0.15039634704589844
+        Y: -0.9234211444854736
+        Z: 6.206124453456141e-06
       Focal Shape Fixed Size: true
       Focal Shape Size: 0.05000000074505806
       Invert Z Axis: false
       Name: Current View
       Near Clip Distance: 0.009999999776482582
-      Pitch: 0.4447978734970093
+      Pitch: 0.6147971153259277
       Target Frame: <Fixed Frame>
       Value: ThirdPersonFollower (rviz_default_plugins)
-      Yaw: 4.986612796783447
+      Yaw: 3.5865588188171387
     Saved:
       - Class: rviz_default_plugins/FPS
         Enable Stereo Rendering:
@@ -419,5 +363,5 @@ Window Geometry:
   Views:
     collapsed: false
   Width: 1870
-  X: 610
-  Y: 114
+  X: 571
+  Y: 153
